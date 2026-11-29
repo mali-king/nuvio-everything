@@ -4,6 +4,7 @@
 //   LAB=looks3            board/looks3.html, styles mono app (the lab's other styles are unpicked candidates;
 //                         name one to render it)
 //   KEYS=a,b   only these folder keys        NOANIM=1   skip the Top 10 hover loops   ONLYANIM=1   only the loops
+//   ALLANIM=1  hover loops for every folder, not only Top 10 (v4: every folder has one)
 // OUT_DIR/<look>/covers/<collection>/<folder>.webp   1600x900 still (Nuvio's coverImageUrl)
 // OUT_DIR/<look>/anim/<collection>/<folder>.webp     512x288, 36 frames at 10 fps, every frame a keyframe,
 //                                                    Top 10 only (focusGifUrl)
@@ -58,7 +59,7 @@ async function open(ctx, style, key, width, height) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "stcovers-"));
   const queue = [
     ...(process.env.ONLYANIM ? [] : styles.flatMap((s) => keys.map((k) => ["still", s, k]))),
-    ...(process.env.NOANIM ? [] : styles.flatMap((s) => keys.filter((k) => FOLDERS[k].kind === "top").map((k) => ["anim", s, k]))),
+    ...(process.env.NOANIM ? [] : styles.flatMap((s) => keys.filter((k) => process.env.ALLANIM || FOLDERS[k].kind === "top").map((k) => ["anim", s, k]))),
   ];
   const total = queue.length;
   let done = 0;

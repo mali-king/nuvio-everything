@@ -48,7 +48,7 @@ body { margin: 0; background: #000; color: #f2f2f4; font: 14px/1.4 var(--sans); 
 .app .edge { inset: 0; box-shadow: inset 0 0 0 .16cqw rgba(255,255,255,.1), inset 0 .22cqw 0 rgba(255,255,255,.08); pointer-events: none; }
 .app img.logo.white { filter: brightness(0) invert(1) drop-shadow(0 .3cqw 1.4cqw rgba(0,0,0,.35)); }
 /* brand tiles: the service's colour over a dimmed still, the mark centred */
-.app.svc .img { filter: grayscale(.45) brightness(.34) blur(.2cqw); transform: scale(1.04); }
+.app.svc .img { filter: grayscale(.45) brightness(.34) blur(.2cqw); transform: translate(var(--px, 0), 0) scale(calc(1.04 * var(--pz, 1))); }
 .app .brand { inset: 0; mix-blend-mode: screen; background: radial-gradient(78% 105% at 50% 120%, color-mix(in srgb, var(--ac) 92%, transparent) 0%, color-mix(in srgb, var(--ac) 38%, transparent) 42%, transparent 74%),
   radial-gradient(70% 70% at 50% 42%, color-mix(in srgb, var(--ac) 18%, transparent) 0%, transparent 72%); }
 .app .sheen { inset: 0; background: linear-gradient(118deg, rgba(255,255,255,.1) 0%, rgba(255,255,255,0) 34%); }
@@ -851,6 +851,21 @@ M.mono = (el, t) => {
 M.app = (el, t) => {
   el.style.setProperty('--pz', (1 + .07 * Math.sin(t * Math.PI) ** 2).toFixed(4));
   el.style.setProperty('--px', (-1.2 * Math.sin(t * Math.PI * 2)).toFixed(3) + 'cqw');
+  // v4 hover loops for every folder. Name tiles: the blurred foot follows the push-in.
+  // Brand tiles: the brand light breathes and a glint crosses the mark. Every extra is cleared
+  // at t = 0, so frame 0 stays pixel-identical to the published still.
+  const soft = el.querySelector('.soft');
+  if (soft) soft.style.transform = t ? `translate(var(--px), 0) scale(${(1.08 * (1 + .07 * Math.sin(t * Math.PI) ** 2)).toFixed(4)})` : '';
+  const brand = el.querySelector('.brand'), sheen = el.querySelector('.sheen'), mid = el.querySelector('.mid');
+  if (brand) brand.style.filter = t ? `brightness(${(1 + .45 * Math.sin(t * Math.PI) ** 2).toFixed(3)})` : '';
+  if (mid) mid.style.transform = t ? `scale(${(1 + .025 * Math.sin(t * Math.PI) ** 2).toFixed(4)})` : '';
+  if (sheen) {
+    // the glint crosses in the first 60% of the loop, then waits off-tile so the loop closes
+    const g = t > 0 && t < .6 ? -20 + 140 * (t / .6) : null;
+    sheen.style.backgroundImage = g === null ? '' :
+      `linear-gradient(104deg, rgba(255,255,255,0) ${g - 9}%, rgba(255,255,255,.16) ${g}%, rgba(255,255,255,0) ${g + 9}%), ` +
+      'linear-gradient(118deg, rgba(255,255,255,.1) 0%, rgba(255,255,255,0) 34%)';
+  }
 };
 M.vhs = (el, t) => {
   el.querySelectorAll('.hub').forEach(g => g.setAttribute('transform', `rotate(${(t * 120).toFixed(2)} ${g.dataset.cx} 5.5)`));

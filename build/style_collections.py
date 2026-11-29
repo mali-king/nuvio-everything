@@ -35,6 +35,12 @@ def main():
                     if not os.path.exists(os.path.join(render, look, rel)):
                         missing.append(rel)
                     f[field] = base + rel
+                # A look may have a hover loop for more folders than v1 (Showcase v4: all 78).
+                assert f["coverImageUrl"].startswith(base + "covers/"), f["coverImageUrl"]
+                anim_rel = "anim/" + f["coverImageUrl"][len(base + "covers/"):]
+                if not f.get("focusGifUrl") and os.path.exists(os.path.join(render, look, anim_rel)):
+                    f["focusGifUrl"] = base + anim_rel
+                    f["focusGifEnabled"] = f["mobileFocusGifEnabled"] = True
         if missing:
             sys.exit(f"{look}: not rendered: {missing[:5]} ({len(missing)} in all)")
         path = os.path.join(render, look, f"{look}.json")

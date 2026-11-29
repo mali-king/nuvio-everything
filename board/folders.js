@@ -336,10 +336,10 @@ window.FOLDERS = {
   "kind": "name",
   "img": "around-the-world--chinese"
  },
- "moods-and-themes--spooky-season": {
-  "name": "Spooky Season",
+ "moods-and-themes--christmas": {
+  "name": "Christmas",
   "kind": "name",
-  "img": "moods-and-themes--spooky-season"
+  "img": "moods-and-themes--christmas"
  },
  "moods-and-themes--true-crime": {
   "name": "True Crime",
@@ -401,10 +401,10 @@ window.FOLDERS = {
   "kind": "name",
   "img": "moods-and-themes--coming-of-age"
  },
- "moods-and-themes--christmas": {
-  "name": "Christmas",
+ "moods-and-themes--spooky-season": {
+  "name": "Spooky Season",
   "kind": "name",
-  "img": "moods-and-themes--christmas"
+  "img": "moods-and-themes--spooky-season"
  },
  "the-canon--imdb-top-250": {
   "name": "IMDb Top 250",
@@ -462,4 +462,4 @@ window.FOLDERS = {
   "img": "decades--2020s"
  }
 };
-window.ROWS = [["Top 10 Today", ["top-10-today--kenya", "top-10-today--netflix", "top-10-today--prime-video", "top-10-today--disney-plus", "top-10-today--hbo-max", "top-10-today--apple-tv", "top-10-today--paramount-plus", "top-10-today--hulu", "top-10-today--peacock", "top-10-today--crunchyroll", "top-10-today--jiohotstar", "top-10-today--zee5"]], ["Streaming Services", ["streaming-services--netflix", "streaming-services--prime-video", "streaming-services--disney-plus", "streaming-services--hbo-max", "streaming-services--apple-tv", "streaming-services--paramount-plus", "streaming-services--hulu", "streaming-services--peacock", "streaming-services--crunchyroll", "streaming-services--jiohotstar", "streaming-services--sonyliv", "streaming-services--zee5", "streaming-services--sun-nxt", "streaming-services--aha", "streaming-services--hoichoi", "streaming-services--amazon-mx-player", "streaming-services--manoramamax", "streaming-services--shemaroome", "streaming-services--epic-on", "streaming-services--hungama-play", "streaming-services--lionsgate-play"]], ["Genres", ["genres--action", "genres--comedy", "genres--drama", "genres--thriller", "genres--horror", "genres--sci-fi", "genres--romance", "genres--mystery", "genres--family", "genres--animation", "genres--documentary"]], ["Around the World", ["around-the-world--k-drama", "around-the-world--anime", "around-the-world--indian", "around-the-world--african", "around-the-world--japanese", "around-the-world--spanish", "around-the-world--french", "around-the-world--turkish", "around-the-world--chinese"]], ["Moods & Themes", ["moods-and-themes--spooky-season", "moods-and-themes--true-crime", "moods-and-themes--heists", "moods-and-themes--time-travel", "moods-and-themes--superheroes", "moods-and-themes--dystopian-futures", "moods-and-themes--zombies", "moods-and-themes--serial-killers", "moods-and-themes--spies", "moods-and-themes--martial-arts", "moods-and-themes--true-stories", "moods-and-themes--space-and-cyberpunk", "moods-and-themes--coming-of-age", "moods-and-themes--christmas"]], ["The Canon", ["the-canon--imdb-top-250", "the-canon--best-picture", "the-canon--letterboxd-250", "the-canon--a24", "the-canon--top-rated"]], ["Decades", ["decades--70s", "decades--80s", "decades--90s", "decades--2000s", "decades--2010s", "decades--2020s"]]];
+window.ROWS = [["Top 10 Today", ["top-10-today--kenya", "top-10-today--netflix", "top-10-today--prime-video", "top-10-today--disney-plus", "top-10-today--hbo-max", "top-10-today--apple-tv", "top-10-today--paramount-plus", "top-10-today--hulu", "top-10-today--peacock", "top-10-today--crunchyroll", "top-10-today--jiohotstar", "top-10-today--zee5"]], ["Streaming Services", ["streaming-services--netflix", "streaming-services--prime-video", "streaming-services--disney-plus", "streaming-services--hbo-max", "streaming-services--apple-tv", "streaming-services--paramount-plus", "streaming-services--hulu", "streaming-services--peacock", "streaming-services--crunchyroll", "streaming-services--jiohotstar", "streaming-services--sonyliv", "streaming-services--zee5", "streaming-services--sun-nxt", "streaming-services--aha", "streaming-services--hoichoi", "streaming-services--amazon-mx-player", "streaming-services--manoramamax", "streaming-services--shemaroome", "streaming-services--epic-on", "streaming-services--hungama-play", "streaming-services--lionsgate-play"]], ["Genres", ["genres--action", "genres--comedy", "genres--drama", "genres--thriller", "genres--horror", "genres--sci-fi", "genres--romance", "genres--mystery", "genres--family", "genres--animation", "genres--documentary"]], ["Around the World", ["around-the-world--k-drama", "around-the-world--anime", "around-the-world--indian", "around-the-world--african", "around-the-world--japanese", "around-the-world--spanish", "around-the-world--french", "around-the-world--turkish", "around-the-world--chinese"]], ["Moods & Themes", ["moods-and-themes--christmas", "moods-and-themes--true-crime", "moods-and-themes--heists", "moods-and-themes--time-travel", "moods-and-themes--superheroes", "moods-and-themes--dystopian-futures", "moods-and-themes--zombies", "moods-and-themes--serial-killers", "moods-and-themes--spies", "moods-and-themes--martial-arts", "moods-and-themes--true-stories", "moods-and-themes--space-and-cyberpunk", "moods-and-themes--coming-of-age", "moods-and-themes--spooky-season"]], ["The Canon", ["the-canon--imdb-top-250", "the-canon--best-picture", "the-canon--letterboxd-250", "the-canon--a24", "the-canon--top-rated"]], ["Decades", ["decades--70s", "decades--80s", "decades--90s", "decades--2000s", "decades--2010s", "decades--2020s"]]];

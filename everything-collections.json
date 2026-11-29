@@ -14,6 +14,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/kenya.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/kenya.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -49,6 +50,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/netflix.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/netflix.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -84,6 +86,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/prime-video.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/prime-video.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -119,6 +122,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/disney-plus.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/disney-plus.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -154,6 +158,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/hbo-max.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/hbo-max.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -189,6 +194,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/apple-tv.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/apple-tv.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -224,6 +230,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/paramount-plus.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/paramount-plus.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -259,6 +266,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/hulu.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/hulu.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -294,6 +302,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/peacock.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/peacock.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -329,6 +338,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/crunchyroll.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/crunchyroll.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -354,6 +364,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/jiohotstar.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/jiohotstar.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -379,6 +390,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/top-10-today/zee5.webp",
         "focusGifUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/anim/top-10-today/zee5.webp",
         "focusGifEnabled": true,
+        "mobileFocusGifEnabled": true,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -415,6 +427,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/netflix.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -490,6 +503,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/prime-video.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -565,6 +579,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/disney-plus.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -640,6 +655,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/hbo-max.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -715,6 +731,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/apple-tv.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -790,6 +807,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/paramount-plus.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -865,6 +883,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/hulu.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -940,6 +959,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/peacock.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -995,6 +1015,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/crunchyroll.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1040,6 +1061,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/jiohotstar.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1085,6 +1107,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/sonyliv.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1120,6 +1143,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/zee5.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1165,6 +1189,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/sun-nxt.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1190,6 +1215,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/aha.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1215,6 +1241,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/hoichoi.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1240,6 +1267,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/amazon-mx-player.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1265,6 +1293,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/manoramamax.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1315,6 +1344,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/shemaroome.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1365,6 +1395,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/epic-on.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1395,21 +1426,8 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Popular Series",
+            "title": "Series",
             "mediaType": "tv",
-            "filters": {
-              "voteCountGte": 1,
-              "withoutGenres": "10763|10767|10766",
-              "withWatchProviders": "476",
-              "watchRegion": "IN"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "New Series",
-            "mediaType": "tv",
-            "sortBy": "first_air_date.desc",
             "filters": {
               "voteCountGte": 1,
               "withoutGenres": "10763|10767|10766",
@@ -1424,7 +1442,7 @@
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
-              "voteCountGte": 15,
+              "voteCountGte": 5,
               "withWatchProviders": "476",
               "watchRegion": "IN"
             }
@@ -1440,6 +1458,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/hungama-play.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1470,21 +1489,8 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Popular Series",
+            "title": "Series",
             "mediaType": "tv",
-            "filters": {
-              "voteCountGte": 1,
-              "withoutGenres": "10763|10767|10766",
-              "withWatchProviders": "437",
-              "watchRegion": "IN"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "New Series",
-            "mediaType": "tv",
-            "sortBy": "first_air_date.desc",
             "filters": {
               "voteCountGte": 1,
               "withoutGenres": "10763|10767|10766",
@@ -1515,6 +1521,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/streaming-services/lionsgate-play.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1601,6 +1608,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/action.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1676,6 +1684,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/comedy.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1751,6 +1760,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/drama.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1826,6 +1836,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/thriller.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1849,6 +1860,17 @@
             "catalogName": "Popular Thriller",
             "title": "Popular Thriller",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Thriller",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "53",
+              "voteCountGte": 1500
+            }
           },
           {
             "provider": "addon",
@@ -1881,6 +1903,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/horror.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -1956,6 +1979,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/sci-fi.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2031,6 +2055,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/romance.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2054,6 +2079,18 @@
             "catalogName": "Popular Romance",
             "title": "Popular Romance",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Romance",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10749",
+              "withoutGenres": "16",
+              "voteCountGte": 1000
+            }
           },
           {
             "provider": "addon",
@@ -2086,10 +2123,32 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/mystery.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
         "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Mystery",
+            "mediaType": "movie",
+            "filters": {
+              "withGenres": "9648",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Mystery",
+            "mediaType": "tv",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16|10763|10767|10766",
+              "voteCountGte": 50
+            }
+          },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
@@ -2109,6 +2168,29 @@
             "catalogName": "Top Rated Mystery",
             "title": "Top Rated Mystery",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "New Mystery",
+            "mediaType": "movie",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withGenres": "9648",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "New Mystery",
+            "mediaType": "tv",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16|10763|10767|10766",
+              "voteCountGte": 10
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -2121,6 +2203,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/family.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2196,6 +2279,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/animation.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2271,6 +2355,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/genres/documentary.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2357,6 +2442,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/k-drama.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2432,6 +2518,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/anime.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2567,6 +2654,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/indian.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2654,6 +2742,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/african.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2709,6 +2798,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/japanese.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2782,6 +2872,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/spanish.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2793,8 +2884,7 @@
             "mediaType": "movie",
             "filters": {
               "voteCountGte": 30,
-              "withOriginalLanguage": "es",
-              "withOriginCountry": "ES"
+              "withOriginalLanguage": "es"
             }
           },
           {
@@ -2805,8 +2895,7 @@
             "filters": {
               "voteCountGte": 20,
               "withOriginalLanguage": "es",
-              "withOriginCountry": "ES",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -2817,8 +2906,7 @@
             "sortBy": "primary_release_date.desc",
             "filters": {
               "voteCountGte": 10,
-              "withOriginalLanguage": "es",
-              "withOriginCountry": "ES"
+              "withOriginalLanguage": "es"
             }
           },
           {
@@ -2830,8 +2918,7 @@
             "filters": {
               "voteCountGte": 5,
               "withOriginalLanguage": "es",
-              "withOriginCountry": "ES",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -2841,9 +2928,8 @@
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
-              "voteCountGte": 300,
-              "withOriginalLanguage": "es",
-              "withOriginCountry": "ES"
+              "voteCountGte": 1000,
+              "withOriginalLanguage": "es"
             }
           }
         ],
@@ -2857,6 +2943,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/french.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2879,7 +2966,7 @@
             "filters": {
               "voteCountGte": 20,
               "withOriginalLanguage": "fr",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -2902,7 +2989,7 @@
             "filters": {
               "voteCountGte": 5,
               "withOriginalLanguage": "fr",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -2927,6 +3014,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/turkish.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -2949,7 +3037,7 @@
             "filters": {
               "voteCountGte": 20,
               "withOriginalLanguage": "tr",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -2972,7 +3060,7 @@
             "filters": {
               "voteCountGte": 5,
               "withOriginalLanguage": "tr",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -2982,7 +3070,7 @@
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
-              "voteCountGte": 300,
+              "voteCountGte": 100,
               "withOriginalLanguage": "tr"
             }
           }
@@ -2997,6 +3085,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/around-the-world/chinese.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3008,7 +3097,8 @@
             "mediaType": "movie",
             "filters": {
               "voteCountGte": 30,
-              "withOriginalLanguage": "zh|cn"
+              "withOriginalLanguage": "zh|cn",
+              "withoutGenres": "16"
             }
           },
           {
@@ -3019,7 +3109,7 @@
             "filters": {
               "voteCountGte": 20,
               "withOriginalLanguage": "zh",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -3030,7 +3120,8 @@
             "sortBy": "primary_release_date.desc",
             "filters": {
               "voteCountGte": 10,
-              "withOriginalLanguage": "zh|cn"
+              "withOriginalLanguage": "zh|cn",
+              "withoutGenres": "16"
             }
           },
           {
@@ -3042,7 +3133,7 @@
             "filters": {
               "voteCountGte": 5,
               "withOriginalLanguage": "zh",
-              "withoutGenres": "10763|10767|10766"
+              "withoutGenres": "16|10763|10767|10766"
             }
           },
           {
@@ -3053,7 +3144,8 @@
             "sortBy": "vote_average.desc",
             "filters": {
               "voteCountGte": 300,
-              "withOriginalLanguage": "zh|cn"
+              "withOriginalLanguage": "zh|cn",
+              "withoutGenres": "16"
             }
           }
         ],
@@ -3073,11 +3165,12 @@
     "showAllTab": true,
     "folders": [
       {
-        "id": "63afcd32-fa16-568d-9bd7-2d86adfdd56e",
-        "title": "Spooky Season",
-        "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/spooky-season.webp",
+        "id": "0c256bc8-626e-5512-850d-c3dd532d634f",
+        "title": "Christmas",
+        "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/christmas.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3087,10 +3180,32 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.spooky_season.mgt7x014",
-            "catalogName": "Spooky Season",
-            "title": "Spooky Season",
+            "catalogId": "tmdb.discover.movie.christmas.mgt7x030",
+            "catalogName": "Christmas",
+            "title": "Christmas",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "207317",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "207317",
+              "voteCountGte": 800
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3103,6 +3218,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/true-crime.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3126,6 +3242,17 @@
             "catalogName": "True Crime",
             "title": "True Crime",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "33722",
+              "voteCountGte": 150
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3138,6 +3265,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/heists.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3151,6 +3279,28 @@
             "catalogName": "Heists",
             "title": "Heists",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "10051",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "10051",
+              "voteCountGte": 1000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3163,6 +3313,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/time-travel.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3186,6 +3337,17 @@
             "catalogName": "Time Travel",
             "title": "Time Travel",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "4379",
+              "voteCountGte": 1000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3198,6 +3360,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/superheroes.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3221,6 +3384,17 @@
             "catalogName": "Superheroes",
             "title": "Superheroes",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9715",
+              "voteCountGte": 2000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3233,6 +3407,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/dystopian-futures.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3246,6 +3421,28 @@
             "catalogName": "Dystopian Futures",
             "title": "Dystopian Futures",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "4565|4458",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "4565|4458",
+              "voteCountGte": 2000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3258,6 +3455,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/zombies.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3271,6 +3469,28 @@
             "catalogName": "Zombies",
             "title": "Zombies",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "12377",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "12377",
+              "voteCountGte": 800
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3283,6 +3503,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/serial-killers.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3296,6 +3517,27 @@
             "catalogName": "Serial Killers",
             "title": "Serial Killers",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Movies",
+            "mediaType": "movie",
+            "filters": {
+              "withKeywords": "10714",
+              "voteCountGte": 200
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "10714",
+              "voteCountGte": 1000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3308,6 +3550,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/spies.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3321,6 +3564,28 @@
             "catalogName": "Spies & Espionage",
             "title": "Spies & Espionage",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "470",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "470",
+              "voteCountGte": 3000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3333,6 +3598,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/martial-arts.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3346,6 +3612,28 @@
             "catalogName": "Martial Arts",
             "title": "Martial Arts",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "779",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "779",
+              "voteCountGte": 800
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3358,6 +3646,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/true-stories.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3371,6 +3660,28 @@
             "catalogName": "Based on a True Story",
             "title": "Based on a True Story",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "9672",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9672",
+              "voteCountGte": 2000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3383,6 +3694,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/space-and-cyberpunk.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3396,6 +3708,28 @@
             "catalogName": "Space & Cyberpunk",
             "title": "Space & Cyberpunk",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "161176|12190",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "161176|12190",
+              "voteCountGte": 1000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3408,6 +3742,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/coming-of-age.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3421,6 +3756,28 @@
             "catalogName": "Coming of Age",
             "title": "Coming of Age",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "10683",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "10683",
+              "voteCountGte": 2000
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3428,11 +3785,12 @@
         "titleLogoUrl": null
       },
       {
-        "id": "0c256bc8-626e-5512-850d-c3dd532d634f",
-        "title": "Christmas",
-        "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/christmas.webp",
+        "id": "63afcd32-fa16-568d-9bd7-2d86adfdd56e",
+        "title": "Spooky Season",
+        "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/moods-and-themes/spooky-season.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3442,10 +3800,32 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.christmas.mgt7x030",
-            "catalogName": "Christmas",
-            "title": "Christmas",
+            "catalogId": "tmdb.discover.movie.spooky_season.mgt7x014",
+            "catalogName": "Spooky Season",
+            "title": "Spooky Season",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "filters": {
+              "withKeywords": "3335",
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "3335",
+              "voteCountGte": 500
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3469,6 +3849,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/the-canon/imdb-top-250.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3504,6 +3885,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/the-canon/best-picture.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3539,6 +3921,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/the-canon/letterboxd-250.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3564,6 +3947,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/the-canon/a24.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3589,6 +3973,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/the-canon/top-rated.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3635,6 +4020,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/decades/70s.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3648,6 +4034,31 @@
             "catalogName": "The 70s",
             "title": "The 70s",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "voteCountGte": 800,
+              "releaseDateGte": "1970-01-01",
+              "releaseDateLte": "1979-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 50,
+              "releaseDateGte": "1970-01-01",
+              "releaseDateLte": "1979-12-31"
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3660,6 +4071,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/decades/80s.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3673,6 +4085,31 @@
             "catalogName": "The 80s",
             "title": "The 80s",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "voteCountGte": 1200,
+              "releaseDateGte": "1980-01-01",
+              "releaseDateLte": "1989-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 80,
+              "releaseDateGte": "1980-01-01",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3685,6 +4122,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/decades/90s.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3698,6 +4136,31 @@
             "catalogName": "The 90s",
             "title": "The 90s",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "voteCountGte": 2000,
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 100,
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31"
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3710,6 +4173,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/decades/2000s.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3723,6 +4187,31 @@
             "catalogName": "The 2000s",
             "title": "The 2000s",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "voteCountGte": 3000,
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 150,
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31"
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3735,6 +4224,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/decades/2010s.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3748,6 +4238,31 @@
             "catalogName": "The 2010s",
             "title": "The 2010s",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "voteCountGte": 4000,
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 300,
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31"
+            }
           }
         ],
         "heroBackdropUrl": null,
@@ -3760,6 +4275,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v1/covers/decades/2020s.webp",
         "focusGifUrl": null,
         "focusGifEnabled": false,
+        "mobileFocusGifEnabled": false,
         "coverEmoji": null,
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
@@ -3773,6 +4289,31 @@
             "catalogName": "The 2020s",
             "title": "The 2020s",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "voteCountGte": 4000,
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": "2029-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Series",
+            "mediaType": "tv",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withoutGenres": "10763|10767|10766",
+              "voteCountGte": 200,
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": "2029-12-31"
+            }
           }
         ],
         "heroBackdropUrl": null,
