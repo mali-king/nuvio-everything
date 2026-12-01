@@ -8,3 +8,14 @@ build/stills.json
 board/*.jpg
 board/*.png
 .DS_Store
+# v5 working files: downloads, cut-outs and full-size art are rebuilt by build/v5/covers.py
+design/v5/src/
+design/v5/work/
+design/v5/proto/
+design/v5/final/
+design/v5/site/img/
+design/v5/site/cand/
+design/v5/site/cand5/
+design/v5/site/_preview.html
+design/v5/site/score.html
+build/v5/cache/counts.json

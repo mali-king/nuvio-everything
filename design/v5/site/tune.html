@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>v5 tile tuning</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,200..900&family=Geist+Mono:wght@400..700&family=Noto+Sans+Devanagari:wght@700&family=Noto+Sans+Telugu:wght@700&family=Noto+Sans+Tamil:wght@700&family=Noto+Sans+Malayalam:wght@700&family=Noto+Sans+Kannada:wght@700&family=Noto+Sans+Bengali:wght@700&family=Noto+Sans+KR:wght@700&family=Noto+Sans+JP:wght@700&display=swap">
+<link rel="stylesheet" href="tiles.css">
+<style>
+body { margin: 0; background: #0b0b0d; color: #ddd; font: 12px "Geist Mono", monospace; padding: 24px; }
+h2 { font: 600 14px "Geist Mono", monospace; color: #f3c26b; margin: 22px 0 10px; }
+.row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.cap { margin-top: 5px; color: #888; }
+.hl .kick.script { font-family: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans KR", "Noto Sans JP", sans-serif; letter-spacing: .04em; font-size: 3.4cqw; font-weight: 700; text-transform: none; }
+</style>
+<div id="out"></div>
+<script>window.V5_RETUNE = true;</script>
+<script src="tiles.js"></script>
+<script>
+const out = document.getElementById("out");
+const only = new URLSearchParams(location.search).get("rows");
+for (const r of V5.ROWS) {
+  if (only && !only.split(",").includes(r.id)) continue;
+  out.insertAdjacentHTML("beforeend", `<h2>${r.title}</h2><div class="row">${r.tiles.map((t) => `<div>${V5.html(t)}<div class="cap">${t.k || t.logo}</div></div>`).join("")}</div>`);
+}
+document.fonts.ready.then(() => setTimeout(async () => {
+  V5.fit();
+  const r = await V5.place();
+  window.PLACED = r;
+  for (const [id, v] of Object.entries(r)) {
+    const cap = document.querySelector(`.hl[data-id="${id}"]`)?.parentElement.querySelector(".cap");
+    if (cap) cap.textContent = `${id} · hy ${v.hy}% · covered ${Math.round(v.cov * 100)}% · hidden ${v.hidden}${v.front ? " · NAME IN FRONT" : ""}`;
+  }
+  document.body.dataset.ready = "1";
+}, 300));
+</script>

@@ -1,0 +1,663 @@
+<title>Everything v5</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,200..900;1,75..125,200..900&family=Geist:wght@300..700&family=Geist+Mono:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@700&family=Noto+Sans+Telugu:wght@700&family=Noto+Sans+Tamil:wght@700&family=Noto+Sans+Malayalam:wght@700&family=Noto+Sans+Kannada:wght@700&family=Noto+Sans+Bengali:wght@700&family=Noto+Sans+KR:wght@700&family=Noto+Sans+JP:wght@700&display=swap&text=%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%B4%AE%E0%B4%B2%E0%B4%AF%E0%B4%BE%E0%B4%B3%E0%B4%82%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%ED%95%9C%EA%B5%AD%20%EB%93%9C%EB%9D%BC%EB%A7%88%E3%82%A2%E3%83%8B%E3%83%A1%E6%97%A5%E6%9C%AC">
+<link rel="stylesheet" href="tiles.css">
+<style>
+/* Layout: a screening-room programme. One reading column; the screens (the Home, the phone, the folder)
+   run wide like a projection, and every cover on the page is the live Headliner component. */
+:root {
+  --bg: #0a0a0c; --bg-2: #101014; --panel: #15151a; --raise: #1c1c22; --line: #26262e; --line-2: #33333d;
+  --fg: #f2efe9; --mute: #a6a2ac; --dim: #75727d; --lamp: #f4c46a; --lamp-ink: #1d1404; --keep: #8ad89d; --drop: #ff8f7e;
+  --display: "Mona Sans", "Helvetica Neue", Arial, sans-serif;
+  --body: "Geist", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
+  --script: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans KR", "Noto Sans JP", sans-serif;
+  --wide: 1240px; --read: 720px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 16px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; }
+a { color: var(--lamp); }
+:focus-visible { outline: 2px solid var(--lamp); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: var(--wide); margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.hl .kick.script { font-family: var(--script); letter-spacing: .04em; font-size: 3.3cqw; font-weight: 700; text-transform: none; padding-left: 0; }
+
+/* type */
+.eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--lamp); margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 850; text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: clamp(30px, 4.4vw, 52px); line-height: 1; font-stretch: 112%; }
+h3 { font-size: 20px; line-height: 1.2; font-stretch: 105%; font-weight: 760; }
+p { margin: 0; }
+.lead { font-size: 19px; line-height: 1.55; color: var(--fg); max-width: 62ch; }
+.body { color: var(--mute); max-width: 66ch; }
+.mono { font-family: var(--mono); }
+.tag { display: inline-flex; align-items: center; gap: 6px; font: 600 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--mute); white-space: nowrap; }
+.tag.keep { color: var(--keep); border-color: color-mix(in srgb, var(--keep) 40%, transparent); }
+.tag.drop { color: var(--drop); border-color: color-mix(in srgb, var(--drop) 40%, transparent); }
+.tag.lamp { color: var(--lamp-ink); background: var(--lamp); border-color: var(--lamp); }
+
+section { padding-block: clamp(64px, 9vw, 120px); border-top: 1px solid var(--line); }
+.sec-head { display: grid; gap: 16px; margin-bottom: clamp(32px, 5vw, 56px); max-width: 860px; }
+
+/* hero */
+.hero { padding-block: clamp(40px, 6vw, 72px) clamp(56px, 8vw, 96px); background:
+  radial-gradient(60% 50% at 75% 30%, rgba(255, 140, 40, .10), transparent 70%),
+  radial-gradient(50% 60% at 10% 0%, rgba(120, 140, 255, .07), transparent 70%), var(--bg); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 64px); align-items: end; }
+.hero h1 { font-size: clamp(54px, 11.2vw, 156px); line-height: .86; font-weight: 900; font-stretch: 112%; letter-spacing: -.03em; margin: 18px 0 clamp(28px, 4vw, 48px); }
+.hero h1 span { color: var(--lamp); font-stretch: 80%; }
+.hero .lead { font-size: clamp(18px, 1.6vw, 21px); }
+.stage { display: grid; gap: 14px; min-width: 0; }
+.stage .hl { --hl-r: 18px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.06); }
+.hint { font: 400 13px/1.5 var(--mono); color: var(--dim); }
+.delta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: clamp(40px, 6vw, 72px) 0 0; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.delta div { background: var(--bg-2); padding: 18px 20px 20px; display: grid; gap: 6px; }
+.delta dt { font: 500 12px/1.3 var(--mono); color: var(--mute); letter-spacing: .04em; }
+.delta dd { margin: 0; font: 800 34px/1 var(--display); font-stretch: 110%; font-variant-numeric: tabular-nums; display: flex; align-items: baseline; gap: 10px; }
+.delta dd s { color: var(--dim); font-weight: 500; text-decoration-thickness: 2px; font-size: 24px; }
+.delta dd b { color: var(--lamp); font-weight: 850; }
+
+/* the auto loop on the hero cover, until someone moves over it */
+@keyframes demo { 0% { --mx: -.7; --my: -.3; --push: 0; } 50% { --mx: .7; --my: .3; --push: 1; } 100% { --mx: -.7; --my: -.3; --push: 0; } }
+.hl.auto { animation: demo 7s ease-in-out infinite; }
+.hl.auto .sweep { animation: hl-sweep 7s cubic-bezier(.45,.05,.3,1) infinite; }
+@media (prefers-reduced-motion: reduce) { .hl.auto, .hl.auto .sweep { animation: none; } }
+
+/* findings */
+.addons { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 680px; }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); }
+.addons th, .addons td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.addons tr:last-child td { border-bottom: 0; }
+.addons th { font: 500 11px/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.addons td.n { font: 600 15px/1.4 var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.addons th.n { text-align: right; }
+.addons td small { display: block; color: var(--dim); font: 400 12px/1.4 var(--mono); margin-top: 2px; }
+.addons td.plan { color: var(--mute); min-width: 260px; }
+.addons td.plan .tag { margin-bottom: 8px; }
+.findings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.finding { padding: 22px; border-radius: 14px; background: var(--panel); display: grid; gap: 8px; align-content: start; }
+.finding .big { font: 850 40px/1 var(--display); font-stretch: 110%; color: var(--lamp); font-variant-numeric: tabular-nums; }
+.finding p { color: var(--mute); }
+
+/* addon architecture */
+.flow { display: grid; grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1.25fr) 40px minmax(0, 1fr); gap: 0; align-items: stretch; }
+.flow .col { display: grid; gap: 10px; align-content: start; }
+.flow .col > .eyebrow { margin-bottom: 4px; color: var(--dim); }
+.flow .arrow { display: grid; place-items: center; color: var(--dim); font: 400 22px/1 var(--mono); }
+.chip { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 11px 14px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); font-size: 14px; }
+.chip small { font: 400 12px/1.3 var(--mono); color: var(--dim); text-align: right; }
+.core { border-radius: 16px; padding: 22px; background: linear-gradient(180deg, #1e1a12, #141310); border: 1px solid color-mix(in srgb, var(--lamp) 35%, transparent); display: grid; gap: 14px; align-content: start; box-shadow: 0 0 60px -20px rgba(244, 196, 106, .25); }
+.core h3 { color: var(--lamp); }
+.core ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.core li { display: grid; gap: 2px; font-size: 14px; color: var(--mute); }
+.core li b { color: var(--fg); font-weight: 600; }
+.native { margin-top: 18px; padding: 16px 18px; border-radius: 12px; border: 1px dashed var(--line-2); color: var(--mute); font-size: 14px; display: grid; gap: 6px; }
+.native b { color: var(--fg); font-weight: 600; }
+
+.recipes { width: 100%; border-collapse: collapse; min-width: 860px; font-size: 14.5px; }
+.recipes th, .recipes td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.recipes tr:last-child td { border-bottom: 0; }
+.recipes th { font: 500 11px/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.recipes td:first-child { font: 750 16px/1.3 var(--display); font-stretch: 105%; white-space: nowrap; }
+.recipes td.rr { color: var(--fg); }
+.recipes td.src, .recipes td.ref { color: var(--mute); font: 400 13px/1.5 var(--mono); }
+.shape { display: inline-flex; align-items: center; gap: 8px; font: 500 12px/1 var(--mono); color: var(--mute); white-space: nowrap; }
+.shape i { display: inline-block; border: 1.5px solid var(--mute); border-radius: 3px; }
+.shape.sh-land i { width: 22px; height: 13px; border-color: var(--lamp); }
+.shape.sh-post i { width: 11px; height: 16px; }
+
+.cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card { padding: 22px; border-radius: 14px; background: var(--panel); display: grid; gap: 10px; align-content: start; }
+.card p, .card li { color: var(--mute); font-size: 14.5px; }
+.card ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.card .eyebrow { color: var(--dim); }
+.moves { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 14.5px; }
+.moves td, .moves th { padding: 12px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.moves tr:last-child td { border-bottom: 0; }
+.moves th { font: 500 11px/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.moves td.n { font: 600 14px/1.4 var(--mono); text-align: right; color: var(--lamp); font-variant-numeric: tabular-nums; width: 64px; }
+.moves td:last-child { color: var(--mute); }
+
+/* collection map */
+.map { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.maprow { display: grid; grid-template-columns: 56px minmax(0, 260px) minmax(0, 1fr); gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.maprow .no { font: 600 13px/1.6 var(--mono); color: var(--dim); font-variant-numeric: tabular-nums; }
+.maprow h3 { font-size: 22px; }
+.maprow .meta { font: 400 12.5px/1.6 var(--mono); color: var(--mute); margin-top: 6px; }
+.maprow .rails { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.maprow .rails span { font: 500 11.5px/1 var(--mono); padding: 5px 7px; border-radius: 6px; background: var(--raise); color: var(--mute); }
+.folders { display: flex; flex-wrap: wrap; gap: 6px 6px; }
+.folders span { font-size: 14px; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--fg); }
+.folders span.drawn { border-color: color-mix(in srgb, var(--lamp) 55%, transparent); }
+.folders span.drawn::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--lamp); margin-right: 7px; vertical-align: 2px; }
+.maplegend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; font: 400 12.5px/1.5 var(--mono); color: var(--dim); }
+
+/* the look */
+.look-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.exploded { position: relative; perspective: 2200px; padding-block: 150px 30px; overflow: hidden; }
+.stack3d { position: relative; width: min(100%, 620px); margin-inline: auto; aspect-ratio: 16 / 9; transform-style: preserve-3d;
+  transform: rotateX(56deg) rotateZ(-32deg) translateY(-6%); transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+.stack3d .plane { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 1s cubic-bezier(.2,.7,.2,1), opacity .6s; }
+.stack3d .plane .hl { --hl-r: 12px; height: 100%; }
+.stack3d .plane:nth-child(1) { transform: translateZ(0); }
+.stack3d .plane:nth-child(2) { transform: translateZ(70px); }
+.stack3d .plane:nth-child(3) { transform: translateZ(140px); }
+.stack3d .plane:nth-child(4) { transform: translateZ(210px); }
+.stack3d .plane:nth-child(5) { transform: translateZ(280px); }
+.stack3d .plane .hl.ghost { background: transparent; box-shadow: inset 0 0 0 1px rgba(255,255,255,.22); }
+.stack3d .plane .hl.ghost::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,.025); border-radius: inherit; }
+.stack3d .plane .tagz { position: absolute; left: 102%; top: 0; font: 600 11px/1.2 var(--mono); color: var(--lamp); white-space: nowrap; transform: rotateZ(32deg) rotateX(-56deg); transform-origin: left top; letter-spacing: .06em; }
+.exploded.shut .stack3d { transform: rotateX(0) rotateZ(0) translateY(0); }
+.exploded.shut .plane { transform: translateZ(0) !important; }
+.exploded.shut .tagz { opacity: 0; }
+.exploded.shut .ghost { box-shadow: none !important; }
+.layers { margin: 0; padding: 0; list-style: none; counter-reset: l; display: grid; gap: 14px; }
+.layers li { counter-increment: l; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; }
+.layers li::before { content: counter(l); font: 700 13px/1 var(--mono); width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--raise); color: var(--lamp); margin-top: 1px; }
+.layers b { display: block; font-weight: 600; color: var(--fg); }
+.layers span { color: var(--mute); font-size: 14.5px; }
+.btn { appearance: none; border: 1px solid var(--line-2); background: var(--raise); color: var(--fg); font: 600 13px/1 var(--mono); padding: 11px 14px; border-radius: 10px; cursor: pointer; letter-spacing: .04em; }
+.btn:hover { border-color: var(--lamp); color: var(--lamp); }
+
+.rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.rule { padding: 20px 22px; border-radius: 14px; border: 1px solid var(--line); display: grid; gap: 6px; align-content: start; }
+.rule b { font: 750 17px/1.25 var(--display); font-stretch: 105%; }
+.rule p { color: var(--mute); font-size: 14.5px; }
+.templates { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 48px; }
+.tpl { display: grid; gap: 10px; align-content: start; }
+.tpl b { font: 750 16px/1.2 var(--display); font-stretch: 105%; }
+.tpl p { color: var(--mute); font-size: 13.5px; line-height: 1.5; }
+.motion { margin-top: 48px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.motion div { background: var(--bg-2); padding: 16px 18px; display: grid; gap: 4px; }
+.motion dt { font: 500 11px/1.3 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .1em; }
+.motion dd { margin: 0; font-size: 14.5px; color: var(--fg); }
+
+/* the Mac window */
+.screen-band { background: linear-gradient(180deg, var(--bg), #050507 30%, #050507 70%, var(--bg)); }
+.mac { border-radius: 16px; overflow: hidden; border: 1px solid #2c2c34; background: #070709; box-shadow: 0 60px 120px -40px rgba(0,0,0,.9); }
+.mac-bar { height: 38px; display: flex; align-items: center; gap: 8px; padding: 0 14px; background: #121216; border-bottom: 1px solid #1f1f25; }
+.mac-bar i { width: 12px; height: 12px; border-radius: 50%; background: #3a3a42; }
+.mac-bar i:nth-child(1) { background: #ff5f57; } .mac-bar i:nth-child(2) { background: #febc2e; } .mac-bar i:nth-child(3) { background: #28c840; }
+.mac-bar span { margin-left: 10px; font: 500 12px/1 var(--mono); color: var(--dim); }
+.mac-body { display: grid; grid-template-columns: 64px minmax(0, 1fr); height: 860px; }
+.side { border-right: 1px solid #18181d; display: grid; align-content: start; gap: 18px; padding: 22px 0; justify-items: center; }
+.side svg { width: 22px; height: 22px; stroke: #6d6a74; fill: none; stroke-width: 1.8; }
+.side svg.on { stroke: #fff; }
+.feed { overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; scrollbar-color: #2c2c34 transparent; }
+.banner { position: relative; height: 340px; overflow: hidden; }
+.banner img.bd { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,7,9,.92) 0%, rgba(7,7,9,.5) 40%, transparent 70%), linear-gradient(0deg, #070709 0%, transparent 45%); }
+.banner .copy { position: absolute; left: 36px; bottom: 34px; z-index: 1; display: grid; gap: 14px; max-width: 420px; }
+.banner .copy img { width: 300px; max-height: 110px; object-fit: contain; object-position: left bottom; }
+.banner .copy p { font: 500 12px/1.4 var(--mono); color: #cfcbd4; letter-spacing: .04em; }
+.banner .btns { display: flex; gap: 10px; }
+.banner .btns span { font: 600 13px/1 var(--body); padding: 11px 18px; border-radius: 8px; background: #fff; color: #000; }
+.banner .btns span + span { background: rgba(255,255,255,.14); color: #fff; }
+.shelf { padding: 18px 0 8px 36px; }
+.shelf h4 { margin: 0 0 12px; font: 650 17px/1.2 var(--body); color: #efedf2; display: flex; align-items: baseline; gap: 10px; }
+.shelf h4 small { font: 400 11.5px/1 var(--mono); color: #6d6a74; }
+.strip { display: flex; gap: 14px; overflow-x: auto; padding: 0 36px 14px 0; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: #2c2c34 transparent; }
+.strip > * { flex: 0 0 auto; scroll-snap-align: start; }
+.strip .hl { width: 272px; --hl-r: 10px; }
+.strip .hl:hover { box-shadow: 0 0 0 2px #fff, 0 20px 40px -10px rgba(0,0,0,.8); }
+.mac-note { margin-top: 16px; font: 400 12.5px/1.5 var(--mono); color: var(--dim); }
+
+/* the phone */
+.phone-grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.phone { width: 340px; max-width: 100%; justify-self: center; border-radius: 46px; padding: 12px; background: #1a1a1f; box-shadow: 0 0 0 1px #2e2e36, 0 50px 100px -30px rgba(0,0,0,.9); }
+.phone-in { border-radius: 36px; overflow: hidden; background: #070709; height: 680px; position: relative; }
+.phone-in .notch { position: absolute; top: 10px; left: 50%; width: 100px; height: 28px; border-radius: 20px; background: #000; transform: translateX(-50%); z-index: 2; }
+.phone-in .feed { height: 100%; padding-top: 54px; }
+.phone-in .shelf { padding: 10px 0 4px 16px; }
+.phone-in .shelf h4 { font-size: 15px; margin-bottom: 8px; }
+.phone-in .strip { gap: 10px; padding-right: 16px; }
+.phone-in .strip .hl { width: 206px; --hl-r: 8px; }
+
+/* inside a folder */
+.folder { border-radius: 16px; overflow: hidden; border: 1px solid #2c2c34; background: #070709; }
+.fhead { position: relative; display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: end; padding: 28px 32px; background: linear-gradient(180deg, #141418, #070709); }
+.fhead .hl { --hl-r: 10px; }
+.fhead h3 { font-size: 34px; font-stretch: 112%; }
+.fhead p { color: var(--mute); font: 400 13px/1.6 var(--mono); margin-top: 8px; }
+.rail { padding: 18px 0 6px 32px; }
+.rail h4 { margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; font: 650 16px/1.2 var(--body); color: #efedf2; }
+.rail h4 small { font: 400 11.5px/1.4 var(--mono); color: #77737e; }
+.rail .strip { padding-right: 32px; gap: 12px; }
+.land { position: relative; width: 300px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; }
+.land img.bd { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.land::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.78), transparent 60%); }
+.land img.lg { position: absolute; left: 14px; bottom: 12px; z-index: 1; max-width: 62%; max-height: 38%; object-fit: contain; object-position: left bottom; filter: drop-shadow(0 2px 8px rgba(0,0,0,.6)); }
+.post { position: relative; width: 132px; }
+.post img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; display: block; background: #111; }
+.post span { position: absolute; top: 6px; left: 6px; font: 700 9.5px/1 var(--mono); letter-spacing: .08em; padding: 4px 5px; border-radius: 4px; background: rgba(0,0,0,.72); color: #fff; }
+.post small { display: block; margin-top: 6px; font: 400 11.5px/1.3 var(--body); color: #8e8a95; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* choices and steps */
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.choice { padding: 24px; border-radius: 14px; background: var(--panel); display: grid; gap: 12px; align-content: start; }
+.choice h3 { font-size: 19px; }
+.choice ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.choice li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: baseline; color: var(--mute); font-size: 14.5px; }
+.choice li .tag { min-width: 104px; justify-content: center; }
+.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.steps li::before { content: counter(s, decimal-leading-zero); font: 600 13px/1 var(--mono); color: var(--lamp); }
+.steps b { font-weight: 600; }
+.steps p { color: var(--mute); font-size: 14.5px; margin-top: 4px; }
+.steps .who { font: 500 12px/1 var(--mono); color: var(--dim); white-space: nowrap; }
+footer { padding-block: 40px 64px; border-top: 1px solid var(--line); color: var(--dim); font: 400 13px/1.7 var(--body); }
+footer p { max-width: 90ch; } footer p + p { margin-top: 8px; }
+
+@media (max-width: 1080px) {
+  .templates { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .motion { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .hero-grid, .look-grid, .phone-grid { grid-template-columns: minmax(0, 1fr); }
+  .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow .arrow { transform: rotate(90deg); height: 36px; }
+  .cols-3 { grid-template-columns: minmax(0, 1fr); }
+  .maprow { grid-template-columns: 36px minmax(0, 1fr); }
+  .maprow .folders { grid-column: 2; }
+  .delta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fhead { grid-template-columns: minmax(0, 1fr); }
+  .fhead .hl { max-width: 320px; }
+}
+@media (max-width: 640px) {
+  .findings, .rules, .choices { grid-template-columns: minmax(0, 1fr); }
+  .templates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mac-body { grid-template-columns: minmax(0, 1fr); height: 720px; }
+  .side { display: none; }
+  .banner { height: 240px; } .banner .copy { left: 18px; bottom: 18px; } .banner .copy img { width: 200px; }
+  .shelf { padding-left: 16px; } .strip .hl { width: 220px; }
+  .rail { padding-left: 16px; } .fhead { padding: 20px 16px; }
+  .steps li { grid-template-columns: 40px minmax(0, 1fr); } .steps .who { grid-column: 2; }
+  .delta dd { font-size: 28px; }
+  .exploded { padding-block: 90px 10px; } .stack3d .tagz { display: none; }
+}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Design proposal · for review before anything is built · 1 Dec 2026</p>
+    <h1>Everything <span>v5</span></h1>
+    <div class="hero-grid">
+      <div>
+        <p class="lead">A from-scratch rebuild of your Nuvio setup. One catalogue addon replaces four, every rail follows one set of rules, and every folder gets a cover with a headliner: the star of a defining film standing in front of the folder’s name, like a magazine cover.</p>
+      </div>
+      <div class="stage">
+        <div id="heroTile"></div>
+        <p class="hint">Move across the cover. The layers shift at their own depth, the still pushes in and a light pass crosses the name. That is the hover loop every folder gets.</p>
+      </div>
+    </div>
+    <dl class="delta" aria-label="Before and after">
+      <div><dt>Catalogue addons</dt><dd><s>4</s><b>1</b></dd></div>
+      <div><dt>Addon rows on Home</dt><dd><s>81</s><b>3</b></dd></div>
+      <div><dt>Collection rows</dt><dd><s>7</s><b>11</b></dd></div>
+      <div><dt>Folders</dt><dd><s>78</s><b id="nFolders">135</b></dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <section id="now">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What you have today</p>
+        <h2>Four addons doing overlapping jobs</h2>
+        <p class="body">Read from the Nuvio app on this Mac (desktop 0.1.39) and from each addon’s live manifest.</p>
+      </div>
+      <div class="scroll">
+        <table class="addons">
+          <thead><tr><th>Addon</th><th class="n">Catalogs</th><th class="n">Rows on Home</th><th>In v5</th></tr></thead>
+          <tbody>
+            <tr><td><b>Everything Metadata</b><small>AIOMetadata 4.2.3 · ElfHosted</small></td><td class="n">187</td><td class="n">0</td>
+              <td class="plan"><span class="tag keep">Rebuilt</span><br>Configured again from scratch and becomes the only catalogue addon.</td></tr>
+            <tr><td><b>TMDB Discover+</b><small>2.14.7 · ElfHosted</small></td><td class="n">317</td><td class="n">77</td>
+              <td class="plan"><span class="tag drop">Retired</span><br>Its Indian catalogs move into Everything Metadata and into Nuvio’s own TMDB sources. Nothing you use is lost.</td></tr>
+            <tr><td><b>Cinemeta</b><small>3.0.14 · Stremio</small></td><td class="n">8</td><td class="n">4</td>
+              <td class="plan"><span class="tag">Kept quiet</span><br>Stays installed as a metadata fallback. Its Popular and Featured rows leave Home.</td></tr>
+            <tr><td><b>Nuvio for Mac</b><small>desktop 0.1.39 installed</small></td><td class="n">–</td><td class="n">–</td>
+              <td class="plan"><span class="tag lamp">Update</span><br>0.1.41 (30 Nov) fixes a crash when animated collection covers scroll off screen. The new covers animate, so update first.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="findings">
+        <div class="finding"><span class="big">81</span><p>addon rows sit on Home under your collections. 52 of them are single-franchise rows from TMDB Discover+, such as Dhoom Collection and Golmaal Collection.</p></div>
+        <div class="finding"><span class="big">2×</span><p>Movies and series are split everywhere. “Popular Action” is two rails, so a folder shows six rails for three ideas.</p></div>
+        <div class="finding"><span class="big">5</span><p>services are built twice, once in each addon: JioHotstar, SonyLIV, ZEE5, Sun NXT and aha.</p></div>
+        <div class="finding"><span class="big">0</span><p>of your 504 catalogs ask for landscape cards, so the wide cards with clear logos that you switched on in Nuvio never appear.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="addon">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The catalogue addon</p>
+        <h2>Everything Metadata v5</h2>
+        <p class="lead">One AIOMetadata configuration does all the catalogue work, and every rail in every folder follows one of eight recipes. A recipe has the same name, the same card shape and the same rule wherever it appears, so “New” always means out in the last 90 days.</p>
+      </div>
+      <div class="flow" role="img" aria-label="Sources feed Everything Metadata v5, which feeds Nuvio's collections, Home rows and search">
+        <div class="col">
+          <p class="eyebrow">Sources</p>
+          <div class="chip">TMDB <small>films, series, art</small></div>
+          <div class="chip">MDBList <small>curated lists</small></div>
+          <div class="chip">FlixPatrol <small>daily Top 10s</small></div>
+          <div class="chip">MyAnimeList <small>anime</small></div>
+          <div class="chip">IMDb <small>ratings</small></div>
+          <div class="chip">Fanart.tv <small>clear logos</small></div>
+        </div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="core">
+          <h3>Everything Metadata v5</h3>
+          <ul>
+            <li><b>Metadata</b>TMDB for films and series, MyAnimeList for anime with filler and recap episodes marked, IMDb ratings.</li>
+            <li><b>Rails</b>Eight recipes. Movies and series merge into one rail, alternating and de-duplicated.</li>
+            <li><b>Living dates</b>“New” and “Coming Soon” use rolling windows counted from today, so they never go stale.</li>
+            <li><b>Card shape</b>Top 10, Trending and Coming Soon ask for landscape cards; the rest stay posters.</li>
+            <li><b>Art</b>Textless backdrops, Fanart.tv clear logos, clean posters.</li>
+          </ul>
+        </div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="col">
+          <p class="eyebrow">In Nuvio</p>
+          <div class="chip">Collections <small id="nFolders2">11 rows · 135 folders</small></div>
+          <div class="chip">Home rows <small>3</small></div>
+          <div class="chip">Search <small>titles, people, anime, AI</small></div>
+          <div class="chip">More Like This <small>on every title</small></div>
+        </div>
+      </div>
+      <div class="native"><b>Some rails need no addon at all.</b>Universes, stars, directors and studio originals use Nuvio’s own TMDB sources (collections, people, networks). Nuvio reads them straight from TMDB, so they are always current and cost the addon nothing.</div>
+
+      <h3 style="margin: 56px 0 16px">The eight rail recipes</h3>
+      <div class="scroll">
+        <table class="recipes">
+          <thead><tr><th>Rail</th><th>Card</th><th>Rule</th><th>Built from</th><th>Refresh</th></tr></thead>
+          <tbody>
+            <tr><td>Top 10 Today</td><td><span class="shape sh-land"><i></i>landscape</span></td><td class="rr">The day’s chart, ranked</td><td class="src">FlixPatrol: Kenya, US, India</td><td class="ref">daily</td></tr>
+            <tr><td>Trending</td><td><span class="shape sh-land"><i></i>landscape</span></td><td class="rr">Most watched this week, movies and series together</td><td class="src">TMDB trending, genre-filtered</td><td class="ref">12 h</td></tr>
+            <tr><td>New</td><td><span class="shape sh-post"><i></i>poster</span></td><td class="rr">Out in the last 90 days, at least 20 votes</td><td class="src">Discover, rolling window</td><td class="ref">daily</td></tr>
+            <tr><td>Popular</td><td><span class="shape sh-post"><i></i>poster</span></td><td class="rr">Most popular now, movies and series alternating</td><td class="src">MDBList and TMDB, merged</td><td class="ref">daily</td></tr>
+            <tr><td>Top Rated</td><td><span class="shape sh-post"><i></i>poster</span></td><td class="rr">Highest rated, with a vote floor set per genre</td><td class="src">MDBList and TMDB</td><td class="ref">weekly</td></tr>
+            <tr><td>Hidden Gems</td><td><span class="shape sh-post"><i></i>poster</span></td><td class="rr">Rated 7.2 or higher with 80 to 1,500 votes</td><td class="src">Discover</td><td class="ref">weekly</td></tr>
+            <tr><td>Classics</td><td><span class="shape sh-post"><i></i>poster</span></td><td class="rr">Before 1990, highest rated</td><td class="src">Discover</td><td class="ref">weekly</td></tr>
+            <tr><td>Coming Soon</td><td><span class="shape sh-land"><i></i>landscape</span></td><td class="rr">Out in the next 60 days</td><td class="src">Discover, rolling window</td><td class="ref">daily</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="body" style="margin-top: 14px; font-size: 14px">Genre rails leave out Animation (it has its own folder) and series rails leave out news, talk, reality and soap. I checked the Action rails against TMDB today: without the Animation rule, Hidden Gems filled with cartoons.</p>
+
+      <div class="cols-3" style="margin-top: 48px">
+        <div class="card">
+          <p class="eyebrow">On Home</p>
+          <h3>Three rows, not 81</h3>
+          <ul><li>Top 10 in Kenya Today</li><li>New &amp; Hot, across every service</li><li>Coming Soon</li></ul>
+          <p>Everything else lives inside the collections, which sit above these rows.</p>
+        </div>
+        <div class="card">
+          <p class="eyebrow">Settings</p>
+          <h3>How titles look</h3>
+          <ul><li>English, Kenya region for availability</li><li>Clean posters (see open choices)</li><li>Textless backdrops, clear logos from Fanart.tv</li><li>Anime by MyAnimeList, filler marked</li></ul>
+        </div>
+        <div class="card">
+          <p class="eyebrow">Search</p>
+          <h3>Find anything</h3>
+          <ul><li>Movies and series</li><li>People, from cast or crew</li><li>Anime, by MyAnimeList</li><li>AI search: describe what you want to watch</li></ul>
+        </div>
+      </div>
+
+      <h3 style="margin: 56px 0 16px">Where TMDB Discover+’s 317 catalogs go</h3>
+      <div class="scroll">
+        <table class="moves">
+          <thead><tr><th class="n">Count</th><th>Catalogs</th><th>Become</th></tr></thead>
+          <tbody>
+            <tr><td class="n">73</td><td>Indian Home rows, languages and genres</td><td>The eight Indian Cinema folders, with the same rail recipes as every other folder</td></tr>
+            <tr><td class="n">52</td><td>Franchise collections</td><td>Six Indian universes in Universes, plus one Indian Franchises folder with every other saga as a rail in release order</td></tr>
+            <tr><td class="n">49</td><td>“Starring …” rows</td><td>Indian stars in the Stars row. Any other actor is one tap away on a title’s cast list.</td></tr>
+            <tr><td class="n">30</td><td>“Directed by …” rows</td><td>Indian directors in the Directors row, the same way</td></tr>
+            <tr><td class="n">26</td><td>Indian streaming services</td><td>Service folders in Streaming, built once</td></tr>
+            <tr><td class="n">36</td><td>Production houses</td><td>Left out. Their films are already in the folders above.</td></tr>
+            <tr><td class="n">51</td><td>Decades, search and the rest</td><td>Indian decades become Classics rails; search moves to Everything Metadata</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="map">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The collection</p>
+        <h2>Eleven rows, in Home order</h2>
+        <p class="body">Each row is a Nuvio collection pinned to the top of Home. Kenya leads the Top 10s; Kenyan cinema and filmmakers sit inside African, Stars and Directors.</p>
+      </div>
+      <div class="map" id="mapRows"></div>
+      <div class="maplegend"><span><b style="color: var(--lamp)">●</b> cover drawn on this page</span><span>Rows: folder opens as rails · Grid, All tab: folder opens as a tabbed grid</span></div>
+    </div>
+  </section>
+
+  <section id="look">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The look</p>
+        <h2>Headliner</h2>
+        <p class="lead">Every folder has a headliner. The star of a defining film stands in front of the folder’s name, so the Home reads like a stack of magazine covers, and each one has real depth when it moves.</p>
+      </div>
+      <div class="look-grid">
+        <div class="exploded" id="exploded">
+          <div class="stack3d" id="stack3d"></div>
+        </div>
+        <div style="display: grid; gap: 24px">
+          <ol class="layers">
+            <li><div><b>Still</b><span>A textless TMDB backdrop, 1920 px or larger, dimmed to 60% so the star outshines it.</span></div></li>
+            <li><div><b>Glow</b><span>The folder’s colour, lit softly behind the star.</span></div></li>
+            <li><div><b>Name</b><span>Mona Sans Black, always 86% of the cover’s width (56% beside a portrait). Its width axis stretches “Sci-Fi” and condenses “Mind-Benders”, so every name fills the same measure.</span></div></li>
+            <li><div><b>Headliner</b><span>The star, cut out of the same still by macOS Vision, lit a touch brighter, casting a soft shadow on the name.</span></div></li>
+            <li><div><b>Finish</b><span>A floor shade, a vignette and a one-pixel glass edge that catches the focus ring.</span></div></li>
+          </ol>
+          <div><button class="btn" id="assemble" type="button" aria-pressed="false">Assemble the layers</button></div>
+        </div>
+      </div>
+
+      <div class="rules">
+        <div class="rule"><b>The name stays readable</b><p>Before a cover is drawn, Vision measures how much of each letter the star covers. The star may cover up to 26% of the name and half of one letter, never the first or last letter, and never most of any letter in a name of four letters or fewer. Logos stay 98.5% clear.</p></div>
+        <div class="rule"><b>Stills are chosen for headroom</b><p>For every folder the builder scores up to eight textless stills of the film and keeps the one where the star overlaps the name the right amount. On this page it found one for 49 of 63 covers.</p></div>
+        <div class="rule"><b>Otherwise the name steps forward</b><p>When no still leaves room, the name moves in front of the star. You can spot these below, for example Wizarding World, Spy Universe and Sci-Fi. The full build will look harder for stills with room before it falls back.</p></div>
+        <div class="rule"><b>No film twice</b><p>Across all 135 covers a film appears once, so no two folders look alike. Kenya appears twice: Lupita Nyong’o among the stars and Wanuri Kahiu among the directors.</p></div>
+      </div>
+
+      <div class="templates" id="templates"></div>
+
+      <dl class="motion">
+        <div><dt>Hover loop</dt><dd>4 s, 48 frames, 640 × 360 animated WebP</dd></div>
+        <div><dt>Depth</dt><dd>Still drifts 0.7×, name 0.55×, star 1.5× against the pointer</dd></div>
+        <div><dt>Push and light</dt><dd>5% push-in; one light pass crosses the name</dd></div>
+        <div><dt>Frame 0</dt><dd>Is the still cover, so nothing jumps when the loop starts. The iPhone loops it while visible.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="home" class="screen-band">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Your Home</p>
+        <h2>On the Mac</h2>
+        <p class="body">Tiles at Nuvio’s real size and shape. Scroll each row sideways, and move over any cover to see its loop.</p>
+      </div>
+      <div class="mac">
+        <div class="mac-bar"><i></i><i></i><i></i><span>Home</span></div>
+        <div class="mac-body">
+          <nav class="side" aria-label="Mock sidebar">
+            <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>
+          </nav>
+          <div class="feed" id="macFeed">
+            <div class="banner" id="banner"></div>
+          </div>
+        </div>
+      </div>
+      <p class="mac-note">Mockup. The app frame is simplified; the covers are the real designs. The banner shows this week’s most-watched action title from TMDB.</p>
+
+      <div class="phone-grid" style="margin-top: clamp(64px, 8vw, 110px)">
+        <div class="sec-head" style="margin: 0">
+          <p class="eyebrow">Your Home</p>
+          <h2>On the iPhone</h2>
+          <p class="body">A folder tile is 206 points wide on an iPhone. Because every name is fitted to the tile’s width, the names still read at a glance at that size. The small labels above some names are extras; nothing depends on them.</p>
+          <p class="body">On the iPhone the hover loop plays by itself while the tile is on screen.</p>
+        </div>
+        <div class="phone"><div class="phone-in"><div class="notch"></div><div class="feed" id="phoneFeed"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="folder">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Inside a folder</p>
+        <h2>Action, as the recipes build it today</h2>
+        <p class="body">These titles came live from TMDB on 1 December 2026 using the v5 rules, so this is what the folder would show now. Wide rails ask Nuvio for landscape cards with the title’s clear logo; the rest are posters.</p>
+      </div>
+      <div class="folder">
+        <div class="fhead" id="fhead"></div>
+        <div id="rails"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="choices">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Open choices</p>
+        <h2>Four things for you to decide</h2>
+        <p class="body">I’ll build with the recommended option unless you pick another.</p>
+      </div>
+      <div class="choices">
+        <div class="choice"><h3>How many rows</h3><ul>
+          <li><span class="tag lamp">Recommended</span><span>All 11 rows, 135 folders</span></li>
+          <li><span class="tag">Lighter</span><span>8 rows: leave out Stars, Directors and Decades</span></li></ul></div>
+        <div class="choice"><h3>Rating badges on posters</h3><ul>
+          <li><span class="tag lamp">Recommended</span><span>Clean posters; ratings show on the title page</span></li>
+          <li><span class="tag">As now</span><span>IMDb badge on every poster (TopPoster)</span></li></ul></div>
+        <div class="choice"><h3>TMDB Discover+</h3><ul>
+          <li><span class="tag lamp">Recommended</span><span>Remove it once v5 is in</span></li>
+          <li><span class="tag">Keep</span><span>Keep it installed, with its 77 rows off Home</span></li></ul></div>
+        <div class="choice"><h3>Top 10 regions</h3><ul>
+          <li><span class="tag lamp">Recommended</span><span>Kenya for Netflix, the US for global services, India for JioHotstar and ZEE5</span></li>
+          <li><span class="tag">Kenya first</span><span>Kenya wherever FlixPatrol has a Kenyan chart</span></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="build">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">After you say go</p>
+        <h2>How it gets built</h2>
+      </div>
+      <ol class="steps">
+        <li><div><b>Build the Everything Metadata v5 configuration</b><p>One file you import on AIOMetadata’s configure page. Your API keys and logins stay as they are.</p></div><span class="who">me, then you import</span></li>
+        <li><div><b>Check every rail</b><p>A script reads each rail and drops any that returns fewer than eight titles, the way “Hidden Gems” was checked above.</p></div><span class="who">me</span></li>
+        <li><div><b>Choose stills and render 135 covers and 135 hover loops</b><p>The headroom scorer picks each still, I review every cover by eye, and the loops render from the same layers.</p></div><span class="who">me</span></li>
+        <li><div><b>Publish under tag v5 and write the Nuvio import file</b><p>A new tag, because Nuvio caches covers by address.</p></div><span class="who">me</span></li>
+        <li><div><b>Switch over in Nuvio</b><p>Update Nuvio to 0.1.41, import the collection, remove TMDB Discover+, hide Cinemeta’s rows. Importing replaces the collections on the profile.</p></div><span class="who">you, about 5 minutes</span></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Checked against Nuvio desktop 0.1.39 for Mac: folders are 16:9 tiles, an animated cover plays on hover, and a catalog’s poster shape decides landscape or poster cards. Addon numbers come from the live manifests on 1 Dec 2026.</p>
+    <p>Stills, portraits and logos are from TMDB and belong to their owners; they are used here only to show the design. Service logos appear on the covers of the folders named after those services.</p>
+  </div>
+</footer>
+
+<script src="tiles.js"></script>
+<script>
+(function () {
+  const $ = (s) => document.querySelector(s);
+  const rows = V5.ROWS;
+  const byKey = {};
+  for (const r of rows) for (const t of r.tiles) if (t.k) byKey[t.k] = t;
+  const nFolders = rows.reduce((n, r) => n + r.tiles.length + r.more.length, 0);
+  $("#nFolders").textContent = nFolders;
+  $("#nFolders2").textContent = `${rows.length} rows · ${nFolders} folders`;
+
+  // hero
+  $("#heroTile").innerHTML = V5.html(byKey["genres--action"]);
+  $("#heroTile .hl").classList.add("auto");
+  $("#heroTile .hl").addEventListener("pointerenter", (e) => e.currentTarget.classList.remove("auto"), { once: true });
+
+  // map
+  const fmt = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const label = (t) => (t.t === "chart" ? (t.ke ? "Kenya · Netflix" : t.name) : (t.kick && t.t === "person" ? `${t.kick} ${t.name}` : (Array.isArray(t.name) ? t.name.join(" ") : t.name)));
+  const nice = { "uni--mcu": "Marvel Cinematic Universe", "uni--kgf": "K.G.F", "the-canon--imdb-top-250": "IMDb Top 250", "canon--letterboxd-250": "Letterboxd 250", "around-the-world--indian": "Tollywood" };
+  $("#mapRows").innerHTML = rows.map((r, i) => `
+    <div class="maprow">
+      <span class="no">${String(i + 1).padStart(2, "0")}</span>
+      <div><h3>${fmt(r.title)}</h3><p class="meta">${r.tiles.length + r.more.length} folders · ${fmt(r.mode)} · ${r.kind} covers</p>
+        <div class="rails">${r.rails.map((x) => `<span>${fmt(x)}</span>`).join("")}</div></div>
+      <div class="folders">${r.tiles.map((t) => `<span class="drawn">${fmt(nice[t.k] || label(t))}</span>`).join("")}${r.more.map((m) => `<span>${fmt(m)}</span>`).join("")}</div>
+    </div>`).join("");
+
+  // exploded layers: five planes, each one layer of the same cover
+  const demo = byKey["genres--romance"];
+  const layerOnly = (keep) => {
+    const wrap = document.createElement("div");
+    wrap.innerHTML = V5.html(demo);
+    const hl = wrap.firstElementChild;
+    for (const l of [...hl.children]) {
+      const cls = [...l.classList].find((c) => ["plate", "glow", "name", "subj", "fin", "sweep"].includes(c));
+      if (cls !== keep) l.remove();
+    }
+    if (keep !== "plate") hl.classList.add("ghost");
+    return hl.outerHTML;
+  };
+  const planes = [["plate", "1 · still"], ["glow", "2 · glow"], ["name", "3 · name"], ["subj", "4 · headliner"], ["fin", "5 · finish"]];
+  $("#stack3d").innerHTML = planes.map(([k, t]) => `<div class="plane">${layerOnly(k)}<span class="tagz">${t}</span></div>`).join("");
+  $("#assemble").addEventListener("click", (e) => {
+    const shut = $("#exploded").classList.toggle("shut");
+    e.currentTarget.textContent = shut ? "Take the layers apart" : "Assemble the layers";
+    e.currentTarget.setAttribute("aria-pressed", String(shut));
+  });
+
+  // templates
+  const tpls = [
+    ["Scene", "genres--horror", "Genres, moods, languages, the Canon and decades. A star from a defining film in front of the name."],
+    ["Brand", "streaming-services--netflix", "Streaming services. The service’s own logo is the name; its flagship show stands in front."],
+    ["Chart", null, "Top 10s. The numerals are the name, the service stands in front of them, and the region is the label."],
+    ["Saga", "uni--middle-earth", "Universes. The title logo where the saga has one, set in type where it does not."],
+    ["Portrait", "dir--x", "Stars in colour, directors in black and white, over a still from their films."],
+  ];
+  const tplTile = (k) => k === null ? V5.html(rows[0].tiles[0]) : k === "dir--x" ? V5.html(rows.find((r) => r.id === "directors").tiles[2]) : V5.html(byKey[k]);
+  $("#templates").innerHTML = tpls.map(([n, k, d]) => `<div class="tpl">${tplTile(k)}<b>${n}</b><p>${d}</p></div>`).join("");
+
+  // Home on the Mac and the phone
+  const shelf = (r) => `<div class="shelf"><h4>${fmt(r.title)}<small>${r.tiles.length + r.more.length} folders</small></h4><div class="strip">${r.tiles.map((t) => V5.html(t)).join("")}</div></div>`;
+  $("#macFeed").insertAdjacentHTML("beforeend", rows.map(shelf).join(""));
+  $("#phoneFeed").innerHTML = ["top10", "universes", "stars", "world"].map((id) => shelf(rows.find((r) => r.id === id))).join("");
+
+  // inside the Action folder, from rails.json
+  $("#fhead").innerHTML = `${V5.html(byKey["genres--action"])}<div><h3>Action</h3><p>Opens as rails · 6 rails · movies and series together</p></div>`;
+  const rules = { Trending: "most watched this week", Popular: "movies and series alternating", New: "out since 2 Sep 2026 · 20+ votes",
+                  "Top Rated": "highest rated · 4,000+ votes", "Hidden Gems": "7.2+ with 80 to 1,500 votes", Classics: "before 1990 · highest rated" };
+  fetch("rails.json").then((r) => r.json()).then((data) => {
+    const banner = data.Trending[0];
+    $("#banner").innerHTML = `<img class="bd" src="img/r/${banner.bd}" alt=""><div class="copy"><img src="img/r/${banner.logo}" alt="${fmt(banner.title)}"><p>Trending in Action this week</p><div class="btns"><span>Play</span><span>More info</span></div></div>`;
+    $("#rails").innerHTML = Object.entries(data).map(([name, items]) => `
+      <div class="rail"><h4>${name}<small>${rules[name] || ""}</small></h4><div class="strip">${items.map((it) => it.bd
+        ? `<div class="land" title="${fmt(it.title)}"><img class="bd" src="img/r/${it.bd}" alt="" loading="lazy"><img class="lg" src="img/r/${it.logo}" alt="${fmt(it.title)}" loading="lazy"></div>`
+        : `<div class="post"><img src="img/r/${it.poster}" alt="${fmt(it.title)}" loading="lazy">${it.media === "tv" ? "<span>SERIES</span>" : ""}<small>${fmt(it.title)}${it.year ? " · " + it.year : ""}</small></div>`).join("")}</div></div>`).join("");
+  }).catch(() => { $("#rails").innerHTML = `<p class="body" style="padding: 24px 32px">The rail data could not load. Reload the page to try again.</p>`; });
+
+  document.fonts.ready.then(() => { V5.fit(); V5.wire(); requestAnimationFrame(() => { V5.fit(); document.body.dataset.ready = "1"; }); });
+})();
+</script>

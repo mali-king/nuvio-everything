@@ -1,5 +1,69 @@
 # Nuvio Everything Collection
 
+## v5: Everything, rebuilt
+
+Eleven Home rows and 135 folders on one catalogue addon, **Everything Metadata v5** (AIOMetadata), with a
+**Headliner** cover for every folder: the star of a defining film stands in front of the folder's name, and every
+cover has a hover loop. Built for the Nuvio app (desktop 0.1.39 checked; update to 0.1.41 first, it fixes a crash
+with animated collection covers).
+
+| Row (Home order) | Folders | Opens as | Rails |
+|---|---|---|---|
+| Top 10 Today | 10 | grid with All tab | FlixPatrol: Kenya for Netflix, the US for global services, India for JioHotstar and ZEE5 |
+| Streaming | 16 | rows | Top 10 Today, New, Popular, Originals, Top Rated |
+| Universes | 21 | rows | Films in story order and series, from TMDB collections and keywords (Nuvio reads them itself) |
+| Genres | 12 | rows | Trending, Popular, New, Top Rated, Hidden Gems, Classics |
+| Indian Cinema | 8 | rows | In Cinemas Now, New on Streaming, Popular, Blockbusters, Top Rated, Series, Classics |
+| Around the World | 10 | rows | Trending, Popular, New, Top Rated, Series (Anime from MyAnimeList, African from Kenya, Nigeria and South Africa) |
+| Moods & Themes | 16 | grid with All tab | Popular, Top Rated, Series |
+| Stars | 16 | rows | Essentials, Newest, Top Rated |
+| Directors | 14 | rows | Essentials, Newest, Top Rated |
+| The Canon | 6 | grid with All tab | IMDb Top 250, Best Picture, Letterboxd 250, A24, Palme d'Or, Criterion |
+| Decades | 6 | grid with All tab | Most Watched, Top Rated, Series |
+
+497 rails: 306 from Everything Metadata, 191 that Nuvio reads from TMDB itself. Movies and series share one rail
+(AIOMetadata merges them, alternating and de-duplicated); "New" and "Coming Soon" use rolling date windows; Top 10,
+Trending and Coming Soon ask Nuvio for landscape cards. Every rail was checked against TMDB on 1 Dec 2026 and any
+with fewer than 8 titles left out (3 for a saga); `dist/v5/report.txt` lists each rail and its count.
+
+Three addon rows go on Home: **Top 10 in Kenya Today**, **New & Hot** and **Coming Soon**.
+
+### Files
+
+- `v5/everything-collections.min.json`: the Nuvio import file (paste its contents). `v5/everything-collections.json` is the same, indented.
+- `v5/covers/<row>/<folder>.webp`: 1600×900 covers. `v5/anim/<row>/<folder>.webp`: 576×324 hover loops (a Mac
+  tile at 2×), 40 frames at 10 fps, every frame a keyframe; frame 0 is the still.
+- The AIOMetadata import file is written to `dist/v5/everything-metadata-v5.json` and is not committed: it carries
+  your settings (API keys are left out and the import keeps the ones you have).
+- `build/v5/`: the pipeline. `design/v5/`: the design page and the cover engine.
+
+### Switching over
+
+1. Update Nuvio to 0.1.41.
+2. AIOMetadata configure page → Import → `dist/v5/everything-metadata-v5.json` → Save. It replaces the catalogs and
+   keeps your API keys and logins.
+3. Nuvio → Collections → Import → paste `v5/everything-collections.min.json`. Importing replaces the collections on
+   the profile.
+4. Remove TMDB Discover+; in Home settings hide Cinemeta's Popular and Featured rows.
+
+### Rebuilding
+
+```sh
+python3 -I build/v5/lookup.py                         # one-off TMDB / MDBList ids  -> build/v5/cache/ids.json
+python3 -I build/v5/spec.py https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/ --counts
+python3 -I build/v5/covers.py logos|design|cands|people   # art at 1920 px -> design/v5/final/
+node build/v5/export.cjs --score OUT.json             # score candidate stills; then covers.py pick PICKS.json
+node build/v5/export.cjs --place                      # place every name (design/v5/final/place.json)
+node build/v5/export.cjs v5                           # render covers and loops
+```
+
+`build/v5/spec.py` is the single spec: rows, folders, rails, rail recipes and each cover's still. The Headliner
+engine is `design/v5/site/tiles.js`: it fits every name to 86% of the cover's width with Mona Sans's width axis, and
+`V5.place()` measures how much of each letter the star covers (at most 26% of the name, never the first or last
+letter, logos 98.5% clear), moving the name or re-framing the still, or bringing the name in front.
+
+## Earlier versions
+
 Seven Home rows and 78 folders for Nuvio, built on one AIOMetadata addon, **Everything Metadata**
 (197 catalogs), with an Aurora Glass cover for every folder and an animated cover for each Top 10 folder.
 The Showcase look (tag v4) has a hover loop for every folder.
@@ -7,7 +71,7 @@ The Showcase look (tag v4) has a hover loop for every folder.
 Checked against Nuvio 1.1.39 for macOS (`Collection`, `CollectionFolder`, `TmdbCollectionSourceResolver`). The
 JSON passes the same checks as Nuvio's `validateImportModel`.
 
-## What's in it
+### v1–v4: what's in it
 
 | Row (Home order) | Folders | Opens as | Built from |
 |---|---|---|---|
@@ -35,7 +99,7 @@ JSON passes the same checks as Nuvio's `validateImportModel`.
   New showed the same titles.
 - Christmas leads Moods & Themes; Spooky Season moved to the end until October.
 
-## Files
+### Files
 
 - `everything-collections.min.json`: the file to import (paste its contents).
 - `everything-collections.json`: the same, indented, for reading and diffs.
@@ -44,7 +108,7 @@ JSON passes the same checks as Nuvio's `validateImportModel`.
   The Mac plays it while you hover a tile; the iPhone loops it.
 - `build/` and `board/`: the pipeline that produced all of it.
 
-## Other looks (tag v2)
+### Other looks (tag v2)
 
 The same collection with four other cover designs. Every folder, row and source is identical to the
 Aurora Glass file; only the covers change, so you can switch looks by importing a different file.
@@ -68,13 +132,13 @@ Tag v4 updates Showcase: the v4 rows above, and a hover loop for every folder (`
 Each look has `covers/` (1600×900) and `anim/` (the 12 Top 10 hover loops) beside its import file, served from
 `raw.githubusercontent.com/mali-king/nuvio-everything/<tag>/styles/<look>/`.
 
-## Before you import
+### Before you import
 
 - Install Everything Metadata in Nuvio first. Nuvio only resolves an addon row when an installed addon's
   manifest declares that catalog.
 - Importing replaces the collections on the profile.
 
-## Rebuilding
+### Rebuilding
 
 ```sh
 python3 -I build/everything.py <everything-config.json> https://raw.githubusercontent.com/mali-king/nuvio-everything/<tag>/

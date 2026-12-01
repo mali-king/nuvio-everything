@@ -1,0 +1,98 @@
+/* Headliner: the v5 folder cover. A 16:9 tile of stacked layers, back to front:
+   plate (textless still) · glow (folder colour) · name (fitted type, a logo or the Top 10 numerals)
+   · sweep (light pass on hover) · subject (the Vision cut-out) · finish (floor, vignette, glass edge).
+   Hover moves the layers at different speeds (--mx, --my in -1..1), the way the loops are exported. */
+@property --mx { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --my { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --push { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+.hl { --ac: #ffffff; --hy: 44%; --py: 0%; --pxo: 0%; --z: 1.04; --pb: .6;
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; max-width: 100%;
+  overflow: hidden; border-radius: var(--hl-r, 10px); container-type: inline-size; isolation: isolate;
+  background: #050506; color: #fff;
+  transition: --mx .6s cubic-bezier(.2,.7,.2,1), --my .6s cubic-bezier(.2,.7,.2,1), --push .8s cubic-bezier(.2,.7,.2,1); }
+.hl.live { transition: --push .8s cubic-bezier(.2,.7,.2,1); }
+.hl .lyr { position: absolute; inset: 0; pointer-events: none;
+  transform: translate(calc(var(--mx) * var(--d, 0) * 1cqw), calc(var(--my) * var(--d, 0) * .55cqw))
+             scale(calc(1 + var(--push) * var(--pz, .03))); }
+.hl .plate { --d: -.7; --pz: .05; }
+.hl .glow { --d: -.35; }
+.hl .name, .hl .num { --d: .55; --pz: .025; }
+.hl .subj, .hl .front { --d: 1.5; --pz: .06; }
+.hl .fin, .hl .sweep { --d: 0; --pz: 0; }
+
+.hl .plate img, .hl .subj img.reg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  transform: translate(var(--pxo), var(--py)) scale(var(--z)); transform-origin: 50% 50%; }
+.hl .plate img { filter: brightness(var(--pb)) saturate(.92) contrast(1.08); }
+.hl .glow { inset: -10%; background: radial-gradient(40% 55% at var(--gx, 50%) var(--gy, 48%), color-mix(in srgb, var(--ac) 62%, transparent), transparent 72%);
+  mix-blend-mode: screen; opacity: .5; }
+.hl .subj img.reg { filter: drop-shadow(0 0 1.4cqw rgba(0,0,0,.6)) brightness(1.07) contrast(1.05); }
+
+/* the name */
+.hl .nm { position: absolute; left: var(--hx, 50%); top: var(--hy); transform: translate(-50%, -50%);
+  display: flex; flex-direction: column; align-items: var(--al, center); gap: .9cqw; }
+.hl .fit { display: block; font-family: "Mona Sans", "Helvetica Neue", Arial, sans-serif; font-weight: 900;
+  line-height: .8; text-transform: uppercase; letter-spacing: -.012em; white-space: nowrap; padding-top: .06em;
+  background: linear-gradient(180deg, #fff 0%, #fff 52%, color-mix(in srgb, #fff 76%, var(--ac)) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 .3cqw 1.2cqw rgba(0,0,0,.35)); }
+.hl .fit.nocase { text-transform: none; }
+.hl .kick { font: 600 2.5cqw/1 "Geist Mono", ui-monospace, Menlo, monospace; letter-spacing: .24em; text-transform: uppercase;
+  color: rgba(255,255,255,.92); text-shadow: 0 .2cqw 1cqw rgba(0,0,0,.6); padding-left: .24em; }
+.hl .lg { display: block; width: var(--lw, 70cqw); height: var(--lh, 26cqw); object-fit: contain;
+  filter: drop-shadow(0 .4cqw 1.6cqw rgba(0,0,0,.5)); }
+.hl .lg.white { filter: brightness(0) invert(1) drop-shadow(0 .4cqw 1.6cqw rgba(0,0,0,.5)); }
+
+/* the light pass */
+.hl .sweep { background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.0) 42%, rgba(255,250,235,.32) 50%, rgba(255,255,255,0) 58%, transparent 62%);
+  background-size: 260% 100%; background-position: 130% 0; mix-blend-mode: overlay; opacity: 0; }
+.hl.on .sweep { animation: hl-sweep 2.4s cubic-bezier(.45,.05,.3,1) .1s 1 both; }
+@keyframes hl-sweep { 0% { opacity: 1; background-position: 130% 0; } 100% { opacity: 1; background-position: -30% 0; } }
+
+/* finish */
+.hl .fin { background:
+    linear-gradient(0deg, rgba(0,0,0,.5) 0%, transparent 34%),
+    radial-gradient(125% 100% at 50% 45%, transparent 58%, rgba(0,0,0,.5) 100%); }
+.hl .fin::after { content: ""; position: absolute; inset: 0; border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.09), inset 0 1px 0 rgba(255,255,255,.16); }
+
+/* When the star would hide too much of the name, the name comes forward */
+.hl .name { z-index: 1; } .hl .sweep { z-index: 2; } .hl .subj, .hl .front { z-index: 3; } .hl .fin { z-index: 4; }
+.hl.fore .name { z-index: 3; } .hl.fore .subj { z-index: 2; }
+
+/* Portrait: a star or director in front of their name, over a dimmed still from their films */
+.hl.t-person .nm { left: 6cqw; transform: translate(0, -50%); align-items: flex-start; }
+.hl.t-person .kick { padding-left: .3cqw; }
+.hl.t-person { --pb: .4; --hy: 58%; }
+.hl.t-person .plate img { filter: brightness(var(--pb)) saturate(.85) contrast(1.05) blur(.25cqw); }
+/* the portrait dissolves into the floor, so a photo's cropped shoulders never show a hard edge */
+.hl.t-person .pt { -webkit-mask-image: linear-gradient(to top, transparent 0%, rgba(0,0,0,.55) 13%, #000 34%); mask-image: linear-gradient(to top, transparent 0%, rgba(0,0,0,.55) 13%, #000 34%); }
+.hl.t-person .pt { position: absolute; bottom: 0; right: var(--pr, 2%); height: var(--ph, 112%); width: auto;
+  filter: drop-shadow(0 0 1.6cqw rgba(0,0,0,.65)) brightness(1.04); transform: translateY(var(--pdy, 0)); }
+.hl.t-person.bw .pt { filter: grayscale(1) contrast(1.12) brightness(1.05) drop-shadow(0 0 1.6cqw rgba(0,0,0,.65)); }
+.hl.t-person.bw .plate img { filter: brightness(var(--pb)) saturate(.7) contrast(1.05) blur(.25cqw); }
+
+/* Chart: the Top 10. The numerals are the name; the service stands in front of them */
+.hl.t-chart .bgc { background:
+    radial-gradient(70% 120% at 72% 50%, color-mix(in srgb, var(--c1) 70%, transparent) 0%, transparent 70%),
+    radial-gradient(60% 90% at 15% 110%, color-mix(in srgb, var(--c2) 90%, transparent) 0%, transparent 70%),
+    linear-gradient(160deg, color-mix(in srgb, var(--c2) 50%, #000) 0%, #030304 75%); }
+.hl.t-chart .num span { position: absolute; right: 3cqw; top: 50%; transform: translateY(-50%);
+  font: 900 78cqw/.74 "Mona Sans", "Helvetica Neue", Arial, sans-serif; font-stretch: 78%; letter-spacing: -.04em;
+  background: linear-gradient(180deg, rgba(255,255,255,.96) 8%, color-mix(in srgb, var(--c1) 55%, #fff) 60%, color-mix(in srgb, var(--c1) 70%, transparent) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; opacity: .92; }
+.hl.t-chart.ke .num span { background: linear-gradient(180deg, #111 0 30%, #fff 30% 35%, #c8102e 35% 64%, #fff 64% 69%, #0a7a3d 69% 100%);
+  -webkit-background-clip: text; background-clip: text; opacity: 1;
+  filter: drop-shadow(0 0 .2cqw rgba(255,255,255,.55)); }
+.hl.t-chart .front .stack { position: absolute; left: 6cqw; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 2.4cqw; align-items: flex-start; }
+.hl.t-chart .front .lg { width: var(--lw, 44cqw); height: var(--lh, 16cqw); object-position: left center;
+  filter: drop-shadow(0 .6cqw 2.2cqw rgba(0,0,0,.7)); }
+.hl.t-chart .front .lg.white { filter: brightness(0) invert(1) drop-shadow(0 .6cqw 2.2cqw rgba(0,0,0,.7)); }
+.hl.t-chart .kick { font-size: 2.9cqw; }
+.hl.t-chart .kick { color: rgba(255,255,255,.78); text-shadow: 0 0 .6cqw rgba(0,0,0,.9), 0 .2cqw 1.4cqw rgba(0,0,0,.8); }
+.hl.t-chart .kick b { color: #fff; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hl, .hl .lyr { transition: none !important; }
+  .hl.on .sweep { animation: none; }
+}

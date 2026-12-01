@@ -1,0 +1,129 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Everything v5 cover</title>
+<!-- Draws Everything v5 covers with the Headliner engine (site/tiles.js) from dist/v5/folders.json and the art in final/.
+     Served from the repo root:
+       cover.html?k=<row--slug>   one cover, full window (1600x900 for the still); window.setT(t) poses its hover loop
+                                  at t in [0, 1), t = 0 being the still; window.renderReady turns true once drawn
+       cover.html?sheet=1         every cover at 480 px with V5.place() run on each; window.PLACED holds the result
+       cover.html?cands=1         the candidates in final/../site/cand5 scored the same way; window.PLACED per candidate -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,200..900&family=Geist+Mono:wght@400..700&family=Noto+Sans+Devanagari:wght@700&family=Noto+Sans+Telugu:wght@700&family=Noto+Sans+Tamil:wght@700&family=Noto+Sans+Malayalam:wght@700&family=Noto+Sans+Kannada:wght@700&family=Noto+Sans+Bengali:wght@700&family=Noto+Sans+Gurmukhi:wght@700&family=Noto+Sans+KR:wght@700&family=Noto+Sans+JP:wght@700&family=Noto+Sans+SC:wght@700&display=swap">
+<link rel="stylesheet" href="site/tiles.css">
+<style>
+html, body { margin: 0; background: #000; }
+body.one .hl { --hl-r: 0px; width: 100vw; height: 100vh; aspect-ratio: auto; }
+body.sheet { background: #0b0b0d; color: #aaa; font: 11px "Geist Mono", monospace; padding: 16px; }
+.sheet-grid { display: grid; grid-template-columns: repeat(4, 480px); gap: 14px 12px; }
+.sheet-grid .hl { width: 480px; }
+.cap { margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cap.fore { color: #f3c26b; }
+h2 { color: #f3c26b; font: 600 13px "Geist Mono", monospace; margin: 18px 0 8px; }
+.hl .kick.script { font-family: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans Gurmukhi", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", sans-serif; letter-spacing: .04em; font-size: 3.3cqw; font-weight: 700; text-transform: none; padding-left: 0; }
+/* while frames are captured, nothing eases on its own */
+body.render .hl, body.render .hl .lyr { transition: none !important; animation: none !important; }
+body.render .hl .sweep { animation: none !important; }
+</style>
+<div id="out"></div>
+<script>window.V5_RETUNE = true;</script>
+<script src="site/tiles.js"></script>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const data = await (await fetch("../../dist/v5/folders.json")).json();
+  let place = {};
+  try { place = await (await fetch("final/place.json", { cache: "no-store" })).json(); } catch (_) {}
+  const out = document.getElementById("out");
+
+  // Logos are sized by area, so wide, square and tall marks read alike.
+  const ratio = {};
+  await Promise.all([...new Set(Object.values(data.covers).map((c) => c.logo).filter(Boolean))].map((l) => new Promise((res) => {
+    const i = new Image(); i.onload = () => { ratio[l] = i.naturalWidth / i.naturalHeight; res(); }; i.onerror = res; i.src = `final/l/${l}.webp`;
+  })));
+  const logoBox = (l, chart) => {
+    const ar = ratio[l] || 3, area = chart ? 620 : 1150;
+    let w = Math.sqrt(area * ar), h = w / ar;
+    const maxW = chart ? 46 : 74, maxH = chart ? 20 : 30;
+    if (w > maxW) { w = maxW; h = w / ar; } if (h > maxH) { h = maxH; w = h * ar; }
+    return { lw: w.toFixed(1) + "cqw", lh: h.toFixed(1) + "cqw" };
+  };
+
+  function tile(key, c, override) {
+    const p = override || place[key];
+    const base = { k: key, ac: c.ac, name: c.name, kick: c.kick || undefined, script: c.script, nocase: c.nocase, fs: c.fs };
+    let t;
+    if (c.t === "chart") t = { t: "chart", logo: c.logo, c1: c.c1, c2: c.c2, where: c.where, ke: c.ke, white: c.white, name: c.name, ...logoBox(c.logo, true) };
+    else if (c.t === "brand") t = { ...base, t: "brand", logo: c.logo, white: c.white || c.logo === "uni--star-wars", ...logoBox(c.logo) };
+    else if (c.t === "person") t = { ...base, t: "person", pk: key, bw: c.bw };
+    else t = { ...base, t: "scene" };
+    if (p && p.hy !== undefined) Object.assign(t, { hy: p.hy + "%", z: p.z, pxo: p.px * 100 + "%", py: p.py * 100 + "%", fore: p.fore ?? p.front });
+    return t;
+  }
+
+  if (q.get("k")) {
+    document.body.className = "one";
+    const key = q.get("k");
+    out.innerHTML = V5.html(tile(key, data.covers[key]), "final/");
+    await document.fonts.ready;
+    await Promise.all([...document.images].map((i) => i.decode().catch(() => null)));
+    V5.fit();
+    const el = out.querySelector(".hl"), sweep = el.querySelector(".sweep");
+    // The hover loop, as a function of t: the layers swing once left-right at their own depths, the still pushes in
+    // and out, and one light pass crosses the name. Every term is 0 at t = 0, so frame 0 is the still.
+    window.setT = (t) => {
+      document.body.classList.add("render");
+      const s = Math.sin(2 * Math.PI * t), c = (1 - Math.cos(2 * Math.PI * t)) / 2;
+      el.style.setProperty("--mx", (0.9 * s).toFixed(4));
+      el.style.setProperty("--my", (-0.4 * Math.sin(4 * Math.PI * t) * c).toFixed(4));
+      el.style.setProperty("--push", c.toFixed(4));
+      const p = Math.min(1, Math.max(0, (t - 0.1) / 0.55));
+      sweep.style.opacity = p > 0 && p < 1 ? "1" : "0";
+      sweep.style.backgroundPosition = `${130 - 160 * p}% 0`;
+    };
+    window.setT(0);
+    window.renderReady = true;
+    return;
+  }
+
+  document.body.className = "sheet";
+  const cands = q.get("cands") ? await (await fetch("../../design/v5/work/cand5/index.json")).json() : null;
+  const only = q.get("only") ? new Set(q.get("only").split(",")) : null;
+  if (cands) {
+    // Each candidate is drawn as its folder's cover, with art from site/cand5.
+    const grid = document.createElement("div"); grid.className = "sheet-grid"; out.append(grid);
+    for (const [key, v] of Object.entries(cands)) {
+      for (let n = 0; n < v.paths.length; n++) {
+        const id = `${key}-${n}`, c = data.covers[key];
+        if (only && !only.has(id)) continue;
+        const t = { ...tile(key, c, {}), k: id, base: "site/cand5/" };
+        delete t.hy;
+        const d = document.createElement("div"); d.innerHTML = V5.html(t, "final/") + `<div class="cap">${id}</div>`;
+        if (!d.querySelector("img.reg")) continue;
+        grid.append(d);
+      }
+    }
+  } else {
+    for (const [title, row] of data.rows) {
+      out.insertAdjacentHTML("beforeend", `<h2>${title}</h2>`);
+      const grid = document.createElement("div"); grid.className = "sheet-grid"; out.append(grid);
+      for (const [key, c] of Object.entries(data.covers)) {
+        if (c.row !== row) continue;
+        const d = document.createElement("div");
+        d.innerHTML = V5.html(tile(key, c, q.get("retune") ? {} : undefined), "final/") + `<div class="cap">${key}</div>`;
+        grid.append(d);
+      }
+    }
+  }
+  await document.fonts.ready;
+  await Promise.all([...document.images].map((i) => i.decode().catch(() => null)));
+  V5.fit();
+  if (q.get("retune") || cands) {
+    // Remove baked placement so place() measures from the default height.
+    window.PLACED = await V5.place();
+    for (const [id, v] of Object.entries(window.PLACED)) {
+      const cap = document.querySelector(`.hl[data-id="${id}"]`)?.parentElement.querySelector(".cap");
+      if (cap) { cap.textContent = `${id} · cost ${v.cost} · cov ${Math.round(v.cov * 100)}%${v.front ? " · NAME IN FRONT" : ""}`; cap.classList.toggle("fore", v.front); }
+    }
+  }
+  document.body.dataset.ready = "1";
+})().catch((e) => { window.renderError = String(e); document.body.dataset.ready = "1"; });
+</script>
