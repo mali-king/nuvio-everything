@@ -4,8 +4,8 @@
     "title": "Top 10 Today",
     "backdropImageUrl": null,
     "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
+    "viewMode": "ROWS",
+    "showAllTab": false,
     "folders": [
       {
         "id": "d39fdf3f-18af-5b14-9c49-bf5a4302c5f8",
@@ -17,7 +17,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.netflix.ke.movie",
-            "catalogName": "Netflix Top 10 · Kenya · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -27,7 +27,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.netflix.ke.series",
-            "catalogName": "Netflix Top 10 · Kenya · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -53,7 +53,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.netflix.us.movie",
-            "catalogName": "Netflix Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -63,7 +63,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.netflix.us.series",
-            "catalogName": "Netflix Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -89,7 +89,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.amazon-prime.us.movie",
-            "catalogName": "Prime Video Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -99,7 +99,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.amazon-prime.us.series",
-            "catalogName": "Prime Video Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -125,7 +125,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.disney.us.movie",
-            "catalogName": "Disney+ Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -135,7 +135,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.disney.us.series",
-            "catalogName": "Disney+ Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -161,7 +161,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.hbo-max.us.movie",
-            "catalogName": "HBO Max Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -171,7 +171,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.hbo-max.us.series",
-            "catalogName": "HBO Max Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -197,7 +197,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.apple-tv.us.movie",
-            "catalogName": "Apple TV Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -207,7 +207,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.apple-tv.us.series",
-            "catalogName": "Apple TV Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -233,7 +233,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.paramount.us.movie",
-            "catalogName": "Paramount+ Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -243,7 +243,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.paramount.us.series",
-            "catalogName": "Paramount+ Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -269,7 +269,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "flixpatrol.crunchyroll.us.all",
-            "catalogName": "Crunchyroll Top 10",
+            "catalogName": "Top 10",
             "title": "Top 10",
             "genre": null
           }
@@ -295,7 +295,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "flixpatrol.hotstar.in.all",
-            "catalogName": "JioHotstar Top 10 · India",
+            "catalogName": "Top 10",
             "title": "Top 10",
             "genre": null
           }
@@ -321,7 +321,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "flixpatrol.zee5.in.all",
-            "catalogName": "ZEE5 Top 10 · India",
+            "catalogName": "Top 10",
             "title": "Top 10",
             "genre": null
           }
@@ -377,7 +377,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.26ad4dda39d5",
-            "catalogName": "Netflix · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -387,7 +387,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e9cef63bbb81",
-            "catalogName": "Netflix · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -408,7 +408,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.435868e50772",
-            "catalogName": "Netflix · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -454,7 +454,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2c5aa56d90ef",
-            "catalogName": "Prime Video · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -464,7 +464,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e576d77b0570",
-            "catalogName": "Prime Video · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -485,7 +485,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.75344f4641c8",
-            "catalogName": "Prime Video · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -531,7 +531,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.38014101b4d6",
-            "catalogName": "Disney+ · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -541,7 +541,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.fcf9f433cbdc",
-            "catalogName": "Disney+ · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -562,7 +562,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.1b28115553b9",
-            "catalogName": "Disney+ · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -608,7 +608,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.06bd41c4f318",
-            "catalogName": "HBO Max · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -618,7 +618,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.354d1ad13ee3",
-            "catalogName": "HBO Max · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -640,7 +640,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.86e73d85cae2",
-            "catalogName": "HBO Max · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -686,7 +686,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.f3bc6abfb6ca",
-            "catalogName": "Apple TV · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -696,7 +696,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.db22d928d3e1",
-            "catalogName": "Apple TV · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -717,7 +717,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.48e6ac3e360b",
-            "catalogName": "Apple TV · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -763,7 +763,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.51c1c9cd899a",
-            "catalogName": "Paramount+ · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -773,7 +773,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.88be3e9b6354",
-            "catalogName": "Paramount+ · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -794,7 +794,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.a5bb72a3f0f7",
-            "catalogName": "Paramount+ · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -820,7 +820,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.hulu.us.movie",
-            "catalogName": "Hulu Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -830,7 +830,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.hulu.us.series",
-            "catalogName": "Hulu Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -840,7 +840,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.99b46061d3d0",
-            "catalogName": "Hulu · New This Month",
+            "catalogName": "New This Month",
             "title": "New This Month",
             "genre": null
           },
@@ -850,7 +850,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3af3a5415443",
-            "catalogName": "Hulu · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -871,7 +871,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.763282317ec5",
-            "catalogName": "Hulu · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -897,7 +897,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.peacock.us.movie",
-            "catalogName": "Peacock Top 10 · Movies",
+            "catalogName": "Top 10",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -907,7 +907,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.peacock.us.series",
-            "catalogName": "Peacock Top 10 · Series",
+            "catalogName": "Top 10",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -917,7 +917,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.c2ee4e6e88d3",
-            "catalogName": "Peacock · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -927,7 +927,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8f6265504df0",
-            "catalogName": "Peacock · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -948,7 +948,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2b80123a7873",
-            "catalogName": "Peacock · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -984,7 +984,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.18cc1c48d28c",
-            "catalogName": "Crunchyroll · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -994,7 +994,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8c37be5c44f6",
-            "catalogName": "Crunchyroll · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1015,7 +1015,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.de5329e44b09",
-            "catalogName": "Crunchyroll · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -1041,7 +1041,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.a1982ba8b6ff",
-            "catalogName": "MUBI · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1051,7 +1051,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.6fb8e2c3c093",
-            "catalogName": "MUBI · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1112,7 +1112,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.a7eda23ca52b",
-            "catalogName": "JioHotstar · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1122,7 +1122,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.65a34dfaa18e",
-            "catalogName": "JioHotstar · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1185,7 +1185,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.900eeb51a1f2",
-            "catalogName": "SonyLIV · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1195,7 +1195,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.9047912d5995",
-            "catalogName": "SonyLIV · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1267,7 +1267,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.47bc29f925e1",
-            "catalogName": "ZEE5 · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1277,7 +1277,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.97b313920db9",
-            "catalogName": "ZEE5 · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1339,7 +1339,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e448f723deb0",
-            "catalogName": "aha · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1349,7 +1349,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.58d596f6e937",
-            "catalogName": "aha · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1399,7 +1399,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.6a80adac0754",
-            "catalogName": "Sun NXT · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1409,7 +1409,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.4928f568c196",
-            "catalogName": "Sun NXT · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -1447,7 +1447,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.d4a55ba1b39a",
-            "catalogName": "Hoichoi · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -1457,7 +1457,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.6c6fe63c0f6c",
-            "catalogName": "Hoichoi · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2474,7 +2474,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.90e741c7ff44",
-            "catalogName": "Action · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2484,7 +2484,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.dea501c30533",
-            "catalogName": "Action · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2494,7 +2494,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.42bd92a001dc",
-            "catalogName": "Action · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2504,7 +2504,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.7f11ff1a54da",
-            "catalogName": "Action · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -2514,7 +2514,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.5f70977cbb4a",
-            "catalogName": "Action · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -2553,7 +2553,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8b325c2d16ae",
-            "catalogName": "Comedy · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2563,7 +2563,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.83ab04d5d729",
-            "catalogName": "Comedy · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2573,7 +2573,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.895fc9980118",
-            "catalogName": "Comedy · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2583,7 +2583,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.84eac6fb9ed7",
-            "catalogName": "Comedy · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -2593,7 +2593,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e4b23d51f277",
-            "catalogName": "Comedy · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -2632,7 +2632,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e3592fd05081",
-            "catalogName": "Drama · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2642,7 +2642,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.ebf601fea487",
-            "catalogName": "Drama · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2652,7 +2652,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.c9807d40ab33",
-            "catalogName": "Drama · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2662,7 +2662,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e20a1e9578cb",
-            "catalogName": "Drama · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -2672,7 +2672,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.1f979358774c",
-            "catalogName": "Drama · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -2711,7 +2711,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.thriller-trending.v5x083",
-            "catalogName": "Thriller · Trending · Movies",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2721,7 +2721,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.b110d133f28a",
-            "catalogName": "Thriller · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2731,7 +2731,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.4af78e0f1afe",
-            "catalogName": "Thriller · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2753,7 +2753,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.thriller-gems.v5x085",
-            "catalogName": "Thriller · Hidden Gems · Movies",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -2792,7 +2792,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.0aefc32d9532",
-            "catalogName": "Crime · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2802,7 +2802,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.a8eb8a0a3c9e",
-            "catalogName": "Crime · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2812,7 +2812,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.6c28908888ec",
-            "catalogName": "Crime · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2822,7 +2822,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.eb383e95c0e3",
-            "catalogName": "Crime · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -2832,7 +2832,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.efcbf14dc149",
-            "catalogName": "Crime · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -2871,7 +2871,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.horror-trending.v5x098",
-            "catalogName": "Horror · Trending · Movies",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2881,7 +2881,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.5e075454dffc",
-            "catalogName": "Horror · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2891,7 +2891,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.be12413c320b",
-            "catalogName": "Horror · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2901,7 +2901,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.245100c95d80",
-            "catalogName": "Horror · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -2911,7 +2911,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.horror-gems.v5x099",
-            "catalogName": "Horror · Hidden Gems · Movies",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -2950,7 +2950,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2ed16cc209ee",
-            "catalogName": "Sci-Fi · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -2960,7 +2960,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.47b4efe8aa29",
-            "catalogName": "Sci-Fi · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -2970,7 +2970,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3c88af0e6edd",
-            "catalogName": "Sci-Fi · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -2980,7 +2980,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8c1c8a6e561a",
-            "catalogName": "Sci-Fi · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -2990,7 +2990,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.a7e235ad9c68",
-            "catalogName": "Sci-Fi · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -3029,7 +3029,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.0ca8a33cb178",
-            "catalogName": "Fantasy · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -3039,7 +3039,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.31288caa309d",
-            "catalogName": "Fantasy · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3049,7 +3049,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.64d3194248dd",
-            "catalogName": "Fantasy · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -3059,7 +3059,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.1243aa2ea894",
-            "catalogName": "Fantasy · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -3069,7 +3069,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.39f7af8d8c03",
-            "catalogName": "Fantasy · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -3108,7 +3108,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.romance-trending.v5x117",
-            "catalogName": "Romance · Trending · Movies",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -3118,7 +3118,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.43ba59178bab",
-            "catalogName": "Romance · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3128,7 +3128,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.70f4919fb16d",
-            "catalogName": "Romance · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -3150,7 +3150,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.romance-gems.v5x119",
-            "catalogName": "Romance · Hidden Gems · Movies",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -3189,7 +3189,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.812165586077",
-            "catalogName": "Mystery · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -3199,7 +3199,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.beeb6516612b",
-            "catalogName": "Mystery · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3209,7 +3209,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.9aaca6149527",
-            "catalogName": "Mystery · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -3219,7 +3219,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.b5b98f83adef",
-            "catalogName": "Mystery · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -3229,7 +3229,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.433e4a087ea6",
-            "catalogName": "Mystery · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -3268,7 +3268,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.7c4f0fa4687b",
-            "catalogName": "Animation · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -3278,7 +3278,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3053d1845a48",
-            "catalogName": "Animation · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3288,7 +3288,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.03b0037c5afb",
-            "catalogName": "Animation · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -3298,7 +3298,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2b2c188fc9b8",
-            "catalogName": "Animation · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -3308,7 +3308,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.60734dc58720",
-            "catalogName": "Animation · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           },
@@ -3346,7 +3346,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.9d025813270b",
-            "catalogName": "Documentary · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -3356,7 +3356,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.b4c362f83e6a",
-            "catalogName": "Documentary · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3366,7 +3366,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8d44cbf9d1f3",
-            "catalogName": "Documentary · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -3376,7 +3376,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.0bde14afbf07",
-            "catalogName": "Documentary · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -3386,7 +3386,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8e14bbb73708",
-            "catalogName": "Documentary · Hidden Gems",
+            "catalogName": "Hidden Gems",
             "title": "Hidden Gems",
             "genre": null
           }
@@ -3422,7 +3422,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.bollywood-cinemas.v5x140",
-            "catalogName": "Bollywood · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -3432,7 +3432,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.bollywood-streaming.v5x141",
-            "catalogName": "Bollywood · New on Streaming",
+            "catalogName": "New on Streaming",
             "title": "New on Streaming",
             "genre": null
           },
@@ -3442,7 +3442,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.f44ef2001bf5",
-            "catalogName": "Bollywood · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3512,7 +3512,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.tollywood-cinemas.v5x148",
-            "catalogName": "Tollywood · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -3522,7 +3522,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.tollywood-streaming.v5x149",
-            "catalogName": "Tollywood · New on Streaming",
+            "catalogName": "New on Streaming",
             "title": "New on Streaming",
             "genre": null
           },
@@ -3532,7 +3532,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.0a5f14212771",
-            "catalogName": "Tollywood · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3602,7 +3602,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.kollywood-cinemas.v5x156",
-            "catalogName": "Kollywood · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -3612,7 +3612,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.kollywood-streaming.v5x157",
-            "catalogName": "Kollywood · New on Streaming",
+            "catalogName": "New on Streaming",
             "title": "New on Streaming",
             "genre": null
           },
@@ -3622,7 +3622,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.c54f0dcaa715",
-            "catalogName": "Kollywood · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3692,7 +3692,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.mollywood-cinemas.v5x164",
-            "catalogName": "Mollywood · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -3702,7 +3702,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.mollywood-streaming.v5x165",
-            "catalogName": "Mollywood · New on Streaming",
+            "catalogName": "New on Streaming",
             "title": "New on Streaming",
             "genre": null
           },
@@ -3712,7 +3712,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.395db3427d0d",
-            "catalogName": "Mollywood · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3782,7 +3782,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.sandalwood-cinemas.v5x172",
-            "catalogName": "Sandalwood · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -3792,7 +3792,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.deb869629d5c",
-            "catalogName": "Sandalwood · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3862,7 +3862,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.bengali-cinemas.v5x180",
-            "catalogName": "Bengali · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -3872,7 +3872,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.0e930160a4c1",
-            "catalogName": "Bengali · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -3942,7 +3942,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.f0653ca2fe79",
-            "catalogName": "Marathi · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4012,7 +4012,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "tmdb.discover.movie.punjabi-cinemas.v5x196",
-            "catalogName": "Punjabi · In Cinemas Now",
+            "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
@@ -4022,7 +4022,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.7ca12fe1181f",
-            "catalogName": "Punjabi · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4150,7 +4150,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.b09a9adf636c",
-            "catalogName": "K-Drama · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4160,7 +4160,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.1a8ec971e28a",
-            "catalogName": "K-Drama · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4170,7 +4170,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.132995414f25",
-            "catalogName": "Korean · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           }
@@ -4196,7 +4196,7 @@
             "addonName": "Everything Metadata",
             "type": "anime",
             "catalogId": "mal.airing",
-            "catalogName": "Anime · Airing Now",
+            "catalogName": "Airing Now",
             "title": "Airing Now",
             "genre": null
           },
@@ -4206,7 +4206,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.751dd29fe7d6",
-            "catalogName": "Anime · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4216,7 +4216,7 @@
             "addonName": "Everything Metadata",
             "type": "anime",
             "catalogId": "mal.most_popular",
-            "catalogName": "Anime · Most Popular",
+            "catalogName": "Most Popular",
             "title": "Most Popular",
             "genre": null
           },
@@ -4226,7 +4226,7 @@
             "addonName": "Everything Metadata",
             "type": "anime",
             "catalogId": "mal.top_anime",
-            "catalogName": "Anime · Top Rated",
+            "catalogName": "Top Rated",
             "title": "Top Rated",
             "genre": null
           },
@@ -4236,7 +4236,7 @@
             "addonName": "Everything Metadata",
             "type": "anime",
             "catalogId": "mal.upcoming",
-            "catalogName": "Anime · Next Season",
+            "catalogName": "Next Season",
             "title": "Next Season",
             "genre": null
           },
@@ -4246,7 +4246,7 @@
             "addonName": "Everything Metadata",
             "type": "anime",
             "catalogId": "mal.top_movies",
-            "catalogName": "Anime · Top Films",
+            "catalogName": "Films",
             "title": "Films",
             "genre": null
           }
@@ -4272,7 +4272,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.02cca65475c5",
-            "catalogName": "Japanese · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4282,7 +4282,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.4f48768815db",
-            "catalogName": "Japanese · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4292,7 +4292,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.d45d45c236ad",
-            "catalogName": "Japanese · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4342,7 +4342,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3bcaf1ed9dcb",
-            "catalogName": "Chinese · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4352,7 +4352,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e00b68a7c1db",
-            "catalogName": "Chinese · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4362,7 +4362,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.5041777a96bb",
-            "catalogName": "Chinese · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4412,7 +4412,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3d8529f5caa8",
-            "catalogName": "Spanish · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4422,7 +4422,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2cfcca4b8ddd",
-            "catalogName": "Spanish · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4432,7 +4432,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.1cb619511191",
-            "catalogName": "Spanish · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4481,7 +4481,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.4ac1494e6e80",
-            "catalogName": "French · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4491,7 +4491,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.bb07d5d16c49",
-            "catalogName": "French · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4501,7 +4501,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2104176cffc9",
-            "catalogName": "French · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4550,7 +4550,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.60ec095c7d81",
-            "catalogName": "Turkish · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4560,7 +4560,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.23f9612f7903",
-            "catalogName": "Turkish · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4570,7 +4570,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2a42a4258bce",
-            "catalogName": "Turkish · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4619,7 +4619,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3861be8b2fbc",
-            "catalogName": "Nordic Noir · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4629,7 +4629,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.cb0da972183b",
-            "catalogName": "Nordic Noir · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4680,7 +4680,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.e403243d19ef",
-            "catalogName": "British · Trending",
+            "catalogName": "Trending",
             "title": "Trending",
             "genre": null
           },
@@ -4690,7 +4690,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.b365b6f7791f",
-            "catalogName": "British · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4700,7 +4700,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.a24a866ebe61",
-            "catalogName": "British · New",
+            "catalogName": "New",
             "title": "New",
             "genre": null
           },
@@ -4748,8 +4748,8 @@
     "title": "Moods & Themes",
     "backdropImageUrl": null,
     "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
+    "viewMode": "ROWS",
+    "showAllTab": false,
     "folders": [
       {
         "id": "3fe3314b-4f1b-5fba-94c8-4ff7749e52ae",
@@ -4761,7 +4761,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8e5d91b237c0",
-            "catalogName": "Christmas · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4810,7 +4810,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.f0501e2afae9",
-            "catalogName": "Feel-Good · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4897,7 +4897,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.dc31c3ecd204",
-            "catalogName": "Edge of Your Seat · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4948,7 +4948,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.b857f4518dd0",
-            "catalogName": "Mind-Benders · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -4997,7 +4997,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.77c1f621bd56",
-            "catalogName": "Laugh Out Loud · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5047,7 +5047,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.73912c449b13",
-            "catalogName": "Tearjerkers · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5096,7 +5096,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.d53e93412e11",
-            "catalogName": "Family Night · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5145,7 +5145,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.263fc311eaff",
-            "catalogName": "Heists · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5194,7 +5194,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.c3a39c0d2b6a",
-            "catalogName": "Time Travel · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5243,7 +5243,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.be79b8a9b112",
-            "catalogName": "Spies · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5292,7 +5292,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.3261bdb0a220",
-            "catalogName": "Superheroes · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5341,7 +5341,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.8bc22ee1b66c",
-            "catalogName": "True Crime · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5390,7 +5390,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.bc5cec0ca038",
-            "catalogName": "True Stories · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5439,7 +5439,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.faff37557ff3",
-            "catalogName": "Space · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -5488,7 +5488,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "merged.2a4d97f25254",
-            "catalogName": "Zombies · Popular",
+            "catalogName": "Popular",
             "title": "Popular",
             "genre": null
           },
@@ -6904,8 +6904,8 @@
     "title": "The Canon",
     "backdropImageUrl": null,
     "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
+    "viewMode": "ROWS",
+    "showAllTab": false,
     "folders": [
       {
         "id": "2d6bbc0d-cecd-5e90-945c-3eff4b15e160",
@@ -6917,7 +6917,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.12306",
-            "catalogName": "IMDb Top 250 · Movies",
+            "catalogName": "IMDb Top 250",
             "title": "Movies",
             "genre": null
           },
@@ -6927,7 +6927,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "mdblist.94576",
-            "catalogName": "IMDb Top 250 · Series",
+            "catalogName": "IMDb Top 250",
             "title": "Series",
             "genre": null
           }
@@ -6953,7 +6953,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.110942",
-            "catalogName": "Best Picture · Winners",
+            "catalogName": "Winners",
             "title": "Winners",
             "genre": null
           },
@@ -6963,7 +6963,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.84226",
-            "catalogName": "Best Picture · Nominees",
+            "catalogName": "Nominees",
             "title": "Nominees",
             "genre": null
           }
@@ -6989,7 +6989,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.10526",
-            "catalogName": "Letterboxd Top 250",
+            "catalogName": "Top 250",
             "title": "Top 250",
             "genre": null
           }
@@ -7041,7 +7041,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.99248",
-            "catalogName": "Palme d'Or",
+            "catalogName": "Every Winner",
             "title": "Every Winner",
             "genre": null
           }
@@ -7067,7 +7067,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.77495",
-            "catalogName": "Criterion Collection",
+            "catalogName": "The Collection",
             "title": "The Collection",
             "genre": null
           },
@@ -7077,7 +7077,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.13674",
-            "catalogName": "Criterion · New",
+            "catalogName": "New in the Collection",
             "title": "New in the Collection",
             "genre": null
           }
@@ -7100,8 +7100,8 @@
     "title": "Decades",
     "backdropImageUrl": null,
     "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
+    "viewMode": "ROWS",
+    "showAllTab": false,
     "folders": [
       {
         "id": "93396652-abe2-52f6-a4f1-b4587ab6becf",

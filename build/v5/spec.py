@@ -16,6 +16,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import sys
 import uuid
 
@@ -368,7 +369,7 @@ def t10_one(key):
 
 
 ROWS = [
-    ("Top 10 Today", "top-10-today", "TABBED_GRID", [
+    ("Top 10 Today", "top-10-today", "ROWS", [
         C("kenya", "Kenya", "netflix", "#d4101b", "#0b6b2a", "Kenya", t10_rails("netflix-ke"), ke=True),
         C("netflix", "Netflix", "netflix", "#e50914", "#3a0006", "US", t10_rails("netflix")),
         C("prime-video", "Prime Video", "prime-video", "#1a98ff", "#03204a", "US", t10_rails("prime-video"), white=True),
@@ -480,7 +481,7 @@ ROWS = [
                                                                      tv_extra={"with_origin_country": "GB"}, top_votes=2000), kick="UK"),
     ]),
     # Christmas leads in November and December.
-    ("Moods & Themes", "moods-and-themes", "TABBED_GRID", [
+    ("Moods & Themes", "moods-and-themes", "ROWS", [
         S("christmas", "Christmas", "movie:771", "#ff4d4d", mood_rails("christmas", "Christmas", kw("207317"), kw("207317"), 800, 5)),
         S("feel-good", "Feel-Good", "movie:346648", "#ffcc33", mood_rails("feel-good", "Feel-Good", kw("383896|275276|319357"), kw("383896|275276|319357"), 1000, 50)),
         S("date-night", "Date Night", "movie|Crazy Rich Asians|2018", "#ff7a9c", mood_rails("date-night", "Date Night", {"with_genres": "10749,35"}, None, 2000, 20, pop_votes=1000)),
@@ -532,7 +533,7 @@ ROWS = [
         P("sanjay-leela-bhansali", "Sanjay Leela Bhansali", "Bhansali", "#e8b46a", director("Sanjay Leela Bhansali"), "movie|Bajirao Mastani|2015", person_rails(director("Sanjay Leela Bhansali"), "dir", floor=20), kick="Sanjay Leela", bw=True),
         P("rajkumar-hirani", "Rajkumar Hirani", "Hirani", "#7aa6ff", director("Rajkumar Hirani"), "movie|3 Idiots|2009", person_rails(director("Rajkumar Hirani"), "dir", floor=20), kick="Rajkumar", bw=True),
     ]),
-    ("The Canon", "the-canon", "TABBED_GRID", [
+    ("The Canon", "the-canon", "ROWS", [
         S("imdb-top-250", "IMDb", "movie:238", "#f5c518", [rail("Movies", mdb(12306, "movie", "IMDb Top 250 · Movies")),
                                                              rail("Series", mdb(94576, "series", "IMDb Top 250 · Series"))],
           kick="Top 250", nocase=1, title="IMDb Top 250"),
@@ -548,7 +549,7 @@ ROWS = [
                                                                rail("New in the Collection", new_mdb(13674, "movie", "Criterion · New", "linvo", "criterion-new-movies", 1503))],
           kick="The Collection"),
     ]),
-    ("Decades", "decades", "TABBED_GRID", [
+    ("Decades", "decades", "ROWS", [
         S(f"{d}", n, still, ac, [rail("Most Watched", reuse(f"tmdb.discover.movie.the_{start}s.mgt7x0{31 + (start - 1970) // 10}", "movie", f"The {d}")),
                                  tm("Top Rated", "DISCOVER", "movie", sort="vote_average.desc", voteCountGte=tv_top,
                                     releaseDateGte=f"{start}-01-01", releaseDateLte=f"{start + 9}-12-31"),
@@ -768,6 +769,22 @@ def main():
                                     "title": f["title"], "sources": sources})
         out.append(coll)
 
+    # 2b. Nuvio titles an addon rail "<catalog name> - <type>" and ignores the rail title in the collection, so each
+    #     catalog takes its rail's name ("Top 10 - Movies", "Popular - All"); the three Home rows keep theirs.
+    #     Card shape is left to Nuvio: rails follow the profile's landscape setting, so no catalog asks for landscape
+    #     art (a landscape-flagged catalog sends wide art that a portrait card crops).
+    named = set()
+    for coll in out:
+        for f in coll["folders"]:
+            for s_ in f["sources"]:
+                cat = s_.get("_cat")
+                if not cat or id(cat) in named or cat in HOME:
+                    continue
+                named.add(id(cat))
+                name = re.sub(r" (Movies|Series)$", "", s_["title"]) or s_["title"]
+                cat["name"] = f["title"] if name in ("Movies", "Series") else name  # "IMDb Top 250 - Movies"
+                s_["catalogName"] = cat["name"]
+
     # 3. the addon config: Home rows, then every catalog a kept rail reads (and its merge sources), in row order
     used = []
 
@@ -786,6 +803,9 @@ def main():
             for s in f["sources"]:
                 if "_cat" in s:
                     use(s.pop("_cat"))
+
+    for c in used:
+        (c.get("metadata") or {}).pop("posterShape", None)
 
     backup = json.load(open(BACKUP))
     cfg = copy.deepcopy(backup["config"])

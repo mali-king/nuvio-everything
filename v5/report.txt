@@ -1,5 +1,5 @@
 
-== Top 10 Today (TABBED_GRID)
+== Top 10 Today (ROWS)
   Kenya                  Top 10 Movies          flixpatrol.netflix.ke.movie                          
   Kenya                  Top 10 Series          flixpatrol.netflix.ke.series                         
   Netflix                Top 10 Movies          flixpatrol.netflix.us.movie                          
@@ -355,7 +355,7 @@
   British                Top Rated              tmdb discover (fixed rule)                              259
   British                Series                 tmdb discover (fixed rule)                              2027
 
-== Moods & Themes (TABBED_GRID)
+== Moods & Themes (ROWS)
   Christmas              Popular                merged.8e5d91b237c0                                  471
   Christmas              Top Rated              tmdb discover (fixed rule)                              105
   Christmas              Series                 tmdb discover (fixed rule)                              46
@@ -498,7 +498,7 @@
   Rajkumar Hirani        Newest                 tmdb director                                        16
   Rajkumar Hirani        Top Rated              tmdb director                                        12
 
-== The Canon (TABBED_GRID)
+== The Canon (ROWS)
   IMDb Top 250           Movies                 mdblist.12306                                        250
   IMDb Top 250           Series                 mdblist.94576                                        250
   Best Picture           Winners                mdblist.110942                                       99
@@ -509,7 +509,7 @@
   Criterion              The Collection         mdblist.77495                                        3040
   Criterion              New in the Collection  mdblist.13674                                        1503
 
-== Decades (TABBED_GRID)
+== Decades (ROWS)
   ’70s                   Most Watched           tmdb discover (fixed rule)                              1037
   ’70s                   Top Rated              tmdb discover                                        161
   ’70s                   Series                 tmdb discover                                        130

@@ -9,23 +9,25 @@ with animated collection covers).
 
 | Row (Home order) | Folders | Opens as | Rails |
 |---|---|---|---|
-| Top 10 Today | 10 | grid with All tab | FlixPatrol: Kenya for Netflix, the US for global services, India for JioHotstar and ZEE5 |
+| Top 10 Today | 10 | rows | FlixPatrol: Kenya for Netflix, the US for global services, India for JioHotstar and ZEE5 |
 | Streaming | 16 | rows | Top 10 Today, New, Popular, Originals, Top Rated |
 | Universes | 21 | rows | Films in story order and series, from TMDB collections and keywords (Nuvio reads them itself) |
 | Genres | 12 | rows | Trending, Popular, New, Top Rated, Hidden Gems, Classics |
 | Indian Cinema | 8 | rows | In Cinemas Now, New on Streaming, Popular, Blockbusters, Top Rated, Series, Classics |
 | Around the World | 10 | rows | Trending, Popular, New, Top Rated, Series (Anime from MyAnimeList, African from Kenya, Nigeria and South Africa) |
-| Moods & Themes | 16 | grid with All tab | Popular, Top Rated, Series |
+| Moods & Themes | 16 | rows | Popular, Top Rated, Series |
 | Stars | 16 | rows | Essentials, Newest, Top Rated |
 | Directors | 14 | rows | Essentials, Newest, Top Rated |
-| The Canon | 6 | grid with All tab | IMDb Top 250, Best Picture, Letterboxd 250, A24, Palme d'Or, Criterion |
-| Decades | 6 | grid with All tab | Most Watched, Top Rated, Series |
+| The Canon | 6 | rows | IMDb Top 250, Best Picture, Letterboxd 250, A24, Palme d'Or, Criterion |
+| Decades | 6 | rows | Most Watched, Top Rated, Series |
 
 508 rails: 207 from Everything Metadata, 301 that Nuvio reads from TMDB itself. ElfHosted's AIOMetadata takes at most
 200 enabled catalogs, so every rail with a fixed rule is one of Nuvio's own TMDB sources; the addon keeps what only it
 can do (195 catalogs): merged rails, rolling date windows, Hidden Gems, lists and charts. Movies and series share one rail
-(AIOMetadata merges them, alternating and de-duplicated); "New" and "Coming Soon" use rolling date windows; Top 10,
-Trending and Coming Soon ask Nuvio for landscape cards. Every rail was checked against TMDB on 1 Dec 2026 and any
+(AIOMetadata merges them, alternating and de-duplicated); "New" and "Coming Soon" use rolling date windows. Every
+folder opens as rails: Nuvio draws rails as landscape cards when the profile's landscape setting is on, while its grid
+view is always portrait. No catalog asks for landscape art, and each catalog is named after its rail, because Nuvio
+titles an addon rail "<catalog name> - <type>". Every rail was checked against TMDB on 1 Dec 2026 and any
 with fewer than 8 titles left out (3 for a saga); `dist/v5/report.txt` lists each rail and its count.
 
 Three addon rows go on Home: **Top 10 in Kenya Today**, **New & Hot** and **Coming Soon**.
@@ -83,7 +85,7 @@ JSON passes the same checks as Nuvio's `validateImportModel`.
 | Around the World | 9 | rows | K-Drama, Anime (MAL and MDBList), African and Made in Kenya; the rest by original language from TMDB |
 | Moods & Themes | 14 | grid with All tab | TMDB keywords: the addon's row, plus Series and Top Rated from TMDB |
 | The Canon | 5 | grid with All tab | IMDb Top 250, Best Picture, Letterboxd 250, A24, TMDB Top Rated |
-| Decades | 6 | grid with All tab | Most-voted films, Top Rated films and the most-watched series of each decade |
+| Decades | 6 | rows | Most-voted films, Top Rated films and the most-watched series of each decade |
 
 287 rows in all: 193 from Everything Metadata and 94 that Nuvio reads from TMDB itself.
 
