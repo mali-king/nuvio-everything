@@ -355,10 +355,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.39be9ba6c83f",
-            "catalogName": "Netflix Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.netflix.us.movie",
+            "catalogName": "Netflix Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.netflix.us.series",
+            "catalogName": "Netflix Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -422,10 +432,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.23b79ea98e7f",
-            "catalogName": "Prime Video Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.amazon-prime.us.movie",
+            "catalogName": "Prime Video Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.amazon-prime.us.series",
+            "catalogName": "Prime Video Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -489,10 +509,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.f17e5b01f0e2",
-            "catalogName": "Disney+ Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.disney.us.movie",
+            "catalogName": "Disney+ Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.disney.us.series",
+            "catalogName": "Disney+ Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -556,10 +586,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0c8def80039b",
-            "catalogName": "HBO Max Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.hbo-max.us.movie",
+            "catalogName": "HBO Max Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.hbo-max.us.series",
+            "catalogName": "HBO Max Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -624,10 +664,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.dafdac12d26d",
-            "catalogName": "Apple TV Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.apple-tv.us.movie",
+            "catalogName": "Apple TV Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.apple-tv.us.series",
+            "catalogName": "Apple TV Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -691,10 +741,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c88bd0442a63",
-            "catalogName": "Paramount+ Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.paramount.us.movie",
+            "catalogName": "Paramount+ Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.paramount.us.series",
+            "catalogName": "Paramount+ Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -758,10 +818,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.da6cf286fede",
-            "catalogName": "Hulu Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.hulu.us.movie",
+            "catalogName": "Hulu Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.hulu.us.series",
+            "catalogName": "Hulu Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -825,10 +895,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.bf622bf87a01",
-            "catalogName": "Peacock Top 10",
-            "title": "Top 10 Today",
+            "type": "movie",
+            "catalogId": "flixpatrol.peacock.us.movie",
+            "catalogName": "Peacock Top 10 · Movies",
+            "title": "Top 10 Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "flixpatrol.peacock.us.series",
+            "catalogName": "Peacock Top 10 · Series",
+            "title": "Top 10 Series",
             "genre": null
           },
           {
@@ -895,7 +975,7 @@
             "type": "all",
             "catalogId": "flixpatrol.crunchyroll.us.all",
             "catalogName": "Crunchyroll Top 10",
-            "title": "Top 10 Today",
+            "title": "Top 10",
             "genre": null
           },
           {
@@ -976,14 +1056,29 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.47f8c2d3db91",
-            "catalogName": "MUBI · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "11",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "11",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/mubi.webp",
@@ -1008,7 +1103,7 @@
             "type": "all",
             "catalogId": "flixpatrol.hotstar.in.all",
             "catalogName": "JioHotstar Top 10 · India",
-            "title": "Top 10 Today",
+            "title": "Top 10",
             "genre": null
           },
           {
@@ -1044,14 +1139,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c4daae79e3da",
-            "catalogName": "JioHotstar · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "2336",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "2336",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/jiohotstar.webp",
@@ -1101,14 +1211,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.4df17c8cfbb3",
-            "catalogName": "SonyLIV · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "237",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "237",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/sonyliv.webp",
@@ -1133,7 +1258,7 @@
             "type": "all",
             "catalogId": "flixpatrol.zee5.in.all",
             "catalogName": "ZEE5 Top 10 · India",
-            "title": "Top 10 Today",
+            "title": "Top 10",
             "genre": null
           },
           {
@@ -1168,14 +1293,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.474467c10362",
-            "catalogName": "ZEE5 · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "232",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "232",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/zee5.webp",
@@ -1226,14 +1366,16 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.831226c6e599",
-            "catalogName": "aha · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "532",
+              "voteCountGte": 25
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/aha.webp",
@@ -1272,14 +1414,16 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0e1ec89440d0",
-            "catalogName": "Sun NXT · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "309",
+              "voteCountGte": 25
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/sun-nxt.webp",
@@ -1328,16 +1472,6 @@
               "releaseDateGte": "2012-01-01",
               "withOriginCountry": "IN"
             }
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.78d47511b3bc",
-            "catalogName": "Hoichoi · Top Rated",
-            "title": "Top Rated",
-            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/hoichoi.webp",
@@ -2385,14 +2519,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.9ee500e2a2a7",
-            "catalogName": "Action · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "28",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/action.webp",
@@ -2461,14 +2598,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3a75f8af96f5",
-            "catalogName": "Comedy · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/comedy.webp",
@@ -2537,14 +2677,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c359f775afe3",
-            "catalogName": "Drama · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "18",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/drama.webp",
@@ -2567,7 +2710,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.thriller-trending.v5x086",
+            "catalogId": "tmdb.discover.movie.thriller-trending.v5x083",
             "catalogName": "Thriller · Trending · Movies",
             "title": "Trending",
             "genre": null
@@ -2593,34 +2736,39 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.thriller-top.v5x087",
-            "catalogName": "Thriller · Top Rated · Movies",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "53",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.thriller-gems.v5x088",
+            "catalogId": "tmdb.discover.movie.thriller-gems.v5x085",
             "catalogName": "Thriller · Hidden Gems · Movies",
             "title": "Hidden Gems",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.thriller-classics.v5x089",
-            "catalogName": "Thriller · Classics · Movies",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "53",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/thriller.webp",
@@ -2689,14 +2837,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.9154dde5bfbd",
-            "catalogName": "Crime · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/crime.webp",
@@ -2719,7 +2870,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.horror-trending.v5x102",
+            "catalogId": "tmdb.discover.movie.horror-trending.v5x098",
             "catalogName": "Horror · Trending · Movies",
             "title": "Trending",
             "genre": null
@@ -2759,20 +2910,23 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.horror-gems.v5x103",
+            "catalogId": "tmdb.discover.movie.horror-gems.v5x099",
             "catalogName": "Horror · Hidden Gems · Movies",
             "title": "Hidden Gems",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.horror-classics.v5x104",
-            "catalogName": "Horror · Classics · Movies",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "27",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/horror.webp",
@@ -2841,14 +2995,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8d7d24310b73",
-            "catalogName": "Sci-Fi · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "878",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/sci-fi.webp",
@@ -2917,14 +3074,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c02dd8f70737",
-            "catalogName": "Fantasy · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "14",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/fantasy.webp",
@@ -2947,7 +3107,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.romance-trending.v5x123",
+            "catalogId": "tmdb.discover.movie.romance-trending.v5x117",
             "catalogName": "Romance · Trending · Movies",
             "title": "Trending",
             "genre": null
@@ -2973,34 +3133,39 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.romance-top.v5x124",
-            "catalogName": "Romance · Top Rated · Movies",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10749",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.romance-gems.v5x125",
+            "catalogId": "tmdb.discover.movie.romance-gems.v5x119",
             "catalogName": "Romance · Hidden Gems · Movies",
             "title": "Hidden Gems",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.romance-classics.v5x126",
-            "catalogName": "Romance · Classics · Movies",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10749",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/romance.webp",
@@ -3069,14 +3234,17 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.fb88f6f09e37",
-            "catalogName": "Mystery · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/mystery.webp",
@@ -3145,14 +3313,16 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.9b13e4e3421e",
-            "catalogName": "Animation · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "16",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 800
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/genres/animation.webp",
@@ -3251,7 +3421,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-cinemas.v5x149",
+            "catalogId": "tmdb.discover.movie.bollywood-cinemas.v5x140",
             "catalogName": "Bollywood · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3261,7 +3431,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-streaming.v5x150",
+            "catalogId": "tmdb.discover.movie.bollywood-streaming.v5x141",
             "catalogName": "Bollywood · New on Streaming",
             "title": "New on Streaming",
             "genre": null
@@ -3277,44 +3447,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-blockbusters.v5x153",
-            "catalogName": "Bollywood · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "hi"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-top.v5x154",
-            "catalogName": "Bollywood · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "voteCountGte": 300
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.bollywood-series.v5x155",
-            "catalogName": "Bollywood · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-classics.v5x156",
-            "catalogName": "Bollywood · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/bollywood.webp",
@@ -3337,7 +3511,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-cinemas.v5x157",
+            "catalogId": "tmdb.discover.movie.tollywood-cinemas.v5x148",
             "catalogName": "Tollywood · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3347,7 +3521,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-streaming.v5x158",
+            "catalogId": "tmdb.discover.movie.tollywood-streaming.v5x149",
             "catalogName": "Tollywood · New on Streaming",
             "title": "New on Streaming",
             "genre": null
@@ -3363,44 +3537,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-blockbusters.v5x161",
-            "catalogName": "Tollywood · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "te"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-top.v5x162",
-            "catalogName": "Tollywood · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "voteCountGte": 100
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.tollywood-series.v5x163",
-            "catalogName": "Tollywood · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-classics.v5x164",
-            "catalogName": "Tollywood · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/tollywood.webp",
@@ -3423,7 +3601,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-cinemas.v5x165",
+            "catalogId": "tmdb.discover.movie.kollywood-cinemas.v5x156",
             "catalogName": "Kollywood · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3433,7 +3611,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-streaming.v5x166",
+            "catalogId": "tmdb.discover.movie.kollywood-streaming.v5x157",
             "catalogName": "Kollywood · New on Streaming",
             "title": "New on Streaming",
             "genre": null
@@ -3449,44 +3627,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-blockbusters.v5x169",
-            "catalogName": "Kollywood · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "ta"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-top.v5x170",
-            "catalogName": "Kollywood · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "voteCountGte": 100
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.kollywood-series.v5x171",
-            "catalogName": "Kollywood · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-classics.v5x172",
-            "catalogName": "Kollywood · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/kollywood.webp",
@@ -3509,7 +3691,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-cinemas.v5x173",
+            "catalogId": "tmdb.discover.movie.mollywood-cinemas.v5x164",
             "catalogName": "Mollywood · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3519,7 +3701,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-streaming.v5x174",
+            "catalogId": "tmdb.discover.movie.mollywood-streaming.v5x165",
             "catalogName": "Mollywood · New on Streaming",
             "title": "New on Streaming",
             "genre": null
@@ -3535,44 +3717,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-blockbusters.v5x177",
-            "catalogName": "Mollywood · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "ml"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-top.v5x178",
-            "catalogName": "Mollywood · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "ml",
+              "voteCountGte": 100
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.mollywood-series.v5x179",
-            "catalogName": "Mollywood · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ml",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-classics.v5x180",
-            "catalogName": "Mollywood · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "ml",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/mollywood.webp",
@@ -3595,7 +3781,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.sandalwood-cinemas.v5x181",
+            "catalogId": "tmdb.discover.movie.sandalwood-cinemas.v5x172",
             "catalogName": "Sandalwood · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3611,44 +3797,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.sandalwood-blockbusters.v5x185",
-            "catalogName": "Sandalwood · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "kn"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.sandalwood-top.v5x186",
-            "catalogName": "Sandalwood · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "kn",
+              "voteCountGte": 40
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.sandalwood-series.v5x187",
-            "catalogName": "Sandalwood · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "kn",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 1
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.sandalwood-classics.v5x188",
-            "catalogName": "Sandalwood · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "kn",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/sandalwood.webp",
@@ -3671,7 +3861,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.bengali-cinemas.v5x189",
+            "catalogId": "tmdb.discover.movie.bengali-cinemas.v5x180",
             "catalogName": "Bengali · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3687,44 +3877,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.bengali-blockbusters.v5x193",
-            "catalogName": "Bengali · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "bn"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.bengali-top.v5x194",
-            "catalogName": "Bengali · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "bn",
+              "voteCountGte": 40
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.bengali-series.v5x195",
-            "catalogName": "Bengali · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "bn",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 1
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.bengali-classics.v5x196",
-            "catalogName": "Bengali · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "bn",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/bengali.webp",
@@ -3753,44 +3947,48 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.marathi-blockbusters.v5x201",
-            "catalogName": "Marathi · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "mr"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.marathi-top.v5x202",
-            "catalogName": "Marathi · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "mr",
+              "voteCountGte": 20
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.marathi-series.v5x203",
-            "catalogName": "Marathi · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "mr",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 1
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.marathi-classics.v5x204",
-            "catalogName": "Marathi · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "mr",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/marathi.webp",
@@ -3813,7 +4011,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.punjabi-cinemas.v5x205",
+            "catalogId": "tmdb.discover.movie.punjabi-cinemas.v5x196",
             "catalogName": "Punjabi · In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3829,24 +4027,25 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.punjabi-blockbusters.v5x209",
-            "catalogName": "Punjabi · Blockbusters",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Blockbusters",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "pa"
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.punjabi-classics.v5x212",
-            "catalogName": "Punjabi · Classics",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Classics",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "withOriginalLanguage": "pa",
+              "releaseDateLte": "1989-12-31"
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/indian-cinema/punjabi.webp",
@@ -3875,54 +4074,59 @@
         "title": "African",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.made_in_kenya.mgt7x013",
-            "catalogName": "Made in Kenya",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Made in Kenya",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginCountry": "KE",
+              "voteCountGte": 3
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.nollywood.mgt7x012",
-            "catalogName": "Nollywood",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Nollywood",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginCountry": "NG",
+              "voteCountGte": 10
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.south-african.v5x213",
-            "catalogName": "South African Films",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "South African",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginCountry": "ZA",
+              "voteCountGte": 10
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.african_cinema.mgt7x010",
-            "catalogName": "African Cinema",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "African Cinema",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginCountry": "NG|ZA|KE|GH|EG|SN|TZ|UG|CM|ET|MA|TN|RW",
+              "voteCountGte": 20
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.african_series.mgt7x011",
-            "catalogName": "African Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginCountry": "NG|ZA|KE|GH|EG",
+              "voteCountGte": 5
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/african.webp",
@@ -4093,24 +4297,28 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.japanese-top.v5x220",
-            "catalogName": "Japanese · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "ja",
+              "withoutGenres": "16",
+              "voteCountGte": 300
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.japanese-series.v5x221",
-            "catalogName": "Japanese · J-Dramas",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "J-Dramas",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ja",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/japanese.webp",
@@ -4159,24 +4367,28 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.chinese-top.v5x228",
-            "catalogName": "Chinese · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "zh|cn",
+              "withoutGenres": "16",
+              "voteCountGte": 300
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.chinese-series.v5x229",
-            "catalogName": "Chinese · C-Dramas",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "C-Dramas",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "zh",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/chinese.webp",
@@ -4225,24 +4437,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.spanish-top.v5x236",
-            "catalogName": "Spanish · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "es",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.spanish-series.v5x237",
-            "catalogName": "Spanish · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "es",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/spanish.webp",
@@ -4291,24 +4506,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.french-top.v5x244",
-            "catalogName": "French · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "fr",
+              "voteCountGte": 300
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.french-series.v5x245",
-            "catalogName": "French · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "fr",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/french.webp",
@@ -4357,24 +4575,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.turkish-top.v5x252",
-            "catalogName": "Turkish · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "tr",
+              "voteCountGte": 100
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.turkish-series.v5x253",
-            "catalogName": "Turkish · Dizi",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Dizi",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "tr",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/turkish.webp",
@@ -4413,24 +4634,29 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.nordic-noir-top.v5x260",
-            "catalogName": "Nordic Noir · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "sv|da|no|fi|is",
+              "withGenres": "80|53|9648",
+              "voteCountGte": 200
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.nordic-noir-series.v5x261",
-            "catalogName": "Nordic Noir · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "sv|da|no|fi|is",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "withGenres": "80|9648",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/nordic-noir.webp",
@@ -4479,24 +4705,29 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.british-top.v5x268",
-            "catalogName": "British · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "en",
+              "withOriginCountry": "GB",
+              "voteCountGte": 2000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.british-series.v5x269",
-            "catalogName": "British · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "en",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "withOriginCountry": "GB",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/around-the-world/british.webp",
@@ -4535,24 +4766,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.christmas-top.v5x272",
-            "catalogName": "Christmas · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "207317",
+              "voteCountGte": 800
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.christmas-series.v5x273",
-            "catalogName": "Christmas · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "207317",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/christmas.webp",
@@ -4581,24 +4815,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.feel-good-top.v5x276",
-            "catalogName": "Feel-Good · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "383896|275276|319357",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.feel-good-series.v5x277",
-            "catalogName": "Feel-Good · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "383896|275276|319357",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 50
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/feel-good.webp",
@@ -4617,24 +4854,26 @@
         "title": "Date Night",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.date-night-popular.v5x278",
-            "catalogName": "Date Night · Popular · Movies",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Popular",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10749,35",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.date-night-top.v5x279",
-            "catalogName": "Date Night · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10749,35",
+              "voteCountGte": 2000
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/date-night.webp",
@@ -4663,24 +4902,29 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.edge-of-your-seat-top.v5x282",
-            "catalogName": "Edge of Your Seat · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "53",
+              "voteAverageGte": 7,
+              "voteCountGte": 3000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.edge-of-your-seat-series.v5x283",
-            "catalogName": "Edge of Your Seat · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "80,9648",
+              "voteAverageGte": 7.5,
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 100
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/edge-of-your-seat.webp",
@@ -4709,24 +4953,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.mind-benders-top.v5x286",
-            "catalogName": "Mind-Benders · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "362567|326438|10854|157171",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.mind-benders-series.v5x287",
-            "catalogName": "Mind-Benders · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "362567|326438|10854|157171",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/mind-benders.webp",
@@ -4755,24 +5002,28 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.laugh-out-loud-top.v5x290",
-            "catalogName": "Laugh Out Loud · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "18|10749|16",
+              "voteCountGte": 2000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.laugh-out-loud-series.v5x291",
-            "catalogName": "Laugh Out Loud · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "18|16|10763|10764|10766|10767",
+              "voteCountGte": 100
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/laugh-out-loud.webp",
@@ -4801,24 +5052,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.tearjerkers-top.v5x294",
-            "catalogName": "Tearjerkers · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "156924|346048",
+              "voteCountGte": 500
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.tearjerkers-series.v5x295",
-            "catalogName": "Tearjerkers · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "156924|346048",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 50
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/tearjerkers.webp",
@@ -4847,24 +5101,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.family-night-top.v5x298",
-            "catalogName": "Family Night · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10751",
+              "voteCountGte": 2000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.family-night-series.v5x299",
-            "catalogName": "Family Night · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10751",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 50
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/family-night.webp",
@@ -4893,24 +5150,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.heists-top.v5x302",
-            "catalogName": "Heists · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "10051|15363|191845",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.heists-series.v5x303",
-            "catalogName": "Heists · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "10051|15363|191845",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/heists.webp",
@@ -4939,24 +5199,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.time-travel-top.v5x306",
-            "catalogName": "Time Travel · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "4379",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.time-travel-series.v5x307",
-            "catalogName": "Time Travel · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "4379",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/time-travel.webp",
@@ -4985,24 +5248,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.spies-top.v5x310",
-            "catalogName": "Spies · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "470",
+              "voteCountGte": 3000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.spies-series.v5x311",
-            "catalogName": "Spies · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "470",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/spies.webp",
@@ -5031,24 +5297,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.superheroes-top.v5x314",
-            "catalogName": "Superheroes · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9715",
+              "voteCountGte": 2000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.superheroes-series.v5x315",
-            "catalogName": "Superheroes · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "9715",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/superheroes.webp",
@@ -5077,24 +5346,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.true-crime-top.v5x318",
-            "catalogName": "True Crime · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "33722",
+              "voteCountGte": 150
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.true-crime-series.v5x319",
-            "catalogName": "True Crime · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "33722",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 10
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/true-crime.webp",
@@ -5123,24 +5395,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.true-stories-top.v5x322",
-            "catalogName": "True Stories · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9672",
+              "voteCountGte": 2000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.true-stories-series.v5x323",
-            "catalogName": "True Stories · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "9672",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 30
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/true-stories.webp",
@@ -5169,24 +5444,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.space-top.v5x326",
-            "catalogName": "Space · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9882|161176|3801",
+              "voteCountGte": 1000
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.space-series.v5x327",
-            "catalogName": "Space · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "9882|161176|3801",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/space.webp",
@@ -5215,24 +5493,27 @@
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.zombies-top.v5x330",
-            "catalogName": "Zombies · Top Rated",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Top Rated",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "12377",
+              "voteCountGte": 800
+            }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "series",
-            "catalogId": "tmdb.discover.series.zombies-series.v5x331",
-            "catalogName": "Zombies · Series",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Series",
-            "genre": null
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withKeywords": "12377",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 20
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/moods-and-themes/zombies.webp",
@@ -6827,14 +7108,16 @@
         "title": "’70s",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.the_1970s.mgt7x031",
-            "catalogName": "The 70s",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Most Watched",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "1970-01-01",
+              "releaseDateLte": "1979-12-31",
+              "voteCountGte": 100
+            }
           },
           {
             "provider": "tmdb",
@@ -6878,14 +7161,16 @@
         "title": "’80s",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.the_1980s.mgt7x032",
-            "catalogName": "The 80s",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Most Watched",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "1980-01-01",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 100
+            }
           },
           {
             "provider": "tmdb",
@@ -6929,14 +7214,16 @@
         "title": "’90s",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.the_1990s.mgt7x033",
-            "catalogName": "The 90s",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Most Watched",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31",
+              "voteCountGte": 100
+            }
           },
           {
             "provider": "tmdb",
@@ -6980,14 +7267,16 @@
         "title": "2000s",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.the_2000s.mgt7x034",
-            "catalogName": "The 2000s",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Most Watched",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31",
+              "voteCountGte": 100
+            }
           },
           {
             "provider": "tmdb",
@@ -7031,14 +7320,16 @@
         "title": "2010s",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.the_2010s.mgt7x035",
-            "catalogName": "The 2010s",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Most Watched",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31",
+              "voteCountGte": 100
+            }
           },
           {
             "provider": "tmdb",
@@ -7082,14 +7373,16 @@
         "title": "2020s",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "movie",
-            "catalogId": "tmdb.discover.movie.the_2020s.mgt7x036",
-            "catalogName": "The 2020s",
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
             "title": "Most Watched",
-            "genre": null
+            "mediaType": "movie",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": "2029-12-31",
+              "voteCountGte": 100
+            }
           },
           {
             "provider": "tmdb",

@@ -21,7 +21,9 @@ with animated collection covers).
 | The Canon | 6 | grid with All tab | IMDb Top 250, Best Picture, Letterboxd 250, A24, Palme d'Or, Criterion |
 | Decades | 6 | grid with All tab | Most Watched, Top Rated, Series |
 
-497 rails: 306 from Everything Metadata, 191 that Nuvio reads from TMDB itself. Movies and series share one rail
+508 rails: 207 from Everything Metadata, 301 that Nuvio reads from TMDB itself. ElfHosted's AIOMetadata takes at most
+200 enabled catalogs, so every rail with a fixed rule is one of Nuvio's own TMDB sources; the addon keeps what only it
+can do (195 catalogs): merged rails, rolling date windows, Hidden Gems, lists and charts. Movies and series share one rail
 (AIOMetadata merges them, alternating and de-duplicated); "New" and "Coming Soon" use rolling date windows; Top 10,
 Trending and Coming Soon ask Nuvio for landscape cards. Every rail was checked against TMDB on 1 Dec 2026 and any
 with fewer than 8 titles left out (3 for a saga); `dist/v5/report.txt` lists each rail and its count.

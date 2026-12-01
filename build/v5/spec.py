@@ -181,9 +181,8 @@ def genre_rails(slug, name, mg, tg, mdbl=None, anim=False):
     gems = both(f"{slug}-gems", f"{name} · Hidden Gems",
                 M(sort_by="vote_average.desc", **{"vote_average.gte": 7.2, "vote_count.gte": 80, "vote_count.lte": 1500}),
                 T(sort_by="vote_average.desc", **{"vote_average.gte": 7.6, "vote_count.gte": 80, "vote_count.lte": 1500}))
-    classics = both(f"{slug}-classics", f"{name} · Classics",
-                    M(sort_by="vote_average.desc", **{"primary_release_date.lte": "1989-12-31", "vote_count.gte": 800}),
-                    T(sort_by="vote_average.desc", **{"first_air_date.lte": "1989-12-31", "vote_count.gte": 150}))
+    classics = disc("movie", f"{slug}-classics", f"{name} · Classics",
+                    M(sort_by="vote_average.desc", **{"primary_release_date.lte": "1989-12-31", "vote_count.gte": 800}))
     return [rail("Trending", trending), rail("Popular", popular), rail("New", new), rail("Top Rated", top),
             rail("Hidden Gems", gems), rail("Classics", classics)]
 
@@ -255,8 +254,7 @@ def provider(pid, region):
 def service_rails(slug, name, pid, region, top10=None, mdb_pop=None, mdb_new=None, originals=None):
     p = provider(pid, region)
     rails = []
-    if top10:
-        rails.append(rail("Top 10 Today", top10))
+    rails += top10 or []
     new = (merge(f"{slug}-new", f"{name} · New This Month", [mdb(mdb_new[0], "movie"), mdb(mdb_new[1], "series")])
            if mdb_new else both(f"{slug}-new", f"{name} · New",
                                 {**p, **win(730, "primary_release_date"), "sort_by": "primary_release_date.desc", "vote_count.gte": 2},
@@ -264,12 +262,16 @@ def service_rails(slug, name, pid, region, top10=None, mdb_pop=None, mdb_new=Non
     pop = (merge(f"{slug}-popular", f"{name} · Popular", [mdb(mdb_pop[0], "movie"), mdb(mdb_pop[1], "series")])
            if mdb_pop else both(f"{slug}-popular", f"{name} · Popular", {**p, "vote_count.gte": 20},
                                 {**p, "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": 5}))
-    floor = (500, 150) if region == US and pid != 11 else (25, 10)
-    top = both(f"{slug}-top", f"{name} · Top Rated", {**p, "sort_by": "vote_average.desc", "vote_count.gte": floor[0]},
-               {**p, "sort_by": "vote_average.desc", "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": floor[1]})
     rails += [rail("New This Month" if mdb_new else "New", new), rail("Popular", pop)]
     rails += originals or []
-    rails.append(rail("Top Rated", top))
+    if region == US and pid != 11:
+        rails.append(rail("Top Rated", both(f"{slug}-top", f"{name} · Top Rated",
+                                            {**p, "sort_by": "vote_average.desc", "vote_count.gte": 500},
+                                            {**p, "sort_by": "vote_average.desc", "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": 150})))
+    else:  # small services: two fixed rails Nuvio reads from TMDB itself, so the addon stays under its catalog cap
+        rails.append(rail("Top Rated", disc("movie", f"{slug}-top", f"{name} · Top Rated", {**p, "sort_by": "vote_average.desc", "vote_count.gte": 25})))
+        rails.append(rail("Top Rated Series", disc("series", f"{slug}-top", f"{name} · Top Rated Series",
+                                                   {**p, "sort_by": "vote_average.desc", "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": 10})))
     return rails
 
 
@@ -361,10 +363,8 @@ def t10_rails(key):
 
 
 def t10_one(key):
-    """The service folder's Top 10 rail: the two charts as one."""
-    c = T10[key]
-    return c[0] if len(c) == 1 else merge(f"top10-{key}", c[0]["name"].replace(" · Movies", ""), c, shape="landscape",
-                                          hide_sources=False)
+    """The service folder's Top 10 rails: the same chart catalogs the Top 10 folder reads."""
+    return t10_rails(key)
 
 
 ROWS = [
@@ -571,6 +571,35 @@ for name, found in sorted(IDS["collections"].items()):
     _folder["rails"].append(tm(name, "COLLECTION", "movie", best["id"]))
 
 
+# ---------------------------------------------------------------- rails Nuvio can read itself
+# ElfHosted's AIOMetadata takes at most 200 enabled catalogs. A Discover rail with fixed rules (no rolling dates, no
+# upper vote limit, not a merge) works the same as Nuvio's own TMDB Discover source, so it moves there and costs the
+# addon nothing. Merged rails, rolling windows, Hidden Gems, lists and charts stay in the addon.
+ADDON_CAP = 200
+TO_NATIVE = {"with_genres": "withGenres", "without_genres": "withoutGenres", "with_keywords": "withKeywords",
+             "without_keywords": "withoutKeywords", "with_original_language": "withOriginalLanguage",
+             "with_origin_country": "withOriginCountry", "vote_count.gte": "voteCountGte",
+             "vote_average.gte": "voteAverageGte", "primary_release_date.gte": "releaseDateGte",
+             "first_air_date.gte": "releaseDateGte", "primary_release_date.lte": "releaseDateLte",
+             "first_air_date.lte": "releaseDateLte", "watch_region": "watchRegion",
+             "with_watch_providers": "withWatchProviders", "with_networks": "withNetworks", "with_companies": "withCompanies"}
+IGNORED = {"sort_by", "include_adult", "with_watch_monetization_types"}
+
+
+def native_of(cat, title):
+    """The Nuvio TMDB Discover source equal to a fixed-rule Discover catalog, or None."""
+    if not cat["id"].startswith("tmdb.discover.") or cat.get("mergedInto"):
+        return None
+    params = cat["metadata"]["discover"]["params"]
+    if any(isinstance(v, str) and v.startswith("__tmdb_date__") for v in params.values()):
+        return None
+    if any(k not in TO_NATIVE and k not in IGNORED for k in params):
+        return None
+    media = cat["metadata"]["discover"]["mediaType"]
+    filters = {TO_NATIVE[k]: v for k, v in params.items() if k in TO_NATIVE}
+    return tm(title, "DISCOVER", media, sort=params.get("sort_by"), **filters)
+
+
 # ---------------------------------------------------------------- checking rails against TMDB
 def resolve(params):
     out = {}
@@ -717,6 +746,11 @@ def main():
                     if n is not None and 0 <= n < MIN_TITLES:
                         dropped.append(f"{key}: {r['title']} ({cat['name']}) had {n}")
                         continue
+                    nat = native_of(cat, r["title"])
+                    if nat:
+                        sources.append(nat)
+                        report.append(f"  {f['title']:<22} {r['title']:<22} tmdb discover (fixed rule){'':<29} {'' if n is None else n}")
+                        continue
                     sources.append({"provider": "addon", "addonId": ADDON_ID, "addonName": ADDON_NAME,
                                     "type": cat["type"], "catalogId": cat["id"], "catalogName": cat["name"],
                                     "title": r["title"], "genre": None, "_cat": cat})
@@ -795,6 +829,8 @@ def main():
     n_r = sum(len(f["sources"]) for c in out for f in c["folders"])
     n_a = sum(1 for c in out for f in c["folders"] for s in f["sources"] if s["provider"] == "addon")
     vis = [c for c in used if c["enabled"]]
+    if len(vis) > ADDON_CAP:
+        raise SystemExit(f"{len(vis)} enabled catalogs: over the instance's cap of {ADDON_CAP}")
     print(f"{len(out)} rows, {n_f} folders, {n_r} rails ({n_a} from {ADDON_NAME}, {n_r - n_a} from TMDB in Nuvio)")
     print(f"addon config: {len(used)} catalogs, {len(vis)} in the manifest "
           f"({sum(1 for c in vis if c['id'].startswith('merged.'))} merged), {sum(1 for c in vis if c['showInHome'])} on Home")
