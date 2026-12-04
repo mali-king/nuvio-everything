@@ -1,0 +1,3402 @@
+{
+"rows": [
+[
+"Top 10 Today",
+"top-10-today"
+],
+[
+"Streaming",
+"streaming"
+],
+[
+"Universes",
+"universes"
+],
+[
+"Genres",
+"genres"
+],
+[
+"Indian Cinema",
+"indian-cinema"
+],
+[
+"Around the World",
+"around-the-world"
+],
+[
+"Moods & Themes",
+"moods-and-themes"
+],
+[
+"Stars",
+"stars"
+],
+[
+"Directors",
+"directors"
+],
+[
+"The Canon",
+"the-canon"
+],
+[
+"Decades",
+"decades"
+]
+],
+"logo": {
+"aha": 1.887,
+"apple-tv": 1.994,
+"crunchyroll": 6.172,
+"disney-plus": 1.836,
+"hbo-max": 1.385,
+"hoichoi": 3.308,
+"hulu": 3.029,
+"jiohotstar": 1.804,
+"mubi": 3.294,
+"netflix": 3.708,
+"paramount-plus": 1.608,
+"peacock": 3.238,
+"prime-video": 3.168,
+"sonyliv": 1.0,
+"uni--middle-earth": 4.746,
+"uni--star-wars": 2.09,
+"zee5": 1.231
+},
+"data": [
+{
+"k": "top-10-today--kenya",
+"t": "chart",
+"row": "top-10-today",
+"name": "Kenya",
+"title": "Kenya",
+"logo": "netflix",
+"c1": "#d4101b",
+"c2": "#0b6b2a",
+"where": "Kenya",
+"photo": "streaming--netflix",
+"ac": "#d4101b"
+},
+{
+"k": "top-10-today--netflix",
+"t": "chart",
+"row": "top-10-today",
+"name": "Netflix",
+"title": "Netflix",
+"logo": "netflix",
+"c1": "#e50914",
+"c2": "#3a0006",
+"where": "US",
+"photo": "streaming--netflix",
+"ac": "#e50914"
+},
+{
+"k": "top-10-today--prime-video",
+"t": "chart",
+"row": "top-10-today",
+"name": "Prime Video",
+"title": "Prime Video",
+"logo": "prime-video",
+"c1": "#1a98ff",
+"c2": "#03204a",
+"where": "US",
+"white": true,
+"photo": "streaming--prime-video",
+"ac": "#1a98ff"
+},
+{
+"k": "top-10-today--disney-plus",
+"t": "chart",
+"row": "top-10-today",
+"name": "Disney+",
+"title": "Disney+",
+"logo": "disney-plus",
+"c1": "#3a5cff",
+"c2": "#0a1a5c",
+"where": "US",
+"photo": "streaming--disney-plus",
+"ac": "#3a5cff"
+},
+{
+"k": "top-10-today--hbo-max",
+"t": "chart",
+"row": "top-10-today",
+"name": "HBO Max",
+"title": "HBO Max",
+"logo": "hbo-max",
+"c1": "#9b3bff",
+"c2": "#2a0660",
+"where": "US",
+"photo": "streaming--hbo-max",
+"ac": "#9b3bff"
+},
+{
+"k": "top-10-today--apple-tv",
+"t": "chart",
+"row": "top-10-today",
+"name": "Apple TV",
+"title": "Apple TV",
+"logo": "apple-tv",
+"c1": "#9a9aaa",
+"c2": "#1c1c22",
+"where": "US",
+"photo": "streaming--apple-tv",
+"ac": "#9a9aaa"
+},
+{
+"k": "top-10-today--paramount-plus",
+"t": "chart",
+"row": "top-10-today",
+"name": "Paramount+",
+"title": "Paramount+",
+"logo": "paramount-plus",
+"c1": "#0a64ff",
+"c2": "#001a4d",
+"where": "US",
+"white": true,
+"photo": "streaming--paramount-plus",
+"ac": "#0a64ff"
+},
+{
+"k": "top-10-today--crunchyroll",
+"t": "chart",
+"row": "top-10-today",
+"name": "Crunchyroll",
+"title": "Crunchyroll",
+"logo": "crunchyroll",
+"c1": "#f47521",
+"c2": "#4a1a00",
+"where": "US",
+"photo": "streaming--crunchyroll",
+"ac": "#f47521"
+},
+{
+"k": "top-10-today--jiohotstar",
+"t": "chart",
+"row": "top-10-today",
+"name": "JioHotstar",
+"title": "JioHotstar",
+"logo": "jiohotstar",
+"c1": "#7b3cff",
+"c2": "#0b1f6b",
+"where": "India",
+"white": true,
+"photo": "streaming--jiohotstar",
+"ac": "#7b3cff"
+},
+{
+"k": "top-10-today--zee5",
+"t": "chart",
+"row": "top-10-today",
+"name": "ZEE5",
+"title": "ZEE5",
+"logo": "zee5",
+"c1": "#a438e8",
+"c2": "#2a0a40",
+"where": "India",
+"white": true,
+"photo": "streaming--zee5",
+"ac": "#a438e8"
+},
+{
+"k": "streaming--netflix",
+"t": "brand",
+"row": "streaming",
+"name": "Netflix",
+"title": "Netflix",
+"logo": "netflix",
+"ac": "#e50914",
+"bb": [
+862,
+255,
+292,
+585,
+1920,
+1080
+],
+"cb": [
+834,
+227,
+348,
+641,
+1920,
+1080
+]
+},
+{
+"k": "streaming--prime-video",
+"t": "brand",
+"row": "streaming",
+"name": "Prime Video",
+"title": "Prime Video",
+"logo": "prime-video",
+"ac": "#1a98ff",
+"bb": [
+1293,
+109,
+627,
+933,
+1920,
+1080
+],
+"cb": [
+1265,
+81,
+655,
+989,
+1920,
+1080
+],
+"edge": "R"
+},
+{
+"k": "streaming--disney-plus",
+"t": "brand",
+"row": "streaming",
+"name": "Disney+",
+"title": "Disney+",
+"logo": "disney-plus",
+"ac": "#3a5cff",
+"bb": [
+809,
+0,
+1055,
+943,
+1920,
+1080
+],
+"cb": [
+781,
+0,
+1111,
+971,
+1920,
+1080
+],
+"edge": "T"
+},
+{
+"k": "streaming--hbo-max",
+"t": "brand",
+"row": "streaming",
+"name": "HBO Max",
+"title": "HBO Max",
+"logo": "hbo-max",
+"ac": "#9b3bff",
+"bb": [
+869,
+114,
+702,
+966,
+1920,
+1080
+],
+"cb": [
+841,
+86,
+758,
+994,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "streaming--apple-tv",
+"t": "brand",
+"row": "streaming",
+"name": "Apple TV",
+"title": "Apple TV",
+"logo": "apple-tv",
+"ac": "#a8a8b8",
+"bb": [
+517,
+295,
+1152,
+576,
+1920,
+1080
+],
+"cb": [
+489,
+267,
+1208,
+632,
+1920,
+1080
+]
+},
+{
+"k": "streaming--paramount-plus",
+"t": "brand",
+"row": "streaming",
+"name": "Paramount+",
+"title": "Paramount+",
+"logo": "paramount-plus",
+"white": true,
+"ac": "#0a64ff",
+"bb": [
+839,
+158,
+572,
+922,
+1920,
+1080
+],
+"cb": [
+811,
+130,
+628,
+950,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "streaming--hulu",
+"t": "brand",
+"row": "streaming",
+"name": "Hulu",
+"title": "Hulu",
+"logo": "hulu",
+"ac": "#1ce783",
+"bb": [
+53,
+114,
+1838,
+858,
+1920,
+1080
+],
+"cb": [
+25,
+86,
+1894,
+914,
+1920,
+1080
+]
+},
+{
+"k": "streaming--peacock",
+"t": "brand",
+"row": "streaming",
+"name": "Peacock",
+"title": "Peacock",
+"logo": "peacock",
+"ac": "#f5a300",
+"bb": [
+888,
+32,
+1032,
+1048,
+1920,
+1080
+],
+"cb": [
+860,
+4,
+1060,
+1076,
+1920,
+1080
+],
+"edge": "RB"
+},
+{
+"k": "streaming--crunchyroll",
+"t": "brand",
+"row": "streaming",
+"name": "Crunchyroll",
+"title": "Crunchyroll",
+"logo": "crunchyroll",
+"ac": "#f47521",
+"bb": [
+502,
+143,
+646,
+880,
+1920,
+1080
+],
+"cb": [
+474,
+115,
+702,
+936,
+1920,
+1080
+]
+},
+{
+"k": "streaming--mubi",
+"t": "brand",
+"row": "streaming",
+"name": "MUBI",
+"title": "MUBI",
+"logo": "mubi",
+"ac": "#3d6bff",
+"bb": [
+708,
+239,
+845,
+841,
+1920,
+1080
+],
+"cb": [
+680,
+211,
+901,
+869,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "streaming--jiohotstar",
+"t": "brand",
+"row": "streaming",
+"name": "JioHotstar",
+"title": "JioHotstar",
+"logo": "jiohotstar",
+"ac": "#7b3cff",
+"bb": [
+948,
+10,
+972,
+1070,
+1920,
+1080
+],
+"cb": [
+920,
+0,
+1000,
+1080,
+1920,
+1080
+],
+"edge": "RB"
+},
+{
+"k": "streaming--sonyliv",
+"t": "brand",
+"row": "streaming",
+"name": "SonyLIV",
+"title": "SonyLIV",
+"logo": "sonyliv",
+"ac": "#e8b400",
+"bb": [
+82,
+14,
+1838,
+1066,
+1920,
+1080
+],
+"cb": [
+54,
+0,
+1866,
+1080,
+1920,
+1080
+],
+"edge": "RB"
+},
+{
+"k": "streaming--zee5",
+"t": "brand",
+"row": "streaming",
+"name": "ZEE5",
+"title": "ZEE5",
+"logo": "zee5",
+"white": true,
+"ac": "#a438e8",
+"bb": [
+273,
+16,
+1423,
+1064,
+1920,
+1080
+],
+"cb": [
+245,
+0,
+1479,
+1080,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "streaming--aha",
+"t": "brand",
+"row": "streaming",
+"name": "aha",
+"title": "aha",
+"logo": "aha",
+"ac": "#ff6b00",
+"bb": [
+269,
+54,
+1362,
+1026,
+1920,
+1080
+],
+"cb": [
+241,
+26,
+1418,
+1054,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "streaming--sun-nxt",
+"t": "scene",
+"row": "streaming",
+"name": "Sun NXT",
+"title": "Sun NXT",
+"ac": "#ff6a00",
+"bb": [
+652,
+21,
+779,
+1059,
+1920,
+1080
+],
+"cb": [
+624,
+0,
+835,
+1080,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "streaming--hoichoi",
+"t": "brand",
+"row": "streaming",
+"name": "Hoichoi",
+"title": "Hoichoi",
+"logo": "hoichoi",
+"ac": "#e3262f",
+"bb": [
+314,
+357,
+1307,
+723,
+1920,
+1080
+],
+"cb": [
+286,
+329,
+1363,
+751,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--mcu",
+"t": "scene",
+"row": "universes",
+"name": "Marvel",
+"title": "Marvel Cinematic Universe",
+"kick": "Cinematic Universe",
+"ac": "#e62429",
+"bb": [
+527,
+238,
+835,
+842,
+1920,
+1080
+],
+"cb": [
+499,
+210,
+891,
+870,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--star-wars",
+"t": "brand",
+"row": "universes",
+"name": "Star Wars",
+"title": "Star Wars",
+"logo": "uni--star-wars",
+"white": true,
+"ac": "#ffb020",
+"bb": [
+1158,
+80,
+624,
+893,
+1920,
+1080
+],
+"cb": [
+1130,
+52,
+680,
+949,
+1920,
+1080
+]
+},
+{
+"k": "universes--middle-earth",
+"t": "brand",
+"row": "universes",
+"name": "Middle-earth",
+"title": "Middle-earth",
+"logo": "uni--middle-earth",
+"ac": "#d9a441",
+"bb": [
+134,
+479,
+1258,
+601,
+1920,
+1080
+],
+"cb": [
+106,
+451,
+1314,
+629,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--wizarding-world",
+"t": "scene",
+"row": "universes",
+"name": [
+"Wizarding",
+"World"
+],
+"title": "Wizarding World",
+"ac": "#7aa6ff",
+"bb": [
+577,
+84,
+819,
+996,
+1920,
+1080
+],
+"cb": [
+549,
+56,
+875,
+1024,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--dc",
+"t": "scene",
+"row": "universes",
+"name": "DC",
+"title": "DC",
+"kick": "Universe",
+"ac": "#2f7bff",
+"bb": [
+605,
+95,
+521,
+985,
+1920,
+1080
+],
+"cb": [
+577,
+67,
+577,
+1013,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--james-bond",
+"t": "scene",
+"row": "universes",
+"name": "007",
+"title": "James Bond",
+"kick": "James Bond",
+"ac": "#d8c27a",
+"bb": [
+1147,
+50,
+342,
+1021,
+1920,
+1080
+],
+"cb": [
+1119,
+22,
+398,
+1058,
+1920,
+1080
+]
+},
+{
+"k": "universes--mission-impossible",
+"t": "scene",
+"row": "universes",
+"name": "Mission",
+"title": "Mission: Impossible",
+"kick": "Impossible",
+"ac": "#ff4a3d",
+"bb": [
+584,
+91,
+748,
+708,
+1920,
+1080
+],
+"cb": [
+556,
+63,
+804,
+764,
+1920,
+1080
+]
+},
+{
+"k": "universes--fast-furious",
+"t": "scene",
+"row": "universes",
+"name": "Fast & Furious",
+"title": "Fast & Furious",
+"ac": "#ff8a1a",
+"bb": [
+479,
+259,
+988,
+815,
+1920,
+1080
+],
+"cb": [
+451,
+231,
+1044,
+849,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--john-wick",
+"t": "scene",
+"row": "universes",
+"name": "John Wick",
+"title": "John Wick",
+"ac": "#c9a46a",
+"bb": [
+56,
+181,
+1677,
+899,
+1920,
+1080
+],
+"cb": [
+28,
+153,
+1733,
+927,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--jurassic",
+"t": "scene",
+"row": "universes",
+"name": "Jurassic",
+"title": "Jurassic",
+"kick": "Park · World",
+"ac": "#ffb02e",
+"bb": [
+764,
+40,
+917,
+785,
+1920,
+1080
+],
+"cb": [
+736,
+12,
+973,
+841,
+1920,
+1080
+]
+},
+{
+"k": "universes--monsterverse",
+"t": "scene",
+"row": "universes",
+"name": "Monsterverse",
+"title": "Monsterverse",
+"ac": "#3fd0ff",
+"bb": [
+719,
+42,
+1029,
+966,
+1920,
+1080
+],
+"cb": [
+691,
+14,
+1085,
+1022,
+1920,
+1080
+]
+},
+{
+"k": "universes--dune",
+"t": "scene",
+"row": "universes",
+"name": "Dune",
+"title": "Dune",
+"ac": "#e0a15a",
+"bb": [
+828,
+459,
+324,
+621,
+1920,
+1080
+],
+"cb": [
+800,
+431,
+380,
+649,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--pixar",
+"t": "scene",
+"row": "universes",
+"name": "Pixar",
+"title": "Pixar",
+"ac": "#ffd23f",
+"bb": [
+678,
+466,
+579,
+532,
+1920,
+1080
+],
+"cb": [
+650,
+438,
+635,
+588,
+1920,
+1080
+]
+},
+{
+"k": "universes--studio-ghibli",
+"t": "scene",
+"row": "universes",
+"name": "Ghibli",
+"title": "Studio Ghibli",
+"kick": "Studio",
+"ac": "#8fd18f",
+"bb": [
+723,
+238,
+226,
+597,
+1920,
+1080
+],
+"cb": [
+695,
+210,
+282,
+653,
+1920,
+1080
+]
+},
+{
+"k": "universes--spy-universe",
+"t": "scene",
+"row": "universes",
+"name": "Spy Universe",
+"title": "Spy Universe",
+"kick": "YRF",
+"ac": "#ff9d2e",
+"bb": [
+517,
+46,
+1182,
+1034,
+1920,
+1080
+],
+"cb": [
+489,
+18,
+1238,
+1062,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--lcu",
+"t": "scene",
+"row": "universes",
+"name": "LCU",
+"title": "Lokesh Cinematic Universe",
+"kick": "Lokesh Cinematic Universe",
+"ac": "#ff5a1f",
+"bb": [
+551,
+263,
+669,
+651,
+1920,
+1080
+],
+"cb": [
+523,
+235,
+725,
+707,
+1920,
+1080
+]
+},
+{
+"k": "universes--cop-universe",
+"t": "scene",
+"row": "universes",
+"name": "Cop Universe",
+"title": "Cop Universe",
+"kick": "Rohit Shetty",
+"ac": "#3d8bff",
+"bb": [
+258,
+139,
+879,
+941,
+1920,
+1080
+],
+"cb": [
+230,
+111,
+935,
+969,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--horror-comedy",
+"t": "scene",
+"row": "universes",
+"name": [
+"Horror",
+"Comedy"
+],
+"title": "Horror-Comedy Universe",
+"kick": "Maddock",
+"ac": "#7dff6b",
+"bb": [
+899,
+147,
+932,
+933,
+1920,
+1080
+],
+"cb": [
+871,
+119,
+988,
+961,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--baahubali",
+"t": "scene",
+"row": "universes",
+"name": "Baahubali",
+"title": "Baahubali",
+"ac": "#ffb347",
+"bb": [
+464,
+32,
+969,
+1048,
+1920,
+1080
+],
+"cb": [
+436,
+4,
+1025,
+1076,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--kgf",
+"t": "scene",
+"row": "universes",
+"name": "K.G.F",
+"title": "K.G.F",
+"ac": "#ffb347",
+"bb": [
+533,
+10,
+1143,
+1070,
+1920,
+1080
+],
+"cb": [
+505,
+0,
+1199,
+1080,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "universes--indian-franchises",
+"t": "scene",
+"row": "universes",
+"name": [
+"Indian",
+"Sagas"
+],
+"title": "Indian Franchises",
+"ac": "#ff7a3d",
+"bb": [
+671,
+202,
+578,
+878,
+1920,
+1080
+],
+"cb": [
+643,
+174,
+634,
+906,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--action",
+"t": "scene",
+"row": "genres",
+"name": "Action",
+"title": "Action",
+"ac": "#ff7a1a",
+"bb": [
+497,
+183,
+992,
+676,
+1920,
+1080
+],
+"cb": [
+469,
+155,
+1048,
+732,
+1920,
+1080
+]
+},
+{
+"k": "genres--comedy",
+"t": "scene",
+"row": "genres",
+"name": "Comedy",
+"title": "Comedy",
+"ac": "#ffd166",
+"bb": [
+618,
+141,
+718,
+936,
+1920,
+1080
+],
+"cb": [
+590,
+113,
+774,
+967,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--drama",
+"t": "scene",
+"row": "genres",
+"name": "Drama",
+"title": "Drama",
+"ac": "#c9a2ff",
+"bb": [
+359,
+61,
+1561,
+1019,
+1920,
+1080
+],
+"cb": [
+331,
+33,
+1589,
+1047,
+1920,
+1080
+],
+"edge": "RB"
+},
+{
+"k": "genres--thriller",
+"t": "scene",
+"row": "genres",
+"name": "Thriller",
+"title": "Thriller",
+"ac": "#ffd23f",
+"bb": [
+1267,
+64,
+305,
+993,
+1920,
+1080
+],
+"cb": [
+1239,
+36,
+361,
+1044,
+1920,
+1080
+]
+},
+{
+"k": "genres--crime",
+"t": "scene",
+"row": "genres",
+"name": "Crime",
+"title": "Crime",
+"ac": "#ff4d4d",
+"bb": [
+206,
+497,
+1486,
+583,
+1920,
+1080
+],
+"cb": [
+178,
+469,
+1542,
+611,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--horror",
+"t": "scene",
+"row": "genres",
+"name": "Horror",
+"title": "Horror",
+"ac": "#ff2a1a",
+"bb": [
+149,
+516,
+1708,
+564,
+1920,
+1080
+],
+"cb": [
+121,
+488,
+1764,
+592,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--sci-fi",
+"t": "scene",
+"row": "genres",
+"name": "Sci-Fi",
+"title": "Sci-Fi",
+"ac": "#39c6ff",
+"bb": [
+689,
+259,
+485,
+821,
+1920,
+1080
+],
+"cb": [
+661,
+231,
+541,
+849,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--fantasy",
+"t": "scene",
+"row": "genres",
+"name": "Fantasy",
+"title": "Fantasy",
+"ac": "#b98cff",
+"bb": [
+845,
+677,
+172,
+378,
+1920,
+1080
+],
+"cb": [
+817,
+649,
+228,
+431,
+1920,
+1080
+]
+},
+{
+"k": "genres--romance",
+"t": "scene",
+"row": "genres",
+"name": "Romance",
+"title": "Romance",
+"ac": "#ff6b8b",
+"bb": [
+817,
+238,
+511,
+779,
+1920,
+1080
+],
+"cb": [
+789,
+210,
+567,
+835,
+1920,
+1080
+]
+},
+{
+"k": "genres--mystery",
+"t": "scene",
+"row": "genres",
+"name": "Mystery",
+"title": "Mystery",
+"ac": "#9fb4ff",
+"bb": [
+689,
+87,
+654,
+993,
+1920,
+1080
+],
+"cb": [
+661,
+59,
+710,
+1021,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--animation",
+"t": "scene",
+"row": "genres",
+"name": "Animation",
+"title": "Animation",
+"ac": "#ff9ad5",
+"bb": [
+179,
+242,
+1097,
+838,
+1920,
+1080
+],
+"cb": [
+151,
+214,
+1153,
+866,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "genres--documentary",
+"t": "scene",
+"row": "genres",
+"name": "Documentary",
+"title": "Documentary",
+"ac": "#9be6c4",
+"bb": [
+449,
+198,
+744,
+707,
+1920,
+1080
+],
+"cb": [
+421,
+170,
+800,
+763,
+1920,
+1080
+]
+},
+{
+"k": "indian-cinema--bollywood",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Bollywood",
+"title": "Bollywood",
+"kick": "हिन्दी",
+"script": 1,
+"ac": "#ff7aa8",
+"bb": [
+596,
+297,
+863,
+783,
+1920,
+1080
+],
+"cb": [
+568,
+269,
+919,
+811,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "indian-cinema--tollywood",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Tollywood",
+"title": "Tollywood",
+"kick": "తెలుగు",
+"script": 1,
+"ac": "#ff9a3c",
+"bb": [
+0,
+0,
+1869,
+652,
+1920,
+1080
+],
+"cb": [
+0,
+0,
+1897,
+680,
+1920,
+1080
+],
+"edge": "LT"
+},
+{
+"k": "indian-cinema--kollywood",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Kollywood",
+"title": "Kollywood",
+"kick": "தமிழ்",
+"script": 1,
+"ac": "#ff5a1f",
+"bb": [
+787,
+314,
+438,
+646,
+1920,
+1080
+],
+"cb": [
+759,
+286,
+494,
+702,
+1920,
+1080
+]
+},
+{
+"k": "indian-cinema--mollywood",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Mollywood",
+"title": "Mollywood",
+"kick": "മലയാളം",
+"script": 1,
+"ac": "#5fd38d",
+"bb": [
+460,
+270,
+1155,
+756,
+1920,
+1080
+],
+"cb": [
+432,
+242,
+1211,
+812,
+1920,
+1080
+]
+},
+{
+"k": "indian-cinema--sandalwood",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Sandalwood",
+"title": "Sandalwood",
+"kick": "ಕನ್ನಡ",
+"script": 1,
+"ac": "#ff6a2a",
+"bb": [
+157,
+0,
+1722,
+1080,
+1920,
+1080
+],
+"cb": [
+129,
+0,
+1778,
+1080,
+1920,
+1080
+],
+"edge": "TB"
+},
+{
+"k": "indian-cinema--bengali",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Bengali",
+"title": "Bengali",
+"kick": "বাংলা",
+"script": 1,
+"ac": "#e8e2d0",
+"bb": [
+764,
+314,
+583,
+606,
+1920,
+1080
+],
+"cb": [
+736,
+286,
+639,
+662,
+1920,
+1080
+]
+},
+{
+"k": "indian-cinema--marathi",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Marathi",
+"title": "Marathi",
+"kick": "मराठी",
+"script": 1,
+"ac": "#ffb84d",
+"bb": [
+367,
+63,
+1085,
+1017,
+1920,
+1080
+],
+"cb": [
+339,
+35,
+1141,
+1045,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "indian-cinema--punjabi",
+"t": "scene",
+"row": "indian-cinema",
+"name": "Punjabi",
+"title": "Punjabi",
+"kick": "ਪੰਜਾਬੀ",
+"script": 1,
+"ac": "#ffcf33",
+"bb": [
+247,
+29,
+1520,
+1051,
+1920,
+1080
+],
+"cb": [
+219,
+1,
+1576,
+1079,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "around-the-world--african",
+"t": "scene",
+"row": "around-the-world",
+"name": "African",
+"title": "African",
+"kick": "Kenya · Nigeria · South Africa",
+"ac": "#ffb000",
+"bb": [
+277,
+147,
+1194,
+860,
+1920,
+1080
+],
+"cb": [
+249,
+119,
+1250,
+916,
+1920,
+1080
+]
+},
+{
+"k": "around-the-world--k-drama",
+"t": "scene",
+"row": "around-the-world",
+"name": "K-Drama",
+"title": "K-Drama",
+"kick": "한국 드라마",
+"script": 1,
+"ac": "#ff5fa2",
+"bb": [
+1110,
+571,
+323,
+509,
+1920,
+1080
+],
+"cb": [
+1082,
+543,
+379,
+537,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "around-the-world--anime",
+"t": "scene",
+"row": "around-the-world",
+"name": "Anime",
+"title": "Anime",
+"kick": "アニメ",
+"script": 1,
+"ac": "#ff4f6d",
+"bb": [
+833,
+153,
+1087,
+887,
+1920,
+1080
+],
+"cb": [
+805,
+125,
+1115,
+943,
+1920,
+1080
+],
+"edge": "R"
+},
+{
+"k": "around-the-world--japanese",
+"t": "scene",
+"row": "around-the-world",
+"name": "Japanese",
+"title": "Japanese",
+"kick": "日本",
+"script": 1,
+"ac": "#ff6b6b",
+"bb": [
+611,
+62,
+668,
+945,
+1920,
+1080
+],
+"cb": [
+583,
+34,
+724,
+1001,
+1920,
+1080
+]
+},
+{
+"k": "around-the-world--chinese",
+"t": "scene",
+"row": "around-the-world",
+"name": "Chinese",
+"title": "Chinese",
+"kick": "中文",
+"script": 1,
+"ac": "#ff3b3b",
+"bb": [
+783,
+120,
+1137,
+960,
+1920,
+1080
+],
+"cb": [
+755,
+92,
+1165,
+988,
+1920,
+1080
+],
+"edge": "RB"
+},
+{
+"k": "around-the-world--spanish",
+"t": "scene",
+"row": "around-the-world",
+"name": "Spanish",
+"title": "Spanish",
+"kick": "Español",
+"ac": "#ffcc33",
+"bb": [
+1466,
+276,
+454,
+590,
+1920,
+1080
+],
+"cb": [
+1438,
+248,
+482,
+646,
+1920,
+1080
+],
+"edge": "R"
+},
+{
+"k": "around-the-world--french",
+"t": "scene",
+"row": "around-the-world",
+"name": "French",
+"title": "French",
+"kick": "Français",
+"ac": "#7aa6ff",
+"bb": [
+1218,
+52,
+489,
+824,
+1920,
+1080
+],
+"cb": [
+1190,
+24,
+545,
+880,
+1920,
+1080
+]
+},
+{
+"k": "around-the-world--turkish",
+"t": "scene",
+"row": "around-the-world",
+"name": "Turkish",
+"title": "Turkish",
+"kick": "Türkçe",
+"ac": "#ff3b3b",
+"bb": [
+836,
+43,
+623,
+1037,
+1920,
+1080
+],
+"cb": [
+808,
+15,
+679,
+1065,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "around-the-world--nordic-noir",
+"t": "scene",
+"row": "around-the-world",
+"name": [
+"Nordic",
+"Noir"
+],
+"title": "Nordic Noir",
+"ac": "#9fd3ff",
+"bb": [
+851,
+323,
+203,
+665,
+1920,
+1080
+],
+"cb": [
+823,
+295,
+259,
+721,
+1920,
+1080
+]
+},
+{
+"k": "around-the-world--british",
+"t": "scene",
+"row": "around-the-world",
+"name": "British",
+"title": "British",
+"kick": "UK",
+"ac": "#c8102e",
+"bb": [
+71,
+339,
+1497,
+665,
+1920,
+1080
+],
+"cb": [
+43,
+311,
+1553,
+721,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--christmas",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Christmas",
+"title": "Christmas",
+"ac": "#ff4d4d",
+"bb": [
+971,
+99,
+830,
+981,
+1920,
+1080
+],
+"cb": [
+943,
+71,
+886,
+1009,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "moods-and-themes--feel-good",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Feel-Good",
+"title": "Feel-Good",
+"ac": "#ffcc33",
+"bb": [
+728,
+114,
+1159,
+755,
+1920,
+1080
+],
+"cb": [
+700,
+86,
+1215,
+811,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--date-night",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Date Night",
+"title": "Date Night",
+"ac": "#ff7a9c",
+"bb": [
+0,
+114,
+1920,
+966,
+1920,
+1080
+],
+"cb": [
+0,
+86,
+1920,
+994,
+1920,
+1080
+],
+"edge": "LRB"
+},
+{
+"k": "moods-and-themes--edge-of-your-seat",
+"t": "scene",
+"row": "moods-and-themes",
+"name": [
+"Edge of",
+"Your Seat"
+],
+"title": "Edge of Your Seat",
+"ac": "#ffd23f",
+"bb": [
+408,
+19,
+748,
+1061,
+1920,
+1080
+],
+"cb": [
+380,
+0,
+804,
+1080,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "moods-and-themes--mind-benders",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Mind-Benders",
+"title": "Mind-Benders",
+"ac": "#33ff99",
+"bb": [
+0,
+0,
+1920,
+1080,
+1920,
+1080
+],
+"cb": [
+0,
+0,
+1920,
+1080,
+1920,
+1080
+],
+"edge": "LRTB"
+},
+{
+"k": "moods-and-themes--laugh-out-loud",
+"t": "scene",
+"row": "moods-and-themes",
+"name": [
+"Laugh",
+"Out Loud"
+],
+"title": "Laugh Out Loud",
+"ac": "#ffb000",
+"bb": [
+1049,
+57,
+699,
+912,
+1920,
+1080
+],
+"cb": [
+1021,
+29,
+755,
+968,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--tearjerkers",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Tearjerkers",
+"title": "Tearjerkers",
+"ac": "#7fb0ff",
+"bb": [
+858,
+278,
+523,
+777,
+1920,
+1080
+],
+"cb": [
+830,
+250,
+579,
+830,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--family-night",
+"t": "scene",
+"row": "moods-and-themes",
+"name": [
+"Family",
+"Night"
+],
+"title": "Family Night",
+"ac": "#7dff9b",
+"bb": [
+1106,
+14,
+744,
+1066,
+1920,
+1080
+],
+"cb": [
+1078,
+0,
+800,
+1080,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "moods-and-themes--heists",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Heists",
+"title": "Heists",
+"ac": "#e8c15a",
+"bb": [
+0,
+128,
+1920,
+813,
+1920,
+1080
+],
+"cb": [
+0,
+100,
+1920,
+869,
+1920,
+1080
+],
+"edge": "LR"
+},
+{
+"k": "moods-and-themes--time-travel",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Time Travel",
+"title": "Time Travel",
+"ac": "#b48cff",
+"bb": [
+510,
+270,
+773,
+810,
+1920,
+1080
+],
+"cb": [
+482,
+242,
+829,
+838,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "moods-and-themes--spies",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Spies",
+"title": "Spies",
+"ac": "#7fd1ff",
+"bb": [
+349,
+217,
+1249,
+834,
+1920,
+1080
+],
+"cb": [
+321,
+189,
+1305,
+890,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--superheroes",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Superheroes",
+"title": "Superheroes",
+"ac": "#4d7dff",
+"bb": [
+559,
+30,
+975,
+1050,
+1920,
+1080
+],
+"cb": [
+531,
+2,
+1031,
+1078,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "moods-and-themes--true-crime",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "True Crime",
+"title": "True Crime",
+"ac": "#ff3b3b",
+"bb": [
+903,
+400,
+856,
+638,
+1920,
+1080
+],
+"cb": [
+875,
+372,
+912,
+694,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--true-stories",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "True Stories",
+"title": "True Stories",
+"ac": "#f2d08a",
+"bb": [
+41,
+50,
+1432,
+918,
+1920,
+1080
+],
+"cb": [
+13,
+22,
+1488,
+974,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--space",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Space",
+"title": "Space",
+"ac": "#8fb8ff",
+"bb": [
+378,
+306,
+444,
+456,
+1920,
+1080
+],
+"cb": [
+350,
+278,
+500,
+512,
+1920,
+1080
+]
+},
+{
+"k": "moods-and-themes--zombies",
+"t": "scene",
+"row": "moods-and-themes",
+"name": "Zombies",
+"title": "Zombies",
+"ac": "#9bd16b",
+"bb": [
+666,
+40,
+861,
+1040,
+1920,
+1080
+],
+"cb": [
+638,
+12,
+917,
+1068,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "stars--lupita-nyongo",
+"t": "person",
+"row": "stars",
+"name": "Nyong’o",
+"title": "Lupita Nyong'o",
+"kick": "Lupita",
+"ac": "#ffb000",
+"bb": [
+0,
+0,
+934,
+1400,
+934,
+1400
+],
+"cb": [
+0,
+0,
+934,
+1400,
+934,
+1400
+],
+"edge": "LRTB"
+},
+{
+"k": "stars--shah-rukh-khan",
+"t": "person",
+"row": "stars",
+"name": "Khan",
+"title": "Shah Rukh Khan",
+"kick": "Shah Rukh",
+"ac": "#ff7a1a",
+"bb": [
+0,
+7,
+901,
+1310,
+901,
+1317
+],
+"cb": [
+0,
+0,
+901,
+1317,
+901,
+1317
+],
+"edge": "LRB"
+},
+{
+"k": "stars--zendaya",
+"t": "person",
+"row": "stars",
+"name": "Zendaya",
+"title": "Zendaya",
+"ac": "#ff6fa8",
+"bb": [
+0,
+8,
+967,
+1392,
+967,
+1400
+],
+"cb": [
+0,
+0,
+967,
+1400,
+967,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--prabhas",
+"t": "person",
+"row": "stars",
+"name": "Prabhas",
+"title": "Prabhas",
+"ac": "#e8b46a",
+"bb": [
+0,
+6,
+960,
+1362,
+960,
+1368
+],
+"cb": [
+0,
+0,
+960,
+1368,
+960,
+1368
+],
+"edge": "LRB"
+},
+{
+"k": "stars--denzel-washington",
+"t": "person",
+"row": "stars",
+"name": "Washington",
+"title": "Denzel Washington",
+"kick": "Denzel",
+"ac": "#d4a05a",
+"bb": [
+0,
+6,
+971,
+1394,
+971,
+1400
+],
+"cb": [
+0,
+0,
+971,
+1400,
+971,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--rajinikanth",
+"t": "person",
+"row": "stars",
+"name": "Rajinikanth",
+"title": "Rajinikanth",
+"ac": "#ffcc00",
+"bb": [
+0,
+6,
+942,
+1394,
+942,
+1400
+],
+"cb": [
+0,
+0,
+942,
+1400,
+942,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--allu-arjun",
+"t": "person",
+"row": "stars",
+"name": "Arjun",
+"title": "Allu Arjun",
+"kick": "Allu",
+"ac": "#ff4a2a",
+"bb": [
+0,
+2,
+933,
+1398,
+933,
+1400
+],
+"cb": [
+0,
+0,
+933,
+1400,
+933,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--deepika-padukone",
+"t": "person",
+"row": "stars",
+"name": "Padukone",
+"title": "Deepika Padukone",
+"kick": "Deepika",
+"ac": "#ff8fb1",
+"bb": [
+0,
+6,
+951,
+1394,
+951,
+1400
+],
+"cb": [
+0,
+0,
+951,
+1400,
+951,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--vijay",
+"t": "person",
+"row": "stars",
+"name": "Vijay",
+"title": "Vijay",
+"kick": "Thalapathy",
+"ac": "#ffd23f",
+"bb": [
+0,
+4,
+630,
+696,
+630,
+925
+],
+"cb": [
+0,
+0,
+630,
+728,
+630,
+925
+],
+"edge": "LRB"
+},
+{
+"k": "stars--mohanlal",
+"t": "person",
+"row": "stars",
+"name": "Mohanlal",
+"title": "Mohanlal",
+"ac": "#5fd38d",
+"bb": [
+0,
+7,
+1047,
+1393,
+1047,
+1400
+],
+"cb": [
+0,
+0,
+1047,
+1400,
+1047,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--tom-cruise",
+"t": "person",
+"row": "stars",
+"name": "Cruise",
+"title": "Tom Cruise",
+"kick": "Tom",
+"ac": "#7fd1ff",
+"bb": [
+0,
+7,
+997,
+1393,
+997,
+1400
+],
+"cb": [
+0,
+0,
+997,
+1400,
+997,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--keanu-reeves",
+"t": "person",
+"row": "stars",
+"name": "Reeves",
+"title": "Keanu Reeves",
+"kick": "Keanu",
+"ac": "#c9a46a",
+"bb": [
+0,
+6,
+985,
+1394,
+985,
+1400
+],
+"cb": [
+0,
+0,
+985,
+1400,
+985,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--margot-robbie",
+"t": "person",
+"row": "stars",
+"name": "Robbie",
+"title": "Margot Robbie",
+"kick": "Margot",
+"ac": "#ff7ac0",
+"bb": [
+0,
+6,
+973,
+1394,
+973,
+1400
+],
+"cb": [
+0,
+0,
+973,
+1400,
+973,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "stars--pedro-pascal",
+"t": "person",
+"row": "stars",
+"name": "Pascal",
+"title": "Pedro Pascal",
+"kick": "Pedro",
+"ac": "#ffa64d",
+"bb": [
+0,
+5,
+799,
+1150,
+799,
+1155
+],
+"cb": [
+0,
+0,
+799,
+1155,
+799,
+1155
+],
+"edge": "LRB"
+},
+{
+"k": "stars--viola-davis",
+"t": "person",
+"row": "stars",
+"name": "Davis",
+"title": "Viola Davis",
+"kick": "Viola",
+"ac": "#d48cff",
+"bb": [
+4,
+6,
+975,
+1394,
+979,
+1400
+],
+"cb": [
+0,
+0,
+979,
+1400,
+979,
+1400
+],
+"edge": "RB"
+},
+{
+"k": "stars--leonardo-dicaprio",
+"t": "person",
+"row": "stars",
+"name": "DiCaprio",
+"title": "Leonardo DiCaprio",
+"kick": "Leonardo",
+"ac": "#9fd3ff",
+"bb": [
+0,
+6,
+973,
+1394,
+973,
+1400
+],
+"cb": [
+0,
+0,
+973,
+1400,
+973,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "directors--christopher-nolan",
+"t": "person",
+"row": "directors",
+"name": "Nolan",
+"title": "Christopher Nolan",
+"kick": "Christopher",
+"ac": "#9ab8d8",
+"bb": [
+0,
+4,
+617,
+716,
+617,
+900
+],
+"cb": [
+0,
+0,
+617,
+748,
+617,
+900
+],
+"edge": "LRB"
+},
+{
+"k": "directors--ss-rajamouli",
+"t": "person",
+"row": "directors",
+"name": "Rajamouli",
+"title": "S. S. Rajamouli",
+"kick": "S. S.",
+"ac": "#ff9a3c",
+"bb": [
+0,
+7,
+1066,
+1353,
+1066,
+1360
+],
+"cb": [
+0,
+0,
+1066,
+1360,
+1066,
+1360
+],
+"edge": "LRB"
+},
+{
+"k": "directors--wanuri-kahiu",
+"t": "person",
+"row": "directors",
+"name": "Kahiu",
+"title": "Wanuri Kahiu",
+"kick": "Wanuri",
+"ac": "#ff5fa2",
+"bb": [
+0,
+4,
+665,
+930,
+665,
+934
+],
+"cb": [
+0,
+0,
+665,
+934,
+665,
+934
+],
+"edge": "LRB"
+},
+{
+"k": "directors--denis-villeneuve",
+"t": "person",
+"row": "directors",
+"name": "Villeneuve",
+"title": "Denis Villeneuve",
+"kick": "Denis",
+"ac": "#ff8a3d",
+"bb": [
+4,
+4,
+629,
+933,
+633,
+937
+],
+"cb": [
+0,
+0,
+633,
+937,
+633,
+937
+],
+"edge": "RB"
+},
+{
+"k": "directors--bong-joon-ho",
+"t": "person",
+"row": "directors",
+"name": "Bong",
+"title": "Bong Joon-ho",
+"kick": "Joon-ho",
+"ac": "#8fd18f",
+"bb": [
+0,
+7,
+791,
+1076,
+791,
+1083
+],
+"cb": [
+0,
+0,
+791,
+1083,
+791,
+1083
+],
+"edge": "LRB"
+},
+{
+"k": "directors--mani-ratnam",
+"t": "person",
+"row": "directors",
+"name": "Ratnam",
+"title": "Mani Ratnam",
+"kick": "Mani",
+"ac": "#e6c27a",
+"bb": [
+0,
+4,
+650,
+855,
+650,
+859
+],
+"cb": [
+0,
+0,
+650,
+859,
+650,
+859
+],
+"edge": "LRB"
+},
+{
+"k": "directors--quentin-tarantino",
+"t": "person",
+"row": "directors",
+"name": "Tarantino",
+"title": "Quentin Tarantino",
+"kick": "Quentin",
+"ac": "#ffcc33",
+"bb": [
+0,
+6,
+840,
+1159,
+840,
+1165
+],
+"cb": [
+0,
+0,
+840,
+1165,
+840,
+1165
+],
+"edge": "LRB"
+},
+{
+"k": "directors--martin-scorsese",
+"t": "person",
+"row": "directors",
+"name": "Scorsese",
+"title": "Martin Scorsese",
+"kick": "Martin",
+"ac": "#ff5a4a",
+"bb": [
+0,
+7,
+1000,
+1347,
+1000,
+1354
+],
+"cb": [
+0,
+0,
+1000,
+1354,
+1000,
+1354
+],
+"edge": "LRB"
+},
+{
+"k": "directors--steven-spielberg",
+"t": "person",
+"row": "directors",
+"name": "Spielberg",
+"title": "Steven Spielberg",
+"kick": "Steven",
+"ac": "#7fd1ff",
+"bb": [
+0,
+6,
+861,
+1150,
+861,
+1156
+],
+"cb": [
+0,
+0,
+861,
+1156,
+861,
+1156
+],
+"edge": "LRB"
+},
+{
+"k": "directors--hayao-miyazaki",
+"t": "person",
+"row": "directors",
+"name": "Miyazaki",
+"title": "Hayao Miyazaki",
+"kick": "Hayao",
+"ac": "#9be6c4",
+"bb": [
+0,
+7,
+999,
+1393,
+999,
+1400
+],
+"cb": [
+0,
+0,
+999,
+1400,
+999,
+1400
+],
+"edge": "LRB"
+},
+{
+"k": "directors--greta-gerwig",
+"t": "person",
+"row": "directors",
+"name": "Gerwig",
+"title": "Greta Gerwig",
+"kick": "Greta",
+"ac": "#ff9ad5",
+"bb": [
+0,
+0,
+933,
+1400,
+933,
+1400
+],
+"cb": [
+0,
+0,
+933,
+1400,
+933,
+1400
+],
+"edge": "LRTB"
+},
+{
+"k": "directors--lokesh-kanagaraj",
+"t": "person",
+"row": "directors",
+"name": "Kanagaraj",
+"title": "Lokesh Kanagaraj",
+"kick": "Lokesh",
+"ac": "#ff6a2a",
+"bb": [
+3,
+4,
+586,
+869,
+589,
+873
+],
+"cb": [
+0,
+0,
+589,
+873,
+589,
+873
+],
+"edge": "RB"
+},
+{
+"k": "directors--sanjay-leela-bhansali",
+"t": "person",
+"row": "directors",
+"name": "Bhansali",
+"title": "Sanjay Leela Bhansali",
+"kick": "Sanjay Leela",
+"ac": "#e8b46a",
+"bb": [
+0,
+5,
+800,
+1191,
+800,
+1196
+],
+"cb": [
+0,
+0,
+800,
+1196,
+800,
+1196
+],
+"edge": "LRB"
+},
+{
+"k": "directors--rajkumar-hirani",
+"t": "person",
+"row": "directors",
+"name": "Hirani",
+"title": "Rajkumar Hirani",
+"kick": "Rajkumar",
+"ac": "#7aa6ff",
+"bb": [
+0,
+3,
+370,
+513,
+370,
+550
+],
+"cb": [
+0,
+0,
+370,
+544,
+370,
+550
+],
+"edge": "LRB"
+},
+{
+"k": "the-canon--imdb-top-250",
+"t": "scene",
+"row": "the-canon",
+"name": "IMDb",
+"title": "IMDb Top 250",
+"kick": "Top 250",
+"nocase": 1,
+"ac": "#f5c518",
+"bb": [
+1252,
+48,
+642,
+921,
+1920,
+1080
+],
+"cb": [
+1224,
+20,
+696,
+977,
+1920,
+1080
+]
+},
+{
+"k": "the-canon--best-picture",
+"t": "scene",
+"row": "the-canon",
+"name": "Best Picture",
+"title": "Best Picture",
+"kick": "The Oscars",
+"ac": "#d4af37",
+"bb": [
+829,
+198,
+259,
+650,
+1920,
+1080
+],
+"cb": [
+801,
+170,
+315,
+706,
+1920,
+1080
+]
+},
+{
+"k": "the-canon--letterboxd-250",
+"t": "scene",
+"row": "the-canon",
+"name": "Letterboxd",
+"title": "Letterboxd 250",
+"kick": "Top 250",
+"ac": "#40bcf4",
+"bb": [
+353,
+111,
+1369,
+897,
+1920,
+1080
+],
+"cb": [
+325,
+83,
+1425,
+953,
+1920,
+1080
+]
+},
+{
+"k": "the-canon--a24",
+"t": "scene",
+"row": "the-canon",
+"name": "A24",
+"title": "A24",
+"ac": "#f2f2f2",
+"bb": [
+664,
+206,
+1256,
+853,
+1920,
+1080
+],
+"cb": [
+636,
+178,
+1284,
+902,
+1920,
+1080
+],
+"edge": "R"
+},
+{
+"k": "the-canon--palme-dor",
+"t": "scene",
+"row": "the-canon",
+"name": "Palme d’Or",
+"title": "Palme d'Or",
+"kick": "Cannes",
+"ac": "#e3b04b",
+"bb": [
+929,
+116,
+643,
+964,
+1920,
+1080
+],
+"cb": [
+901,
+88,
+699,
+992,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "the-canon--criterion",
+"t": "scene",
+"row": "the-canon",
+"name": "Criterion",
+"title": "Criterion",
+"kick": "The Collection",
+"ac": "#e9e4da",
+"bb": [
+155,
+200,
+1458,
+880,
+1920,
+1080
+],
+"cb": [
+127,
+172,
+1514,
+908,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "decades--70s",
+"t": "scene",
+"row": "decades",
+"name": "’70s",
+"title": "’70s",
+"ac": "#ff9f43",
+"bb": [
+588,
+289,
+868,
+715,
+1920,
+1080
+],
+"cb": [
+560,
+261,
+924,
+771,
+1920,
+1080
+]
+},
+{
+"k": "decades--80s",
+"t": "scene",
+"row": "decades",
+"name": "’80s",
+"title": "’80s",
+"ac": "#ff3cac",
+"bb": [
+576,
+0,
+902,
+1080,
+1920,
+1080
+],
+"cb": [
+548,
+0,
+958,
+1080,
+1920,
+1080
+],
+"edge": "TB"
+},
+{
+"k": "decades--90s",
+"t": "scene",
+"row": "decades",
+"name": "’90s",
+"title": "’90s",
+"ac": "#b06bff",
+"bb": [
+342,
+59,
+986,
+1021,
+1920,
+1080
+],
+"cb": [
+314,
+31,
+1042,
+1049,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "decades--2000s",
+"t": "scene",
+"row": "decades",
+"name": "2000s",
+"title": "2000s",
+"ac": "#4cc9f0",
+"bb": [
+453,
+295,
+496,
+507,
+1920,
+1080
+],
+"cb": [
+425,
+267,
+552,
+563,
+1920,
+1080
+]
+},
+{
+"k": "decades--2010s",
+"t": "scene",
+"row": "decades",
+"name": "2010s",
+"title": "2010s",
+"ac": "#7b61ff",
+"bb": [
+852,
+21,
+964,
+1059,
+1920,
+1080
+],
+"cb": [
+824,
+0,
+1020,
+1080,
+1920,
+1080
+],
+"edge": "B"
+},
+{
+"k": "decades--2020s",
+"t": "scene",
+"row": "decades",
+"name": "2020s",
+"title": "2020s",
+"ac": "#ffd166",
+"bb": [
+922,
+116,
+496,
+911,
+1920,
+1080
+],
+"cb": [
+894,
+88,
+552,
+967,
+1920,
+1080
+]
+}
+]
+}

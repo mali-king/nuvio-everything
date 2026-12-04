@@ -82,8 +82,12 @@ def win(days, field, direction="last"):
             f"{field}.lte": f"__tmdb_date__:{direction}_{days}_days:to"}
 
 
-def disc(typ, slug, name, params, shape=None):
-    """A TMDB Discover catalog in the configure page's own v2 shape."""
+SHOW_UNRELEASED = {"hideUnreleasedDigital": False, "hideUnreleasedShows": False}
+
+
+def disc(typ, slug, name, params, shape=None, unreleased=False):
+    """A TMDB Discover catalog in the configure page's own v2 shape.
+    unreleased: keep titles the config-wide "hide unreleased" filters would drop."""
     media = "movie" if typ == "movie" else "tv"
     params = {"sort_by": "popularity.desc", "include_adult": False, **params}
     cid = f"tmdb.discover.{typ}.{slug}.v5x{next(_seq):03d}"
@@ -93,11 +97,13 @@ def disc(typ, slug, name, params, shape=None):
                                      "tmdbMediaType": media, "sortBy": params["sort_by"], "includeAdult": False}}}
     if shape:
         md["posterShape"] = shape
+    if unreleased:
+        md.update(SHOW_UNRELEASED)
     return _add({"id": cid, "type": typ, "name": name, "enabled": True, "showInHome": False, "source": "tmdb",
                  "cacheTTL": TTL, "enableRatingPosters": False, "metadata": md})
 
 
-def merge(slug, name, sources, shape=None, home=False, hide_sources=True):
+def merge(slug, name, sources, shape=None, home=False, hide_sources=True, unreleased=False):
     """Movies and series in one rail, alternating and de-duplicated by AIOMetadata.
     hide_sources: the sources exist only for this merge, so they leave the manifest."""
     sources = [s for s in sources if s]
@@ -115,14 +121,37 @@ def merge(slug, name, sources, shape=None, home=False, hide_sources=True):
           "mergeMode": "interleaved"}
     if shape:
         md["posterShape"] = shape
+    if unreleased:  # AIOMetadata filters a merged row by the merged row's own setting
+        md.update(SHOW_UNRELEASED)
     return _add({"id": mid, "name": name, "type": types.pop() if len(types) == 1 else "all", "enabled": True,
                  "source": "merged", "showInHome": home, "enableRatingPosters": False, "metadata": md})
 
 
 # ---------------------------------------------------------------- Nuvio rails
-def rail(title, cat):
-    """A folder rail read from Everything Metadata."""
-    return {"addon": cat, "title": title} if cat else None
+def rail(title, cat, series_name=None):
+    """A folder rail read from Everything Metadata. A movie-and-series pair becomes two rails (see split);
+    series_name: what the series half is called, when not "Series"."""
+    return {"addon": cat, "title": title, "series_name": series_name} if cat else None
+
+
+TYPE_NAME = {"movie": "Movies", "series": "Series"}
+
+
+def split(rails):
+    """Movies and series each get their own rail: the pair's two source catalogs, movies first, in place of the merge.
+    The three Home rows stay merged."""
+    out = []
+    for r in rails:
+        if not r or "addon" not in r or not r["addon"]["id"].startswith("merged."):
+            out.append(r)
+            continue
+        for s in r["addon"]["metadata"]["mergedSources"]:
+            cat = BY_KEY[(s["catalogId"], s["catalogType"])]
+            cat["enabled"] = True
+            cat.pop("mergedInto", None)
+            kind = TYPE_NAME[cat["type"]]
+            out.append({"addon": cat, "title": f"{r['title']} - {(kind == 'Series' and r.get('series_name')) or kind}"})
+    return out
 
 
 def tm(title, ttype, media, tid=None, sort=None, **filters):
@@ -152,9 +181,11 @@ def both(slug, name, movie_params, tv_params, shape=None):
     return merge(slug, name, [m, t], shape=shape)
 
 
-def genre_rails(slug, name, mg, tg, mdbl=None, anim=False):
+def genre_rails(slug, name, mg, tg, mdbl=None, anim=False, top_votes=(2000, 500)):
     """Trending · Popular · New · Top Rated · Hidden Gems · Classics for one genre.
-    mg / tg: TMDB movie / TV genre ids (tg None: no TV genre). mdbl: MDBList (movie, series) ids per recipe."""
+    mg / tg: TMDB movie / TV genre ids (tg None: no TV genre). mdbl: MDBList (movie, series) ids per recipe.
+    Top Rated is TMDB's, so Nuvio can read it; MDBList's series list is kept where TMDB has no TV genre.
+    Hidden Gems are films only: its upper vote limit needs the addon, and the addon's catalogs are capped."""
     mdbl = mdbl or {}
     nm = {} if anim else {"without_genres": "16"}
     ntv = {"without_genres": NO_TV_KEEP_ANIM if anim else NO_TV}
@@ -176,14 +207,16 @@ def genre_rails(slug, name, mg, tg, mdbl=None, anim=False):
     new = from_mdb("new", "New") or both(f"{slug}-new", f"{name} · New",
                                          M(**win(90, "primary_release_date"), **{"vote_count.gte": 20}),
                                          T(**win(90, "first_air_date"), **{"vote_count.gte": 5}))
-    top = from_mdb("top", "Top Rated") or both(f"{slug}-top", f"{name} · Top Rated",
-                                               M(sort_by="vote_average.desc", **{"vote_count.gte": 2000}),
-                                               T(sort_by="vote_average.desc", **{"vote_count.gte": 500}))
-    gems = both(f"{slug}-gems", f"{name} · Hidden Gems",
-                M(sort_by="vote_average.desc", **{"vote_average.gte": 7.2, "vote_count.gte": 80, "vote_count.lte": 1500}),
-                T(sort_by="vote_average.desc", **{"vote_average.gte": 7.6, "vote_count.gte": 80, "vote_count.lte": 1500}))
-    classics = disc("movie", f"{slug}-classics", f"{name} · Classics",
-                    M(sort_by="vote_average.desc", **{"primary_release_date.lte": "1989-12-31", "vote_count.gte": 800}))
+    top = both(f"{slug}-top", f"{name} · Top Rated",
+               M(sort_by="vote_average.desc", **{"vote_count.gte": top_votes[0]}),
+               T(sort_by="vote_average.desc", **{"vote_count.gte": top_votes[1]}))
+    if tg is None and mdbl.get("top"):
+        top = merge(f"{slug}-top", f"{name} · Top Rated", [top, mdb(mdbl["top"][1], "series")])
+    gems = disc("movie", f"{slug}-gems", f"{name} · Hidden Gems",
+                M(sort_by="vote_average.desc", **{"vote_average.gte": 7.2, "vote_count.gte": 80, "vote_count.lte": 1500}))
+    classics = both(f"{slug}-classics", f"{name} · Classics",
+                    M(sort_by="vote_average.desc", **{"primary_release_date.lte": "1989-12-31", "vote_count.gte": 800}),
+                    T(sort_by="vote_average.desc", **{"first_air_date.lte": "1989-12-31", "vote_count.gte": 150}))
     return [rail("Trending", trending), rail("Popular", popular), rail("New", new), rail("Top Rated", top),
             rail("Hidden Gems", gems), rail("Classics", classics)]
 
@@ -197,12 +230,12 @@ def language_rails(slug, name, lang, series_name="Series", movie_lang=None, extr
     return [
         rail("Trending", both(f"{slug}-trending", f"{name} · Trending", M(**win(365, "primary_release_date"), **{"vote_count.gte": 15}),
                               T(**win(365, "first_air_date"), **{"vote_count.gte": 5}), shape="landscape")),
-        rail("Popular", both(f"{slug}-popular", f"{name} · Popular", M(**{"vote_count.gte": 50}), T(**{"vote_count.gte": 20}))),
+        rail("Popular", both(f"{slug}-popular", f"{name} · Popular", M(**{"vote_count.gte": 50}), T(**{"vote_count.gte": 10})),
+             series_name),
         rail("New", both(f"{slug}-new", f"{name} · New", M(**win(120, "primary_release_date"), **{"vote_count.gte": 5}),
                          T(**win(120, "first_air_date"), **{"vote_count.gte": 2}))),
         rail("Top Rated", disc("movie", f"{slug}-top", f"{name} · Top Rated",
                                M(sort_by="vote_average.desc", **{"vote_count.gte": top_votes}))),
-        rail(series_name, disc("series", f"{slug}-series", f"{name} · {series_name}", T(**{"vote_count.gte": 10}))),
     ]
 
 
@@ -211,32 +244,28 @@ def indian_rails(slug, name, lang, top_votes, small=False):
     v = 1 if small else 3
     return [
         rail("In Cinemas Now", disc("movie", f"{slug}-cinemas", f"{name} · In Cinemas Now",
-                                    L(**win(45, "primary_release_date"), **{"vote_count.gte": 0}))),
+                                    L(**win(45, "primary_release_date"), **{"vote_count.gte": 0}), unreleased=True)),
         rail("New on Streaming", disc("movie", f"{slug}-streaming", f"{name} · New on Streaming",
                                       L(**win(180, "primary_release_date"), watch_region="IN",
                                         with_watch_monetization_types="flatrate|free|ads", **{"vote_count.gte": v}))),
         rail("Popular", both(f"{slug}-popular", f"{name} · Popular", L(**{"vote_count.gte": 10 if small else 30}),
-                             L(without_genres=NO_TV, **{"vote_count.gte": 3}))),
+                             L(without_genres=NO_TV, **{"vote_count.gte": v}))),
         rail("Blockbusters", disc("movie", f"{slug}-blockbusters", f"{name} · Blockbusters", L(sort_by="vote_count.desc"))),
         rail("Top Rated", disc("movie", f"{slug}-top", f"{name} · Top Rated",
                                L(sort_by="vote_average.desc", **{"vote_count.gte": top_votes}))),
-        rail("Series", disc("series", f"{slug}-series", f"{name} · Series", L(without_genres=NO_TV, **{"vote_count.gte": v}))),
         rail("Classics", disc("movie", f"{slug}-classics", f"{name} · Classics",
                               L(sort_by="vote_count.desc", **{"primary_release_date.lte": "1989-12-31"}))),
     ]
 
 
 def mood_rails(slug, name, movie_params, tv_params, top_votes, series_votes=20, pop_votes=100):
-    """Popular (movies and series) · Top Rated · Series, on the same keywords or genres."""
+    """Popular (movies, then series) · Top Rated, on the same keywords or genres."""
     return [
         rail("Popular", both(f"{slug}-popular", f"{name} · Popular", {**movie_params, "vote_count.gte": pop_votes},
                              {**tv_params, "without_genres": tv_params.get("without_genres", NO_TV), "vote_count.gte": series_votes}
                              if tv_params is not None else None)),
         rail("Top Rated", disc("movie", f"{slug}-top", f"{name} · Top Rated",
                                {**movie_params, "sort_by": "vote_average.desc", "vote_count.gte": top_votes})),
-        rail("Series", disc("series", f"{slug}-series", f"{name} · Series",
-                            {**tv_params, "without_genres": tv_params.get("without_genres", NO_TV), "vote_count.gte": series_votes})
-             if tv_params is not None else None),
     ]
 
 
@@ -265,14 +294,11 @@ def service_rails(slug, name, pid, region, top10=None, mdb_pop=None, mdb_new=Non
                                 {**p, "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": 5}))
     rails += [rail("New This Month" if mdb_new else "New", new), rail("Popular", pop)]
     rails += originals or []
-    if region == US and pid != 11:
-        rails.append(rail("Top Rated", both(f"{slug}-top", f"{name} · Top Rated",
-                                            {**p, "sort_by": "vote_average.desc", "vote_count.gte": 500},
-                                            {**p, "sort_by": "vote_average.desc", "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": 150})))
-    else:  # small services: two fixed rails Nuvio reads from TMDB itself, so the addon stays under its catalog cap
-        rails.append(rail("Top Rated", disc("movie", f"{slug}-top", f"{name} · Top Rated", {**p, "sort_by": "vote_average.desc", "vote_count.gte": 25})))
-        rails.append(rail("Top Rated Series", disc("series", f"{slug}-top", f"{name} · Top Rated Series",
-                                                   {**p, "sort_by": "vote_average.desc", "without_genres": NO_TV_KEEP_ANIM, "vote_count.gte": 10})))
+    floor = (500, 150) if region == US and pid != 11 else (25, 10)
+    rails.append(rail("Top Rated", both(f"{slug}-top", f"{name} · Top Rated",
+                                        {**p, "sort_by": "vote_average.desc", "vote_count.gte": floor[0]},
+                                        {**p, "sort_by": "vote_average.desc", "without_genres": NO_TV_KEEP_ANIM,
+                                         "vote_count.gte": floor[1]})))
     return rails
 
 
@@ -337,9 +363,9 @@ HOME = [
            disc("series", "new-hot", "New & Hot · Series", {**win(60, "first_air_date"), "without_genres": NO_TV, "vote_count.gte": 15})],
           shape="landscape", home=True),
     merge("home-coming-soon", "Coming Soon",
-          [disc("movie", "coming-soon", "Coming Soon · Movies", {**win(60, "primary_release_date", "next"), "with_release_type": "2|3|4"}),
-           disc("series", "coming-soon", "Coming Soon · Series", {**win(60, "first_air_date", "next"), "without_genres": NO_TV})],
-          shape="landscape", home=True),
+          [disc("movie", "coming-soon", "Coming Soon · Movies", {**win(60, "primary_release_date", "next"), "with_release_type": "2|3|4"}, unreleased=True),
+           disc("series", "coming-soon", "Coming Soon · Series", {**win(60, "first_air_date", "next"), "without_genres": NO_TV}, unreleased=True)],
+          shape="landscape", home=True, unreleased=True),
 ]
 
 T10 = {  # FlixPatrol charts, as (movie, series) or one 'all'
@@ -437,7 +463,7 @@ ROWS = [
         S("romance", "Romance", "movie:313369", "#ff6b8b", genre_rails("romance", "Romance", "10749", None, {"pop": (128262, 128265), "new": (128261, 128264)})),
         S("mystery", "Mystery", "movie|Knives Out|2019", "#9fb4ff", genre_rails("mystery", "Mystery", "9648", "9648", {"top": (2416, 45183)})),
         S("animation", "Animation", "movie|Spider-Man: Across the Spider-Verse|2023", "#ff9ad5", genre_rails("animation", "Animation", "16", "16", {"pop": (116037, 116038), "top": (69018, 56500), "new": (128035, 128034)}, anim=True)),
-        S("documentary", "Documentary", "tv:83880", "#9be6c4", genre_rails("documentary", "Documentary", "99", "99", {"pop": (128051, 128052), "top": (2406, 78412), "new": (128027, 128028)})),
+        S("documentary", "Documentary", "tv:83880", "#9be6c4", genre_rails("documentary", "Documentary", "99", "99", {"pop": (128051, 128052), "top": (2406, 78412), "new": (128027, 128028)}, top_votes=(500, 100))),
     ]),
     ("Indian Cinema", "indian-cinema", "ROWS", [
         S("bollywood", "Bollywood", "movie:664332", "#ff7aa8", indian_rails("bollywood", "Bollywood", "hi", 300), kick="हिन्दी", script=1),
@@ -572,6 +598,11 @@ for name, found in sorted(IDS["collections"].items()):
     _folder["rails"].append(tm(name, "COLLECTION", "movie", best["id"]))
 
 
+for _, _, _, _folders in ROWS:
+    for _f in _folders:
+        _f["rails"] = split(_f["rails"])
+
+
 # ---------------------------------------------------------------- rails Nuvio can read itself
 # ElfHosted's AIOMetadata takes at most 200 enabled catalogs. A Discover rail with fixed rules (no rolling dates, no
 # upper vote limit, not a merge) works the same as Nuvio's own TMDB Discover source, so it moves there and costs the
@@ -598,6 +629,8 @@ def native_of(cat, title):
         return None
     media = cat["metadata"]["discover"]["mediaType"]
     filters = {TO_NATIVE[k]: v for k, v in params.items() if k in TO_NATIVE}
+    if " - " not in title and title not in TYPE_NAME.values() and cat["type"] in TYPE_NAME:
+        title = f"{title} - {TYPE_NAME[cat['type']]}"  # Nuvio adds the type to addon rails only
     return tm(title, "DISCOVER", media, sort=params.get("sort_by"), **filters)
 
 
@@ -770,7 +803,7 @@ def main():
         out.append(coll)
 
     # 2b. Nuvio titles an addon rail "<catalog name> - <type>" and ignores the rail title in the collection, so each
-    #     catalog takes its rail's name ("Top 10 - Movies", "Popular - All"); the three Home rows keep theirs.
+    #     catalog takes its rail's name ("Top 10 - Movies", "Popular - Series"); the three Home rows keep theirs.
     #     Card shape is left to Nuvio: rails follow the profile's landscape setting, so no catalog asks for landscape
     #     art (a landscape-flagged catalog sends wide art that a portrait card crops).
     named = set()
@@ -781,7 +814,7 @@ def main():
                 if not cat or id(cat) in named or cat in HOME:
                     continue
                 named.add(id(cat))
-                name = re.sub(r" (Movies|Series)$", "", s_["title"]) or s_["title"]
+                name = re.sub(r"( -)? (Movies|Series)$", "", s_["title"]) or s_["title"]
                 cat["name"] = f["title"] if name in ("Movies", "Series") else name  # "IMDb Top 250 - Movies"
                 s_["catalogName"] = cat["name"]
 
@@ -813,7 +846,8 @@ def main():
     for stamp in ("configHash", "lastModified", "configVersion"):
         cfg.pop(stamp, None)
     cfg.update(addonName="Everything Metadata", catalogs=used, posterRatingProvider="none",
-               enableRatingPostersForLibrary=False, showDisabledCatalogs=False, timezone="Africa/Nairobi")
+               enableRatingPostersForLibrary=False, showDisabledCatalogs=False, timezone="Africa/Nairobi",
+               mdblistWatchTracking=False)  # five profiles share this addon; tracking merged their history
     addon_file = {"version": "4.2.3", "exportedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                   "config": cfg,
                   "metadata": {"apiKeysExcluded": True, "totalCatalogs": len(used),

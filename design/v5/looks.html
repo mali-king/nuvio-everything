@@ -1,0 +1,367 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Everything v5 looks</title>
+<!-- Draws Everything v5 covers in one of four looks (Title Card, Breakout, Stage, Focus Pull), the looks approved on the
+     design board (board/develop.html), from looks/data.json and the full-size art in final/looks/ and final/l/.
+     Served from the repo root:
+       looks.html?look=tc&k=<row--slug>   one cover, full window (1600x900 for the still); window.setT(t) poses its hover
+                                          loop at t in [0, 1), t = 0 being the still; window.renderReady turns true once drawn
+       looks.html?look=tc&sheet=1         every cover at 480 px (&row=<slug> for one row, &p=1 for the hover pose)
+     look: tc Title Card, bo Breakout, sg Stage, fp Focus Pull. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=DM+Serif+Display&family=Geist+Mono:wght@400..600&family=Manrope:wght@700;800&family=Schibsted+Grotesk:wght@600..900&family=Noto+Sans+Devanagari:wght@600&family=Noto+Sans+Telugu:wght@600&family=Noto+Sans+Tamil:wght@600&family=Noto+Sans+Malayalam:wght@600&family=Noto+Sans+Kannada:wght@600&family=Noto+Sans+Bengali:wght@600&family=Noto+Sans+Gurmukhi:wght@600&family=Noto+Sans+KR:wght@600&family=Noto+Sans+JP:wght@600&family=Noto+Sans+SC:wght@600&display=block">
+<style>
+:root { --mono: "Geist Mono", ui-monospace, Menlo, monospace; --scripts: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans Gurmukhi", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #000; -webkit-font-smoothing: antialiased; }
+body.one .tile { width: 100vw; height: 100vh; aspect-ratio: auto; }
+body.sheet { background: #0b0b0d; color: #aaa; font: 11px var(--mono); padding: 16px; }
+.sheet-grid { display: grid; grid-template-columns: repeat(4, 480px); gap: 14px 12px; }
+.sheet-grid .tile { width: 480px; border-radius: 8px; }
+.cap { margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+h2 { color: #f3c26b; font: 600 13px var(--mono); margin: 18px 0 8px; }
+
+/* ---------- the tile: --p is the hover pose, 0 at rest (the still) to 1 ---------- */
+.tile { --p: 0; position: relative; width: 100%; aspect-ratio: 16 / 9; container-type: inline-size; overflow: hidden; background: #000; isolation: isolate; }
+.tile img { position: absolute; display: block; max-width: none; }
+.tile .lyr { position: absolute; inset: 0; }
+.tile .k { font: 500 2.1cqw/1.1 var(--mono); letter-spacing: .26em; text-transform: uppercase; white-space: nowrap; }
+.tile .k.script { font-family: var(--scripts); font-weight: 600; letter-spacing: .04em; font-size: 2.6cqw; text-transform: none; }
+.tile [data-fit] { display: inline-block; white-space: nowrap; }
+.tile .lg { position: relative; display: block; }
+.tile .lg.white { filter: brightness(0) invert(1); }
+
+/* A · Title Card: scope-ratio still, caption at bottom left */
+.tc { background: #070707; }
+.tc .band { position: absolute; left: 0; right: 0; top: 0; height: 76%; overflow: hidden; }
+.tc .band .st { inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.02 + .07 * var(--p))); }
+.tc .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, #070707 0%, rgba(7, 7, 7, 0) 30%), linear-gradient(to bottom, rgba(7, 7, 7, .45), rgba(7, 7, 7, 0) 22%); }
+.tc .band .ct { transform-origin: 50% 100%; transform: scale(calc(1 + .05 * var(--p))); }
+.tc .tint { position: absolute; inset: 0; background: linear-gradient(100deg, var(--c1), transparent 45%, transparent 55%, var(--c2)); mix-blend-mode: color; opacity: .5; }
+.tc .cap { position: absolute; left: 5.5cqw; right: 5.5cqw; bottom: 0; height: 29%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1.4cqw; padding-bottom: .4cqw; }
+.tc .k { color: var(--tint); letter-spacing: .3em; font-size: 1.95cqw; }
+/* Bodoni's optical size is pinned to a text size: a cover is seen at 288 to 450 px, where its display cut's hairlines vanish */
+.tc .t { font: 500 6.2cqw/1 "Bodoni Moda", "Didot", Georgia, serif; font-optical-sizing: none; font-variation-settings: "opsz" 12; letter-spacing: calc((.14 + .06 * var(--p)) * 1em); text-transform: uppercase; color: #efe8dc; }
+.tc .t.nocase { text-transform: none; letter-spacing: calc((.06 + .04 * var(--p)) * 1em); }
+.tc .num { position: absolute; right: 7cqw; top: 0; height: 76%; display: grid; align-content: center; font: italic 500 34cqw/1 "Bodoni Moda", Georgia, serif; font-optical-sizing: none; font-variation-settings: "opsz" 24; color: #efe8dc; text-shadow: 0 1cqw 5cqw rgba(0, 0, 0, .55); padding-top: 3cqw; }
+
+/* C · Breakout: the scene in a rounded window, its star stepping out over the top edge */
+.bo { background: radial-gradient(70% 95% at 70% 72%, hsl(var(--h) 34% 17%), hsl(var(--h) 22% 6%) 72%); }
+.bo .stage { position: absolute; left: 37%; top: 30%; width: 60%; height: 60%; }
+.bo .win { position: absolute; inset: 0; overflow: hidden; border-radius: 2.2cqw; box-shadow: 0 2.4cqw 5cqw rgba(0, 0, 0, .55), inset 0 0 0 .2cqw rgba(255, 255, 255, .1); }
+.bo .pop { position: absolute; inset: 0; clip-path: inset(-300% 0 0 0 round 2.2cqw); }
+.bo .zoom { position: absolute; inset: 0; transform-origin: 50% 100%; transform: scale(calc(1 + .08 * var(--p))); }
+.bo .pop img { filter: drop-shadow(0 -.3cqw 1.4cqw rgba(0, 0, 0, .5)); }
+.bo .num { position: absolute; left: 0; right: 0; bottom: -4%; text-align: center; font: 900 44cqw/.8 "Schibsted Grotesk", sans-serif; letter-spacing: -.05em; color: #fff; text-shadow: 0 -.4cqw 2cqw rgba(0, 0, 0, .45); }
+.bo .txt { position: absolute; left: 5.5cqw; bottom: 10%; width: 30cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.5cqw; }
+.bo .k { color: var(--tint); }
+.bo .t { font: 800 7.6cqw/.95 "Schibsted Grotesk", sans-serif; letter-spacing: -.025em; color: #fff; }
+
+/* J · Stage: the star in a spotlight on a glossy floor, the title reflected beside them */
+.sg { background: radial-gradient(70% 90% at 66% -10%, hsl(var(--h) 28% 22%), hsl(var(--h) 18% 7%) 60%, #040404); }
+.sg .beam { opacity: calc(.75 + .25 * var(--p)); background: conic-gradient(from 180deg at 66% -20%, hsl(var(--h) 50% 92% / .17) 0deg, hsl(var(--h) 50% 88% / .09) 10deg, transparent 18deg 342deg, hsl(var(--h) 50% 88% / .09) 350deg, hsl(var(--h) 50% 92% / .17) 360deg); }
+.sg .floor { position: absolute; left: 0; right: 0; top: 78%; bottom: 0; background: linear-gradient(180deg, hsl(var(--h) 18% 11%), #030303 85%); border-top: .2cqw solid hsl(var(--h) 40% 75% / .12); }
+.sg .pool { position: absolute; left: 44%; width: 44%; top: 71%; height: 14%; border-radius: 50%; background: radial-gradient(closest-side, hsl(var(--h) 60% 85% / .3), transparent); opacity: calc(.8 + .2 * var(--p)); }
+.sg .ct { transform-origin: 50% 100%; transform: scale(calc(1 + .035 * var(--p))); -webkit-box-reflect: below 0 linear-gradient(transparent 58%, rgba(255, 255, 255, .3)); }
+.sg .txt { position: absolute; left: 6cqw; bottom: 22%; display: flex; flex-direction: column; align-items: flex-start; gap: 1.2cqw; -webkit-box-reflect: below .3cqw linear-gradient(transparent 55%, rgba(255, 255, 255, .2)); }
+.sg .k { color: hsl(var(--h) 60% 80%); }
+.sg .t { font: 400 9cqw/.98 "DM Serif Display", Georgia, serif; color: #f4ede2; }
+.sg .num { position: absolute; left: 66%; translate: -50% 0; bottom: 22%; font: 400 34cqw/.8 "DM Serif Display", Georgia, serif; color: #f4ede2; -webkit-box-reflect: below 0 linear-gradient(transparent 50%, rgba(255, 255, 255, .3)); }
+
+/* N · Focus Pull: the scene thrown out of focus, the star sharp */
+.fp { background: #000; }
+.fp .grp { position: absolute; inset: 0; transform: scale(calc(1 + .04 * var(--p))); }
+.fp .bgi { filter: blur(calc(2.1cqw * (1 - var(--p)))) brightness(calc(.7 + .22 * var(--p))) saturate(calc(1.1 - .05 * var(--p))); }
+.fp .ct { transform-origin: 50% 100%; }
+.fp .bgx { filter: blur(4cqw) brightness(.5) saturate(1.1); } /* behind a still placed smaller than the tile */
+.fp .vig { background: radial-gradient(120% 120% at 64% 45%, transparent 45%, rgba(0, 0, 0, .45)); }
+.fp .shade { background: linear-gradient(20deg, rgba(0, 0, 0, .66) 0%, transparent 55%); }
+.fp .num { position: absolute; right: 6cqw; top: 50%; translate: 0 -52%; font: 800 36cqw/1 "Manrope", sans-serif; letter-spacing: -.07em; color: #fff; }
+.fp .txt { position: absolute; left: 5.5cqw; bottom: 5.5cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.3cqw; }
+.fp .k { color: rgba(255, 255, 255, .78); }
+.fp .t { font: 700 7.6cqw/1 "Manrope", sans-serif; letter-spacing: -.04em; color: #fff; }
+</style>
+<div id="out"></div>
+<script>
+const A = "final/looks/", L = "final/l/";
+let ROWNAME = {}, LOGO = {}, PLACE = {};
+
+function hexHsl(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  if (!d) return [0, 0, l];
+  const s = d / (1 - Math.abs(2 * l - 1));
+  const h = mx === r ? ((g - b) / d + 6) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [h * 60, s, l];
+}
+function balance(s, limit = 12) { // split a long name at the space or hyphen nearest its middle
+  const at = [...s.matchAll(/[ -]/g)].map((m) => m.index);
+  if (!at.length || s.length <= limit) return [s];
+  const i = at.reduce((a, b) => (Math.abs(b - s.length / 2) < Math.abs(a - s.length / 2) ? b : a));
+  return s[i] === "-" ? [s.slice(0, i + 1), s.slice(i + 1)] : [s.slice(0, i), s.slice(i + 1)];
+}
+function prep(f) {
+  f.rowName = ROWNAME[f.row];
+  f.one = Array.isArray(f.name) ? f.name.join(" ") : f.name;
+  f.lines = Array.isArray(f.name) ? f.name : balance(f.name);
+  f.tight = Array.isArray(f.name) ? f.name : balance(f.name, 9); // for narrow title columns
+  if (f.bb) {
+    const [x, y, w, h, W, H] = f.bb, [cx, cy, cw, ch] = f.cb;
+    f.n = [x / W, y / H, w / W, h / H]; f.asp = w / h; f.floor = (y + h) / H > 0.985;
+    f.c = [cx / W, cy / H, cw / W, ch / H]; f.cpx = [x - cx, y - cy, cw, ch, w, h]; // crop box, and the bounds inside it
+  }
+  const [h, s] = hexHsl(f.ac || "#888888"); f.h = Math.round(h); f.s = s;
+  return f;
+}
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+const pct = (v) => v.toFixed(3) + "%";
+const IMG = 'decoding="sync" alt=""';
+const still = (f) => A + "s/" + (f.photo || f.k) + ".webp";
+const cutSrc = (f) => A + "c/" + f.k + ".webp";
+const subjX = (f) => (f.n ? (f.n[0] + f.n[2] / 2) * 100 : 50);
+const subjY = (f) => (f.n ? (f.n[1] + f.n[3] * 0.32) * 100 : 40);
+const kickText = (f) => (f.t === "chart" ? `Top 10 today · ${f.where}` : f.kick || f.rowName);
+// A kicker never runs past its look's title column (`max`, % of the tile), so it stays clear of the picture.
+// Below 1.6% of the tile it wraps onto two lines instead of shrinking further.
+const kick = (f, max) => `<div class="k${f.script ? " script" : ""}"${max ? ` data-fit="${max}" data-min="1.6"` : ""}>${esc(kickText(f))}</div>`;
+const titleLines = (f, max, fs, tight) => `<div class="t" data-fit="${max}" data-fs="${fs}">${(tight ? f.tight : f.lines).map(esc).join("<br>")}</div>`;
+
+// Where a star runs into its source frame (f.edge: L, R, T, B) the cut-out has a straight hard edge; fade it out.
+function fade(f) {
+  const g = { L: "to right", R: "to left", T: "to bottom", B: "to top" }, at = { L: 10, R: 10, T: 8, B: 12 };
+  const layers = [...(f.edge || "")].map((s) => `linear-gradient(${g[s]}, transparent, #000 ${at[s]}%)`);
+  return layers.length ? `;mask-image:${layers.join(",")};mask-composite:intersect` : "";
+}
+// Place a 16:9 shot in a 16:9 box: the star's centre at (cx, cy) or its feet at `bottom`, the star h% of the box tall
+// (and at most maxW% wide). Styles for the shot and its cut-out (the crop box around the star), both in box %.
+function frame(f, o) {
+  const [bx, by, bw, bh] = f.n, [cx, cy, cw, ch] = f.c;
+  let s = o.h ? o.h / (bh * 100) : 1;
+  if (o.maxW) s = Math.min(s, o.maxW / (bw * 100));
+  s = clamp(s, o.minS ?? (o.free ? 0.3 : 1), o.maxS ?? 3);
+  let W = 100 * s;
+  let ox = o.cx - (bx + bw / 2) * W;
+  let oy = o.bottom != null ? (f.floor && !o.stand ? 100 : o.bottom) - (by + bh) * W : o.cy - (by + bh / 2) * W;
+  if (!o.free) { ox = clamp(ox, 100 - W, 0); oy = clamp(oy, 100 - W, 0); }
+  if (o.at) ({ W, ox, oy } = o.at); // a placement worked out ahead (place-fp.json)
+  return {
+    at: { W, ox, oy },
+    img: `left:${pct(ox)};top:${pct(oy)};width:${pct(W)};height:${pct(W)}`,
+    cut: `left:${pct(ox + cx * W)};top:${pct(oy + cy * W)};width:${pct(cw * W)};height:${pct(ch * W)}${fade(f)}`,
+  };
+}
+// A star's portrait cut-out: the star h% of the box tall, feet at `bottom`, centred at cx; `box` is the box's aspect.
+function portrait(f, { h, cx, bottom = 100, box = 16 / 9, cls = "ct" }) {
+  const [dx, dy, cw, ch, w, hh] = f.cpx, k = h / hh; // box-height % per source px
+  const left = cx - (w * k) / box / 2 - (dx * k) / box, top = bottom - h - dy * k;
+  return `<img class="${cls}" src="${cutSrc(f)}" ${IMG} style="left:${pct(left)};top:${pct(top)};width:${pct((cw * k) / box)};height:${pct(ch * k)}${fade(f)}">`;
+}
+const fullShot = (f, cls = "st", z = 1.06, extra = "") => `<img class="${cls}" src="${still(f)}" ${IMG} style="left:${pct(50 - 50 * z)};top:${pct(50 - 50 * z)};width:${pct(100 * z)};height:${pct(100 * z)};object-fit:cover;${extra}">`;
+// Logos are sized by area, so wide, square and tall marks read alike.
+function logo(f, { area, maxW, maxH }) {
+  const ar = LOGO[f.logo] || 3;
+  let w = Math.sqrt(area * ar), h = w / ar;
+  if (w > maxW) { w = maxW; h = w / ar; }
+  if (h > maxH) { h = maxH; w = h * ar; }
+  return `<img class="lg${f.white ? " white" : ""}" src="${L}${f.logo}.webp" alt="${esc(f.one)}" style="width:${w.toFixed(2)}cqw;height:${h.toFixed(2)}cqw">`;
+}
+
+/* ---------- A · Title Card ---------- */
+function tc(f) {
+  let band, cap, extra = "";
+  if (f.t === "chart") {
+    band = `<img class="st" src="${still(f)}" ${IMG} style="object-position:50% 40%;filter:brightness(.5)"><div class="tint"></div>`;
+    extra = `<div class="num">10</div>`;
+    cap = kick(f, 86) + logo(f, { area: 200, maxW: 36, maxH: 7.6 });
+  } else if (f.t === "person") {
+    band = `<img class="st" src="${still(f)}" ${IMG} style="object-position:50% 35%;filter:brightness(.72)">` + portrait(f, { h: 112, cx: 74, bottom: 106, box: 16 / (9 * 0.76) });
+    cap = `<div class="k">${esc(f.rowName)}</div><div class="t" data-fit="86" data-fs="6.2">${esc(f.title)}</div>`;
+  } else {
+    band = `<img class="st" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(f))} ${pct(subjY(f))}">`;
+    cap = f.t === "brand" ? `<div class="k">${esc(f.rowName)}</div>` + logo(f, { area: 230, maxW: 40, maxH: 8.6 }) : kick(f, 86) + `<div class="t${f.nocase ? " nocase" : ""}" data-fit="86" data-fs="6.2">${esc(f.one)}</div>`;
+  }
+  return `<div class="band">${band}</div>${extra}<div class="cap">${cap}</div>`;
+}
+
+/* ---------- C · Breakout ---------- */
+function bo(f) {
+  let win, pop, txt;
+  if (f.t === "chart") {
+    win = fullShot(f, "pl", 1.08, "filter:brightness(.55)");
+    pop = `<div class="num">10</div>`;
+    txt = kick(f, 29.5) + logo(f, { area: 170, maxW: 30, maxH: 10 });
+  } else if (f.t === "person") {
+    win = fullShot(f, "pl", 1.1);
+    pop = portrait(f, { h: 140, cx: 54 });
+    txt = kick(f, 29.5) + titleLines(f, 29.5, 7.6, true);
+  } else {
+    const fr = frame(f, { cx: 50, h: 140, bottom: 97 });
+    win = `<img src="${still(f)}" ${IMG} style="${fr.img}">`;
+    pop = `<img src="${cutSrc(f)}" ${IMG} style="${fr.cut}">`;
+    txt = f.t === "brand" ? `<div class="k">${esc(f.rowName)}</div>` + logo(f, { area: 190, maxW: 31, maxH: 11 }) : kick(f, 29.5) + titleLines(f, 29.5, 7.6, true);
+  }
+  return `<div class="stage"><div class="win"><div class="zoom">${win}</div></div><div class="pop"><div class="zoom">${pop}</div></div></div><div class="txt">${txt}</div>`;
+}
+
+/* ---------- J · Stage ---------- */
+function sg(f) {
+  let body = "", extra = "", txt;
+  if (f.t === "chart") { extra = `<div class="num">10</div>`; txt = kick(f, 38) + logo(f, { area: 170, maxW: 32, maxH: 10 }); }
+  else {
+    if (f.t === "person") body = portrait(f, { h: 66, cx: 68, bottom: 78 });
+    else { const fr = frame(f, { cx: 66, h: 64, maxW: 50, bottom: 78, free: true, stand: true }); body = `<img class="ct" src="${cutSrc(f)}" ${IMG} style="${fr.cut}">`; }
+    txt = f.t === "brand" ? `<div class="k">${esc(f.rowName)}</div>` + logo(f, { area: 190, maxW: 34, maxH: 11 }) : kick(f, 38) + titleLines(f, 38, 9);
+  }
+  return `<div class="lyr beam"></div><div class="floor"></div><div class="pool"></div>${body}${extra}<div class="txt">${txt}</div>`;
+}
+
+/* ---------- N · Focus Pull ---------- */
+function fp(f) {
+  let grp, txt, extra = "", back = "";
+  if (f.t === "chart") { grp = fullShot(f, "bgi", 1.08); extra = `<div class="num">10</div>`; txt = kick(f, 46) + logo(f, { area: 170, maxW: 34, maxH: 10 }); }
+  else if (f.t === "person") { grp = fullShot(f, "bgi", 1.08) + portrait(f, { h: 98, cx: 68 }); txt = kick(f, 46) + titleLines(f, 46, 7.6); }
+  else {
+    const fr = frame(f, { cx: 64, cy: 50, minS: 1.12, at: PLACE[f.k] }), { W, ox, oy } = fr.at;
+    // A still placed smaller than the tile (to keep a wide star clear of the title) fades at the sides that fall inside
+    // the tile, into a darker, softer copy of itself that fills the frame.
+    const inside = { L: ox > 0.01, R: ox + W < 99.99, T: oy > 0.01, B: oy + W < 99.99 }, g = { L: "to right", R: "to left", T: "to bottom", B: "to top" };
+    const sides = Object.keys(inside).filter((s) => inside[s]);
+    // clear for the first 10% (key art often has a printed border there, which shows once focus racks in), then a soft ramp
+    const mask = sides.length ? `;mask-image:${sides.map((s) => `linear-gradient(${g[s]}, transparent 10%, #000 38%)`).join(",")};mask-composite:intersect` : "";
+    if (sides.length) back = fullShot(f, "bgx", 1.15);
+    grp = `<img class="bgi" src="${still(f)}" ${IMG} style="${fr.img}${mask}"><img class="ct" src="${cutSrc(f)}" ${IMG} style="${fr.cut}">`;
+    txt = f.t === "brand" ? `<div class="k">${esc(f.rowName)}</div>` + logo(f, { area: 190, maxW: 36, maxH: 11 }) : kick(f, 46) + titleLines(f, 46, 7.6);
+  }
+  return `${back}<div class="grp">${grp}</div><div class="lyr vig"></div><div class="lyr shade"></div>${extra}<div class="txt">${txt}</div>`;
+}
+
+const LOOKS = { tc, bo, sg, fp };
+function tile(look, f) {
+  const vars = `--h:${f.h};--tint:hsl(${f.h} 75% 76%);--c1:${f.c1 || f.ac};--c2:${f.c2 || f.ac}`;
+  return `<div class="tile ${look}" data-k="${f.k}" style="${vars}">${LOOKS[look](f)}</div>`;
+}
+// Shrink any title wider than its share of the tile. Sizes stay in cqw, so they hold at every tile width.
+function fit(root = document) {
+  root.querySelectorAll("[data-fit]").forEach((el) => {
+    const t = el.closest(".tile"), W = t && t.clientWidth;
+    if (!W) return;
+    const fs = el.dataset.fs ? +el.dataset.fs : (parseFloat(getComputedStyle(el).fontSize) / W) * 100, max = +el.dataset.fit;
+    el.style.fontSize = fs + "cqw";
+    const w = el.getBoundingClientRect().width, target = (W * max) / 100;
+    if (w <= target) return;
+    const to = (fs * target) / w, min = +el.dataset.min || 0;
+    if (to >= min) { el.style.fontSize = to.toFixed(3) + "cqw"; return; }
+    Object.assign(el.style, { fontSize: min + "cqw", whiteSpace: "normal", maxWidth: max + "cqw" });
+  });
+}
+// The hover loop as a pose: rest, ease into the hover state, hold it for about a second, ease back. 0 at t = 0, so
+// frame 0 is the still and the loop closes.
+function pose(t) {
+  const u = (1 - Math.cos(2 * Math.PI * t)) / 2, p = Math.min(1, u * 1.3);
+  return p * p * (3 - 2 * p);
+}
+
+// Focus Pull placement. Per scene and brand cover: the still's zoom and position that keep the star clear of the
+// kicker, title and logo (its upper part, where faces are, counts most) without cropping it. A cover changes only when
+// its text sits on the star and the search finds a clearly better framing. Run on a sheet (?look=fp&sheet=1&place=1).
+function placeFp(data) {
+  const G = 192, H = 108, res = {};
+  for (const tile of document.querySelectorAll(".tile.fp")) {
+    const f = data.find((x) => x.k === tile.dataset.k), img = tile.querySelector("img.ct");
+    if (!f || !f.n || !img || f.t === "person") continue;
+    const tr = tile.getBoundingClientRect(), mx = 1.2, my = mx * 16 / 9;
+    const rects = [...tile.querySelectorAll(".txt .k, .txt .t, .txt .lg")].map((el) => {
+      let r = el.getBoundingClientRect();
+      if (el.tagName !== "IMG") { const rg = document.createRange(); rg.selectNodeContents(el); r = rg.getBoundingClientRect(); }
+      return [((r.left - tr.left) / tr.width) * 100 - mx, ((r.right - tr.left) / tr.width) * 100 + mx, ((r.top - tr.top) / tr.height) * 100 - my, ((r.bottom - tr.top) / tr.height) * 100 + my];
+    });
+    // the star's alpha on a grid over the whole still, its upper 45% weighted 2.5x, as a summed-area table
+    const cv = new OffscreenCanvas(G, H), cx = cv.getContext("2d");
+    cx.drawImage(img, f.c[0] * G, f.c[1] * H, f.c[2] * G, f.c[3] * H);
+    const px = cx.getImageData(0, 0, G, H).data, S = new Float64Array((G + 1) * (H + 1)), head = f.n[1] + 0.45 * f.n[3];
+    for (let j = 0; j < H; j++) for (let i = 0; i < G; i++) {
+      const w = (px[(j * G + i) * 4 + 3] / 255) * ((j + 0.5) / H < head ? 2.5 : 1);
+      S[(j + 1) * (G + 1) + i + 1] = w + S[j * (G + 1) + i + 1] + S[(j + 1) * (G + 1) + i] - S[j * (G + 1) + i];
+    }
+    const mass = (u0, u1, v0, v1) => {
+      const a = Math.round(clamp(u0, 0, 1) * G), b = Math.round(clamp(u1, 0, 1) * G), c = Math.round(clamp(v0, 0, 1) * H), e = Math.round(clamp(v1, 0, 1) * H);
+      return b <= a || e <= c ? 0 : S[e * (G + 1) + b] - S[c * (G + 1) + b] - S[e * (G + 1) + a] + S[c * (G + 1) + a];
+    };
+    const total = mass(0, 1, 0, 1), d0 = frame(f, { cx: 64, cy: 50, minS: 1.12 }).at;
+    const score = (W, ox, oy) => {
+      const U = (x) => (x - ox) / W, V = (y) => (y - oy) / W, vis = mass(U(0), U(100), V(0), V(100));
+      // how much of the text sits on the star: star cells under it x their area in the tile, over the text's area
+      let under = 0, area = 0;
+      for (const [l, r, t, b] of rects) {
+        under += mass(U(Math.max(0, l)), U(Math.min(100, r)), V(Math.max(0, t)), V(Math.min(100, b)));
+        area += (Math.min(100, r) - Math.max(0, l)) * (Math.min(100, b) - Math.max(0, t));
+      }
+      const covered = Math.min(1, (under * (W / G) * (W / H)) / Math.max(area, 1e-6)), loss = 1 - vis / Math.max(total, 1e-6);
+      const gap = 1 - ((Math.min(100, ox + W) - Math.max(0, ox)) * (Math.min(100, oy + W) - Math.max(0, oy))) / 1e4;
+      return { W, ox, oy, covered, loss, gap, cost: 3 * covered + 3 * loss + 1 * gap + 0.6 * Math.abs(W / 100 - 1.12) + (0.3 * (Math.abs(ox - d0.ox) + Math.abs(oy - d0.oy))) / 100 };
+    };
+    const def = score(d0.W, d0.ox, d0.oy);
+    let best = def;
+    // a still smaller than the tile sits in its top right corner, running 4% past both edges (hiding any border printed
+    // on key art), so the title's corner is open space; a larger one moves freely
+    for (let W = 64; W <= 200; W += 4) for (let ox = Math.min(0, 100 - W); ox <= Math.max(0, 100 - W); ox += 1) for (let oy = Math.min(0, 100 - W); oy <= 0; oy += 1) {
+      if (W < 104 && (ox !== Math.max(0, 100 - W) || oy !== 0)) continue;
+      if (W < 104) { const s = score(W, 104 - W, -4); if (s.cost < best.cost) best = s; continue; }
+      const s = score(W, ox, oy);
+      if (s.cost < best.cost) best = s;
+    }
+    const r2 = (v) => Math.round(v * 100) / 100;
+    if (def.covered > 0.1 && best.cost < def.cost - 0.1)
+      res[f.k] = { W: best.W, ox: best.ox, oy: best.oy, was: { covered: r2(def.covered), loss: r2(def.loss) }, now: { covered: r2(best.covered), loss: r2(best.loss), gap: r2(best.gap) } };
+    else if (def.covered > 0.1) res[f.k] = { kept: true, was: { covered: r2(def.covered), loss: r2(def.loss) }, best: { covered: r2(best.covered), loss: r2(best.loss) } };
+  }
+  return res;
+}
+
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const look = q.get("look") || "tc";
+  if (!LOOKS[look]) throw new Error("look must be one of tc, bo, sg, fp");
+  const d = await (await fetch("looks/data.json", { cache: "no-store" })).json();
+  ROWNAME = Object.fromEntries(d.rows.map(([t, s]) => [s, t]));
+  LOGO = d.logo;
+  if (look === "fp" && !q.get("place")) PLACE = await fetch("looks/place-fp.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  const data = d.data.map(prep);
+  const out = document.getElementById("out");
+  const settle = async () => {
+    await document.fonts.ready;
+    // decode() can be refused when a sheet holds many large images; a loaded image is fine, a broken one is an error
+    const failed = (i) => new Error("image failed: " + i.src);
+    await Promise.all([...document.images].map((i) => i.decode().catch(() => (i.complete
+      ? (i.naturalWidth ? null : Promise.reject(failed(i)))
+      : new Promise((res, rej) => { i.addEventListener("load", res, { once: true }); i.addEventListener("error", () => rej(failed(i)), { once: true }); })))));
+    fit(out);
+  };
+
+  if (q.get("k")) {
+    document.body.className = "one";
+    const f = data.find((x) => x.k === q.get("k"));
+    if (!f) throw new Error("no folder " + q.get("k"));
+    out.innerHTML = tile(look, f);
+    await settle();
+    const el = out.firstElementChild;
+    window.setT = (t) => el.style.setProperty("--p", pose(t).toFixed(4));
+    window.renderReady = true;
+    return;
+  }
+
+  document.body.className = "sheet";
+  const row = q.get("row");
+  for (const [title, slug] of d.rows) {
+    if (row && row !== slug) continue;
+    out.insertAdjacentHTML("beforeend", `<h2>${title}</h2>`);
+    const grid = document.createElement("div"); grid.className = "sheet-grid"; out.append(grid);
+    grid.innerHTML = data.filter((f) => f.row === slug).map((f) => `<div>${tile(look, f)}<div class="cap">${f.k}</div></div>`).join("");
+  }
+  if (q.get("p")) out.querySelectorAll(".tile").forEach((t) => t.style.setProperty("--p", q.get("p")));
+  await settle();
+  if (q.get("place")) window.PLACED = placeFp(data);
+  document.body.dataset.ready = "1";
+})().catch((e) => { window.renderError = String(e); document.body.dataset.ready = "1"; });
+</script>

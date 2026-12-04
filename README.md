@@ -66,6 +66,37 @@ engine is `design/v5/site/tiles.js`: it fits every name to 86% of the cover's wi
 `V5.place()` measures how much of each letter the star covers (at most 26% of the name, never the first or last
 letter, logos 98.5% clear), moving the name or re-framing the still, or bringing the name in front.
 
+### Four more looks
+
+The same 135 folders and rails (the v5.2 collection: movies and series in separate rails), with each set of covers
+drawn in a different look. Importing one replaces the collections on the profile, like any import.
+
+| Look | Cover | Hover loop | Import file |
+|---|---|---|---|
+| A · Title Card | the still in a wide band, the name in Bodoni capitals at the bottom left | the shot drifts closer, the name opens up | `v5/looks/title-card/everything-collections.min.json` |
+| C · Breakout | the scene in a rounded window, its star stepping out over the top edge | the window grows and the star climbs out | `v5/looks/breakout/everything-collections.min.json` |
+| J · Stage | the star in a spotlight on a glossy floor, the name reflected beside them | the light comes up, the star steps forward | `v5/looks/stage/everything-collections.min.json` |
+| N · Focus Pull | the scene out of focus behind a sharp star | focus racks back onto the scene | `v5/looks/focus-pull/everything-collections.min.json` |
+
+Each look's covers are in `v5/looks/<look>/covers/` (1600×900) and its loops in `v5/looks/<look>/anim/` (576×324,
+40 frames at 10 fps; frame 0 is the still). The import files point at tag `v5-looks`.
+
+```sh
+python3 -I build/v5/looks.py art                      # full-size stills and cut-outs, design/v5/looks/data.json
+node build/v5/export_looks.cjs fp --place              # Focus Pull: frame each cover clear of its title (place-fp.json)
+node build/v5/export_looks.cjs tc|bo|sg|fp             # render one look's covers and loops into v5/looks/<look>/
+node build/v5/export_looks.cjs tc --sheet OUT.jpg [ROW] [POSE]   # a contact sheet
+python3 -I build/v5/looks.py import https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-looks/v5/looks/
+```
+
+The engine is `design/v5/looks.html`, the four looks as designed on `board/develop.html`; the hover state is one value
+(`--p`, 0 to 1), so every loop frame is posed exactly. Where a star runs into the edge of its photo (most portraits'
+shoulders, figures cut at the knee), `looks.py art` notes the side and the engine fades it out instead of showing a
+straight cut. Kickers shrink to their look's title column and wrap onto two lines rather than go below 1.6% of the width.
+In Focus Pull the title sits over the scene, so `--place` searches each cover's zoom and position for the framing that
+keeps the star (faces most) clear of the title, kicker and logo without cropping it; a wide shot can shrink into the top
+right corner, fading into a darker, softer copy of itself. 23 covers are placed this way; the rest keep the default framing.
+
 ## Earlier versions
 
 Seven Home rows and 78 folders for Nuvio, built on one AIOMetadata addon, **Everything Metadata**

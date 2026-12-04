@@ -1,0 +1,127 @@
+{
+ "streaming--hulu": {
+  "W": 88,
+  "ox": 16,
+  "oy": -4
+ },
+ "streaming--sonyliv": {
+  "W": 84,
+  "ox": 20,
+  "oy": -4
+ },
+ "streaming--aha": {
+  "W": 92,
+  "ox": 12,
+  "oy": -4
+ },
+ "streaming--hoichoi": {
+  "W": 88,
+  "ox": 16,
+  "oy": -4
+ },
+ "universes--middle-earth": {
+  "W": 80,
+  "ox": 24,
+  "oy": -4
+ },
+ "universes--john-wick": {
+  "W": 128,
+  "ox": -28,
+  "oy": -28
+ },
+ "universes--lcu": {
+  "W": 136,
+  "ox": 0,
+  "oy": -13
+ },
+ "universes--cop-universe": {
+  "W": 76,
+  "ox": 28,
+  "oy": -4
+ },
+ "universes--baahubali": {
+  "W": 88,
+  "ox": 16,
+  "oy": -4
+ },
+ "genres--drama": {
+  "W": 92,
+  "ox": 12,
+  "oy": -4
+ },
+ "genres--crime": {
+  "W": 88,
+  "ox": 16,
+  "oy": -4
+ },
+ "genres--horror": {
+  "W": 84,
+  "ox": 20,
+  "oy": -4
+ },
+ "genres--animation": {
+  "W": 76,
+  "ox": 28,
+  "oy": -4
+ },
+ "genres--documentary": {
+  "W": 124,
+  "ox": 0,
+  "oy": -24
+ },
+ "indian-cinema--sandalwood": {
+  "W": 80,
+  "ox": 24,
+  "oy": -4
+ },
+ "indian-cinema--marathi": {
+  "W": 88,
+  "ox": 16,
+  "oy": -4
+ },
+ "indian-cinema--punjabi": {
+  "W": 84,
+  "ox": 20,
+  "oy": -4
+ },
+ "around-the-world--african": {
+  "W": 116,
+  "ox": 0,
+  "oy": -6
+ },
+ "around-the-world--british": {
+  "W": 96,
+  "ox": 8,
+  "oy": -4
+ },
+ "moods-and-themes--date-night": {
+  "W": 76,
+  "ox": 28,
+  "oy": -4
+ },
+ "moods-and-themes--edge-of-your-seat": {
+  "W": 96,
+  "ox": 8,
+  "oy": -4
+ },
+ "moods-and-themes--mind-benders": {
+  "W": 104,
+  "ox": 0,
+  "oy": -4
+ },
+ "moods-and-themes--heists": {
+  "W": 84,
+  "ox": 20,
+  "oy": -4
+ },
+ "moods-and-themes--superheroes": {
+  "W": 84,
+  "ox": 20,
+  "oy": -4
+ },
+ "moods-and-themes--true-stories": {
+  "W": 88,
+  "ox": 16,
+  "oy": -4
+ }
+}
