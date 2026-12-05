@@ -1,547 +1,658 @@
 
 == Top 10 Today (ROWS)
-  Kenya                  Top 10 Movies          flixpatrol.netflix.ke.movie                          
-  Kenya                  Top 10 Series          flixpatrol.netflix.ke.series                         
-  Netflix                Top 10 Movies          flixpatrol.netflix.us.movie                          
-  Netflix                Top 10 Series          flixpatrol.netflix.us.series                         
-  Prime Video            Top 10 Movies          flixpatrol.amazon-prime.us.movie                     
-  Prime Video            Top 10 Series          flixpatrol.amazon-prime.us.series                    
-  Disney+                Top 10 Movies          flixpatrol.disney.us.movie                           
-  Disney+                Top 10 Series          flixpatrol.disney.us.series                          
-  HBO Max                Top 10 Movies          flixpatrol.hbo-max.us.movie                          
-  HBO Max                Top 10 Series          flixpatrol.hbo-max.us.series                         
-  Apple TV               Top 10 Movies          flixpatrol.apple-tv.us.movie                         
-  Apple TV               Top 10 Series          flixpatrol.apple-tv.us.series                        
-  Paramount+             Top 10 Movies          flixpatrol.paramount.us.movie                        
-  Paramount+             Top 10 Series          flixpatrol.paramount.us.series                       
-  Crunchyroll            Top 10                 flixpatrol.crunchyroll.us.all                        
-  JioHotstar             Top 10                 flixpatrol.hotstar.in.all                            
-  ZEE5                   Top 10                 flixpatrol.zee5.in.all                               
+  Kenya                  Top 10 Movies              flixpatrol.netflix.ke.movie                      
+  Kenya                  Top 10 Series              flixpatrol.netflix.ke.series                     
+  Netflix                Top 10 Movies              flixpatrol.netflix.us.movie                      
+  Netflix                Top 10 Series              flixpatrol.netflix.us.series                     
+  Prime Video            Top 10 Movies              flixpatrol.amazon-prime.us.movie                 
+  Prime Video            Top 10 Series              flixpatrol.amazon-prime.us.series                
+  Disney+                Top 10 Movies              flixpatrol.disney.us.movie                       
+  Disney+                Top 10 Series              flixpatrol.disney.us.series                      
+  HBO Max                Top 10 Movies              flixpatrol.hbo-max.us.movie                      
+  HBO Max                Top 10 Series              flixpatrol.hbo-max.us.series                     
+  Apple TV               Top 10 Movies              flixpatrol.apple-tv.us.movie                     
+  Apple TV               Top 10 Series              flixpatrol.apple-tv.us.series                    
+  Paramount+             Top 10 Movies              flixpatrol.paramount.us.movie                    
+  Paramount+             Top 10 Series              flixpatrol.paramount.us.series                   
+  Crunchyroll            Top 10                     flixpatrol.crunchyroll.us.all                    
+  JioHotstar             Top 10                     flixpatrol.hotstar.in.all                        
+  ZEE5                   Top 10                     flixpatrol.zee5.in.all                           
 
 == Streaming (ROWS)
-  Netflix                Top 10 Movies          flixpatrol.netflix.us.movie                          
-  Netflix                Top 10 Series          flixpatrol.netflix.us.series                         
-  Netflix                New This Month         merged.26ad4dda39d5                                  400
-  Netflix                Popular                merged.e9cef63bbb81                                  400
-  Netflix                Netflix Originals      tmdb network                                         2630
-  Netflix                Top Rated              merged.435868e50772                                  1737
-  Prime Video            Top 10 Movies          flixpatrol.amazon-prime.us.movie                     
-  Prime Video            Top 10 Series          flixpatrol.amazon-prime.us.series                    
-  Prime Video            New This Month         merged.2c5aa56d90ef                                  400
-  Prime Video            Popular                merged.e576d77b0570                                  400
-  Prime Video            Prime Video Originals  tmdb network                                         1438
-  Prime Video            Top Rated              merged.75344f4641c8                                  1775
-  Disney+                Top 10 Movies          flixpatrol.disney.us.movie                           
-  Disney+                Top 10 Series          flixpatrol.disney.us.series                          
-  Disney+                New This Month         merged.38014101b4d6                                  400
-  Disney+                Popular                merged.fcf9f433cbdc                                  400
-  Disney+                Disney+ Originals      tmdb network                                         439
-  Disney+                Top Rated              merged.1b28115553b9                                  1078
-  HBO Max                Top 10 Movies          flixpatrol.hbo-max.us.movie                          
-  HBO Max                Top 10 Series          flixpatrol.hbo-max.us.series                         
-  HBO Max                New This Month         merged.06bd41c4f318                                  400
-  HBO Max                Popular                merged.354d1ad13ee3                                  400
-  HBO Max                HBO Max Originals      tmdb network                                         393
-  HBO Max                Top Rated              merged.86e73d85cae2                                  705
-  Apple TV               Top 10 Movies          flixpatrol.apple-tv.us.movie                         
-  Apple TV               Top 10 Series          flixpatrol.apple-tv.us.series                        
-  Apple TV               New This Month         merged.f3bc6abfb6ca                                  182
-  Apple TV               Popular                merged.db22d928d3e1                                  297
-  Apple TV               Apple TV Originals     tmdb network                                         220
-  Apple TV               Top Rated              merged.48e6ac3e360b                                  129
-  Paramount+             Top 10 Movies          flixpatrol.paramount.us.movie                        
-  Paramount+             Top 10 Series          flixpatrol.paramount.us.series                       
-  Paramount+             New This Month         merged.51c1c9cd899a                                  334
-  Paramount+             Popular                merged.88be3e9b6354                                  322
-  Paramount+             Paramount+ Originals   tmdb network                                         152
-  Paramount+             Top Rated              merged.a5bb72a3f0f7                                  746
-  Hulu                   Top 10 Movies          flixpatrol.hulu.us.movie                             
-  Hulu                   Top 10 Series          flixpatrol.hulu.us.series                            
-  Hulu                   New This Month         merged.99b46061d3d0                                  400
-  Hulu                   Popular                merged.3af3a5415443                                  400
-  Hulu                   Hulu Originals         tmdb network                                         317
-  Hulu                   Top Rated              merged.763282317ec5                                  691
-  Peacock                Top 10 Movies          flixpatrol.peacock.us.movie                          
-  Peacock                Top 10 Series          flixpatrol.peacock.us.series                         
-  Peacock                New                    merged.c2ee4e6e88d3                                  132
-  Peacock                Popular                merged.8f6265504df0                                  1000
-  Peacock                Peacock Originals      tmdb network                                         189
-  Peacock                Top Rated              merged.2b80123a7873                                  486
-  Crunchyroll            Top 10                 flixpatrol.crunchyroll.us.all                        
-  Crunchyroll            New                    merged.18cc1c48d28c                                  266
-  Crunchyroll            Popular                merged.8c37be5c44f6                                  2190
-  Crunchyroll            Crunchyroll Originals  tmdb network                                         17
-  Crunchyroll            Top Rated              merged.de5329e44b09                                  323
-  MUBI                   New                    merged.a1982ba8b6ff                                  67
-  MUBI                   Popular                merged.6fb8e2c3c093                                  321
-  MUBI                   Top Rated              tmdb discover (fixed rule)                              293
-  MUBI                   Top Rated Series       tmdb discover (fixed rule)                              9
-  JioHotstar             Top 10                 flixpatrol.hotstar.in.all                            
-  JioHotstar             New                    merged.a7eda23ca52b                                  696
-  JioHotstar             Popular                merged.65a34dfaa18e                                  3361
-  JioHotstar             JioHotstar Originals   tmdb network                                         230
-  JioHotstar             Top Rated              tmdb discover (fixed rule)                              2135
-  JioHotstar             Top Rated Series       tmdb discover (fixed rule)                              943
-  SonyLIV                New                    merged.900eeb51a1f2                                  133
-  SonyLIV                Popular                merged.9047912d5995                                  1034
-  SonyLIV                SonyLIV Originals      tmdb network                                         118
-  SonyLIV                Top Rated              tmdb discover (fixed rule)                              322
-  SonyLIV                Top Rated Series       tmdb discover (fixed rule)                              613
-  ZEE5                   Top 10                 flixpatrol.zee5.in.all                               
-  ZEE5                   New                    merged.47bc29f925e1                                  195
-  ZEE5                   Popular                merged.97b313920db9                                  909
-  ZEE5                   ZEE5 Originals         tmdb network                                         274
-  ZEE5                   Top Rated              tmdb discover (fixed rule)                              755
-  ZEE5                   Top Rated Series       tmdb discover (fixed rule)                              63
-  aha                    New                    merged.e448f723deb0                                  25
-  aha                    Popular                merged.58d596f6e937                                  51
-  aha                    aha Originals          tmdb network                                         31
-  aha                    Top Rated              tmdb discover (fixed rule)                              41
-  Sun NXT                New                    merged.6a80adac0754                                  29
-  Sun NXT                Popular                merged.4928f568c196                                  305
-  Sun NXT                Top Rated              tmdb discover (fixed rule)                              243
-  Hoichoi                New                    merged.d4a55ba1b39a                                  15
-  Hoichoi                Popular                merged.6c6fe63c0f6c                                  19
-  Hoichoi                Hoichoi Originals      tmdb network                                         96
+  Netflix                Top 10 Movies              flixpatrol.netflix.us.movie                      
+  Netflix                Top 10 Series              flixpatrol.netflix.us.series                     
+  Netflix                New Movies This Month      mdblist.86752                                    200
+  Netflix                New Series This Month      mdblist.86751                                    200
+  Netflix                Popular Movies             mdblist.88328                                    200
+  Netflix                Popular Series             mdblist.88329                                    200
+  Netflix                Netflix Originals          tmdb network                                     2630
+  Netflix                Top Rated Movies           tmdb discover (fixed rule)                          890
+  Netflix                Top Rated Series           tmdb discover (fixed rule)                          847
+  Prime Video            Top 10 Movies              flixpatrol.amazon-prime.us.movie                 
+  Prime Video            Top 10 Series              flixpatrol.amazon-prime.us.series                
+  Prime Video            New Movies This Month      mdblist.86755                                    200
+  Prime Video            New Series This Month      mdblist.86753                                    200
+  Prime Video            Popular Movies             mdblist.88332                                    200
+  Prime Video            Popular Series             mdblist.88333                                    200
+  Prime Video            Prime Video Originals      tmdb network                                     1438
+  Prime Video            Top Rated Movies           tmdb discover (fixed rule)                          1318
+  Prime Video            Top Rated Series           tmdb discover (fixed rule)                          457
+  Disney+                Top 10 Movies              flixpatrol.disney.us.movie                       
+  Disney+                Top 10 Series              flixpatrol.disney.us.series                      
+  Disney+                New Movies This Month      mdblist.86759                                    200
+  Disney+                New Series This Month      mdblist.86758                                    200
+  Disney+                Popular Movies             mdblist.88322                                    200
+  Disney+                Popular Series             mdblist.88323                                    200
+  Disney+                Disney+ Originals          tmdb network                                     439
+  Disney+                Top Rated Movies           tmdb discover (fixed rule)                          786
+  Disney+                Top Rated Series           tmdb discover (fixed rule)                          292
+  HBO Max                Top 10 Movies              flixpatrol.hbo-max.us.movie                      
+  HBO Max                Top 10 Series              flixpatrol.hbo-max.us.series                     
+  HBO Max                New Movies This Month      mdblist.89647                                    200
+  HBO Max                New Series This Month      mdblist.89649                                    200
+  HBO Max                Popular Movies             mdblist.88324                                    200
+  HBO Max                Popular Series             mdblist.88325                                    200
+  HBO Max                HBO Max Originals          tmdb network                                     393
+  HBO Max                Top Rated Movies           tmdb discover (fixed rule)                          502
+  HBO Max                Top Rated Series           tmdb discover (fixed rule)                          203
+  Apple TV               Top 10 Movies              flixpatrol.apple-tv.us.movie                     
+  Apple TV               Top 10 Series              flixpatrol.apple-tv.us.series                    
+  Apple TV               New Movies This Month      mdblist.86757                                    58
+  Apple TV               New Series This Month      mdblist.86756                                    124
+  Apple TV               Popular Movies             mdblist.88317                                    105
+  Apple TV               Popular Series             mdblist.88319                                    192
+  Apple TV               Apple TV Originals         tmdb network                                     220
+  Apple TV               Top Rated Movies           tmdb discover (fixed rule)                          59
+  Apple TV               Top Rated Series           tmdb discover (fixed rule)                          70
+  Paramount+             Top 10 Movies              flixpatrol.paramount.us.movie                    
+  Paramount+             Top 10 Series              flixpatrol.paramount.us.series                   
+  Paramount+             New Movies This Month      mdblist.86762                                    134
+  Paramount+             New Series This Month      mdblist.86761                                    200
+  Paramount+             Popular Movies             mdblist.88330                                    200
+  Paramount+             Popular Series             mdblist.88331                                    122
+  Paramount+             Paramount+ Originals       tmdb network                                     152
+  Paramount+             Top Rated Movies           tmdb discover (fixed rule)                          567
+  Paramount+             Top Rated Series           tmdb discover (fixed rule)                          179
+  Hulu                   Top 10 Movies              flixpatrol.hulu.us.movie                         
+  Hulu                   Top 10 Series              flixpatrol.hulu.us.series                        
+  Hulu                   New Movies This Month      mdblist.216816                                   200
+  Hulu                   New Series This Month      mdblist.216834                                   200
+  Hulu                   Popular Movies             mdblist.88326                                    200
+  Hulu                   Popular Series             mdblist.88327                                    200
+  Hulu                   Hulu Originals             tmdb network                                     317
+  Hulu                   Top Rated Movies           tmdb discover (fixed rule)                          291
+  Hulu                   Top Rated Series           tmdb discover (fixed rule)                          400
+  Peacock                Top 10 Movies              flixpatrol.peacock.us.movie                      
+  Peacock                Top 10 Series              flixpatrol.peacock.us.series                     
+  Peacock                New Movies                 tmdb.discover.movie.peacock-new.v5x018           60
+  Peacock                New Series                 tmdb.discover.series.peacock-new.v5x019          72
+  Peacock                Popular Movies             mdblist.84239                                    500
+  Peacock                Popular Series             mdblist.84240                                    500
+  Peacock                Peacock Originals          tmdb network                                     189
+  Peacock                Top Rated Movies           tmdb discover (fixed rule)                          323
+  Peacock                Top Rated Series           tmdb discover (fixed rule)                          163
+  Crunchyroll            Top 10                     flixpatrol.crunchyroll.us.all                    
+  Crunchyroll            New Movies                 tmdb.discover.movie.crunchyroll-new.v5x022       9
+  Crunchyroll            New Series                 tmdb.discover.series.crunchyroll-new.v5x023      257
+  Crunchyroll            Popular Movies             mdblist.98862                                    328
+  Crunchyroll            Popular Series             mdblist.99202                                    1862
+  Crunchyroll            Crunchyroll Originals      tmdb network                                     17
+  Crunchyroll            Top Rated Movies           tmdb discover (fixed rule)                          38
+  Crunchyroll            Top Rated Series           tmdb discover (fixed rule)                          285
+  MUBI                   New Movies                 tmdb.discover.movie.mubi-new.v5x026              65
+  MUBI                   Popular Movies             tmdb discover (fixed rule)                          312
+  MUBI                   Popular Series             tmdb discover (fixed rule)                          9
+  MUBI                   Top Rated Movies           tmdb discover (fixed rule)                          293
+  JioHotstar             Top 10                     flixpatrol.hotstar.in.all                        
+  JioHotstar             New Movies                 tmdb.discover.movie.jiohotstar-new.v5x032        383
+  JioHotstar             New Series                 tmdb.discover.series.jiohotstar-new.v5x033       313
+  JioHotstar             Popular Movies             tmdb discover (fixed rule)                          2300
+  JioHotstar             Popular Series             tmdb discover (fixed rule)                          1061
+  JioHotstar             JioHotstar Originals       tmdb network                                     230
+  JioHotstar             Top Rated Movies           tmdb discover (fixed rule)                          2135
+  JioHotstar             Top Rated Series           tmdb discover (fixed rule)                          943
+  SonyLIV                New Movies                 tmdb.discover.movie.sonyliv-new.v5x038           34
+  SonyLIV                New Series                 tmdb.discover.series.sonyliv-new.v5x039          99
+  SonyLIV                Popular Movies             tmdb discover (fixed rule)                          333
+  SonyLIV                Popular Series             tmdb discover (fixed rule)                          701
+  SonyLIV                SonyLIV Originals          tmdb network                                     118
+  SonyLIV                Top Rated Movies           tmdb discover (fixed rule)                          322
+  SonyLIV                Top Rated Series           tmdb discover (fixed rule)                          613
+  ZEE5                   Top 10                     flixpatrol.zee5.in.all                           
+  ZEE5                   New Movies                 tmdb.discover.movie.zee5-new.v5x044              145
+  ZEE5                   New Series                 tmdb.discover.series.zee5-new.v5x045             50
+  ZEE5                   Popular Movies             tmdb discover (fixed rule)                          819
+  ZEE5                   Popular Series             tmdb discover (fixed rule)                          90
+  ZEE5                   ZEE5 Originals             tmdb network                                     274
+  ZEE5                   Top Rated Movies           tmdb discover (fixed rule)                          755
+  ZEE5                   Top Rated Series           tmdb discover (fixed rule)                          63
+  aha                    New Movies                 tmdb.discover.movie.aha-new.v5x050               23
+  aha                    Popular Movies             tmdb discover (fixed rule)                          51
+  aha                    aha Originals              tmdb network                                     31
+  aha                    Top Rated Movies           tmdb discover (fixed rule)                          41
+  Sun NXT                New Movies                 tmdb.discover.movie.sun-nxt-new.v5x056           29
+  Sun NXT                Popular Movies             tmdb discover (fixed rule)                          297
+  Sun NXT                Popular Series             tmdb discover (fixed rule)                          8
+  Sun NXT                Top Rated Movies           tmdb discover (fixed rule)                          243
+  Hoichoi                New Series                 tmdb.discover.series.hoichoi-new.v5x063          11
+  Hoichoi                Popular Movies             tmdb discover (fixed rule)                          8
+  Hoichoi                Popular Series             tmdb discover (fixed rule)                          11
+  Hoichoi                Hoichoi Originals          tmdb network                                     96
 
 == Universes (ROWS)
-  Marvel Cinematic Universe Films                  tmdb discover                                        54
-  Marvel Cinematic Universe Series                 tmdb discover                                        36
-  Star Wars              Skywalker Saga         tmdb collection                                      
-  Star Wars              All Films              tmdb discover                                        47
-  Star Wars              Series                 tmdb discover                                        1544
-  Middle-earth           The Lord of the Rings  tmdb collection                                      
-  Middle-earth           The Hobbit             tmdb collection                                      
-  Wizarding World        Harry Potter           tmdb collection                                      
-  Wizarding World        Fantastic Beasts       tmdb collection                                      
-  DC                     Films                  tmdb discover                                        18
-  DC                     The Dark Knight Trilogy tmdb collection                                      
-  DC                     Series                 tmdb discover                                        3
-  James Bond             007                    tmdb collection                                      
-  Mission: Impossible    Mission: Impossible    tmdb collection                                      
-  Fast & Furious         Fast & Furious         tmdb collection                                      
-  John Wick              John Wick              tmdb collection                                      
-  Jurassic               Jurassic Park & World  tmdb collection                                      
-  Monsterverse           Films                  tmdb discover                                        6
-  Dune                   Dune                   tmdb collection                                      
-  Pixar                  Films                  tmdb company                                         139
-  Pixar                  Most Loved             tmdb company                                         139
-  Studio Ghibli          Films                  tmdb company                                         83
-  Studio Ghibli          Most Loved             tmdb company                                         83
-  Spy Universe           Tiger                  tmdb collection                                      
-  Spy Universe           Spy Universe           tmdb discover                                        254
-  Lokesh Cinematic Universe Films                  tmdb discover                                        9
-  Cop Universe           Films                  tmdb discover                                        7
-  Horror-Comedy Universe Films                  tmdb discover                                        12
-  Baahubali              Baahubali              tmdb collection                                      
-  K.G.F                  K.G.F                  tmdb collection                                      
-  Indian Franchises      1920                   tmdb collection                                      
-  Indian Franchises      3 Idiots               tmdb collection                                      
-  Indian Franchises      Aashiqui               tmdb collection                                      
-  Indian Franchises      Aranmanai              tmdb collection                                      
-  Indian Franchises      Baaghi                 tmdb collection                                      
-  Indian Franchises      Bhool Bhulaiyaa        tmdb collection                                      
-  Indian Franchises      Bhoot                  tmdb collection                                      
-  Indian Franchises      Bhoothnath             tmdb collection                                      
-  Indian Franchises      Dabangg                tmdb collection                                      
-  Indian Franchises      Devara                 tmdb collection                                      
-  Indian Franchises      Dhamaal                tmdb collection                                      
-  Indian Franchises      Dhoom                  tmdb collection                                      
-  Indian Franchises      Don                    tmdb collection                                      
-  Indian Franchises      Dostana                tmdb collection                                      
-  Indian Franchises      Drishyam               tmdb collection                                      
-  Indian Franchises      Enthiran               tmdb collection                                      
-  Indian Franchises      Fukrey                 tmdb collection                                      
-  Indian Franchises      Gadar                  tmdb collection                                      
-  Indian Franchises      Gangs of Wasseypur     tmdb collection                                      
-  Indian Franchises      Golmaal                tmdb collection                                      
-  Indian Franchises      Hera Pheri             tmdb collection                                      
-  Indian Franchises      Housefull              tmdb collection                                      
-  Indian Franchises      Judwaa                 tmdb collection                                      
-  Indian Franchises      Kahaani                tmdb collection                                      
-  Indian Franchises      Kanchana               tmdb collection                                      
-  Indian Franchises      Kantara                tmdb collection                                      
-  Indian Franchises      Kick                   tmdb collection                                      
-  Indian Franchises      Krrish                 tmdb collection                                      
-  Indian Franchises      Lucifer                tmdb collection                                      
-  Indian Franchises      Munna Bhai             tmdb collection                                      
-  Indian Franchises      Murder                 tmdb collection                                      
-  Indian Franchises      Ponniyin Selvan        tmdb collection                                      
-  Indian Franchises      Raaz                   tmdb collection                                      
-  Indian Franchises      Race                   tmdb collection                                      
-  Indian Franchises      Raid                   tmdb collection                                      
-  Indian Franchises      Salaar                 tmdb collection                                      
-  Indian Franchises      Sarkar                 tmdb collection                                      
-  Indian Franchises      Stree                  tmdb collection                                      
-  Indian Franchises      Student of the Year    tmdb collection                                      
-  Indian Franchises      Tanu Weds Manu         tmdb collection                                      
-  Indian Franchises      Tiger                  tmdb collection                                      
-  Indian Franchises      Uriyadi                tmdb collection                                      
-  Indian Franchises      War                    tmdb collection                                      
-  Indian Franchises      Welcome                tmdb collection                                      
-  Indian Franchises      Yamla Pagla Deewana    tmdb collection                                      
+  Marvel Cinematic Universe Films                      tmdb discover                                    54
+  Marvel Cinematic Universe Series                     tmdb discover                                    36
+  Star Wars              Skywalker Saga             tmdb collection                                  
+  Star Wars              All Films                  tmdb discover                                    14
+  Star Wars              Series                     tmdb discover                                    20
+  Middle-earth           The Lord of the Rings      tmdb collection                                  
+  Middle-earth           The Hobbit                 tmdb collection                                  
+  Wizarding World        Harry Potter               tmdb collection                                  
+  Wizarding World        Fantastic Beasts           tmdb collection                                  
+  DC                     Films                      tmdb discover                                    18
+  DC                     The Dark Knight Trilogy    tmdb collection                                  
+  DC                     Series                     tmdb discover                                    3
+  James Bond             007                        tmdb collection                                  
+  Mission: Impossible    Mission: Impossible        tmdb collection                                  
+  Fast & Furious         Fast & Furious             tmdb collection                                  
+  John Wick              John Wick                  tmdb collection                                  
+  Jurassic               Jurassic Park & World      tmdb collection                                  
+  Monsterverse           Films                      tmdb discover                                    6
+  Dune                   Dune                       tmdb collection                                  
+  Pixar                  Films                      tmdb company                                     139
+  Pixar                  Most Loved                 tmdb company                                     139
+  Studio Ghibli          Films                      tmdb company                                     83
+  Studio Ghibli          Most Loved                 tmdb company                                     83
+  Spy Universe           Tiger                      tmdb collection                                  
+  Spy Universe           Spy Universe               tmdb discover                                    3
+  Lokesh Cinematic Universe Films                      tmdb discover                                    9
+  Cop Universe           Films                      tmdb discover                                    7
+  Horror-Comedy Universe Films                      tmdb discover                                    12
+  Baahubali              Baahubali                  tmdb collection                                  
+  K.G.F                  K.G.F                      tmdb collection                                  
+  Indian Franchises      1920                       tmdb collection                                  
+  Indian Franchises      Aashiqui                   tmdb collection                                  
+  Indian Franchises      Aranmanai                  tmdb collection                                  
+  Indian Franchises      Baaghi                     tmdb collection                                  
+  Indian Franchises      Bhool Bhulaiyaa            tmdb collection                                  
+  Indian Franchises      Bhoot                      tmdb collection                                  
+  Indian Franchises      Bhoothnath                 tmdb collection                                  
+  Indian Franchises      Dabangg                    tmdb collection                                  
+  Indian Franchises      Dhamaal                    tmdb collection                                  
+  Indian Franchises      Dhoom                      tmdb collection                                  
+  Indian Franchises      Don                        tmdb collection                                  
+  Indian Franchises      Drishyam                   tmdb collection                                  
+  Indian Franchises      Enthiran                   tmdb collection                                  
+  Indian Franchises      Fukrey                     tmdb collection                                  
+  Indian Franchises      Gadar                      tmdb collection                                  
+  Indian Franchises      Gangs of Wasseypur         tmdb collection                                  
+  Indian Franchises      Golmaal                    tmdb collection                                  
+  Indian Franchises      Hera Pheri                 tmdb collection                                  
+  Indian Franchises      Housefull                  tmdb collection                                  
+  Indian Franchises      Judwaa                     tmdb collection                                  
+  Indian Franchises      Kahaani                    tmdb collection                                  
+  Indian Franchises      Kanchana                   tmdb collection                                  
+  Indian Franchises      Kantara                    tmdb collection                                  
+  Indian Franchises      Kick                       tmdb collection                                  
+  Indian Franchises      Krrish                     tmdb collection                                  
+  Indian Franchises      Lucifer                    tmdb collection                                  
+  Indian Franchises      Munna Bhai                 tmdb collection                                  
+  Indian Franchises      Murder                     tmdb collection                                  
+  Indian Franchises      Ponniyin Selvan            tmdb collection                                  
+  Indian Franchises      Raaz                       tmdb collection                                  
+  Indian Franchises      Race                       tmdb collection                                  
+  Indian Franchises      Raid                       tmdb collection                                  
+  Indian Franchises      Sarkar                     tmdb collection                                  
+  Indian Franchises      Stree                      tmdb collection                                  
+  Indian Franchises      Student of the Year        tmdb collection                                  
+  Indian Franchises      Tanu Weds Manu             tmdb collection                                  
+  Indian Franchises      Tiger                      tmdb collection                                  
+  Indian Franchises      Uriyadi                    tmdb collection                                  
+  Indian Franchises      War                        tmdb collection                                  
+  Indian Franchises      Welcome                    tmdb collection                                  
+  Indian Franchises      Yamla Pagla Deewana        tmdb collection                                  
 
 == Genres (ROWS)
-  Action                 Trending               merged.90e741c7ff44                                  157
-  Action                 Popular                merged.dea501c30533                                  1000
-  Action                 New                    merged.42bd92a001dc                                  1000
-  Action                 Top Rated              merged.7f11ff1a54da                                  659
-  Action                 Hidden Gems            merged.5f70977cbb4a                                  470
-  Action                 Classics               tmdb discover (fixed rule)                              132
-  Comedy                 Trending               merged.8b325c2d16ae                                  285
-  Comedy                 Popular                merged.83ab04d5d729                                  1000
-  Comedy                 New                    merged.895fc9980118                                  1000
-  Comedy                 Top Rated              merged.84eac6fb9ed7                                  4330
-  Comedy                 Hidden Gems            merged.e4b23d51f277                                  1315
-  Comedy                 Classics               tmdb discover (fixed rule)                              215
-  Drama                  Trending               merged.e3592fd05081                                  518
-  Drama                  Popular                merged.ebf601fea487                                  1000
-  Drama                  New                    merged.c9807d40ab33                                  1000
-  Drama                  Top Rated              merged.e20a1e9578cb                                  4010
-  Drama                  Hidden Gems            merged.1f979358774c                                  2926
-  Drama                  Classics               tmdb discover (fixed rule)                              300
-  Thriller               Trending               tmdb.discover.movie.thriller-trending.v5x083         160
-  Thriller               Popular                merged.b110d133f28a                                  1000
-  Thriller               New                    merged.4af78e0f1afe                                  1000
-  Thriller               Top Rated              tmdb discover (fixed rule)                              793
-  Thriller               Hidden Gems            tmdb.discover.movie.thriller-gems.v5x085             391
-  Thriller               Classics               tmdb discover (fixed rule)                              175
-  Crime                  Trending               merged.0aefc32d9532                                  198
-  Crime                  Popular                merged.a8eb8a0a3c9e                                  2566
-  Crime                  New                    merged.6c28908888ec                                  83
-  Crime                  Top Rated              merged.eb383e95c0e3                                  666
-  Crime                  Hidden Gems            merged.efcbf14dc149                                  678
-  Crime                  Classics               tmdb discover (fixed rule)                              115
-  Horror                 Trending               tmdb.discover.movie.horror-trending.v5x098           93
-  Horror                 Popular                merged.5e075454dffc                                  954
-  Horror                 New                    merged.be12413c320b                                  940
-  Horror                 Top Rated              merged.245100c95d80                                  1222
-  Horror                 Hidden Gems            tmdb.discover.movie.horror-gems.v5x099               107
-  Horror                 Classics               tmdb discover (fixed rule)                              128
-  Sci-Fi                 Trending               merged.2ed16cc209ee                                  87
-  Sci-Fi                 Popular                merged.47b4efe8aa29                                  1000
-  Sci-Fi                 New                    merged.3c88af0e6edd                                  1000
-  Sci-Fi                 Top Rated              merged.8c1c8a6e561a                                  1027
-  Sci-Fi                 Hidden Gems            merged.a7e235ad9c68                                  296
-  Sci-Fi                 Classics               tmdb discover (fixed rule)                              106
-  Fantasy                Trending               merged.0ca8a33cb178                                  73
-  Fantasy                Popular                merged.31288caa309d                                  1647
-  Fantasy                New                    merged.64d3194248dd                                  25
-  Fantasy                Top Rated              merged.1243aa2ea894                                  628
-  Fantasy                Hidden Gems            merged.39f7af8d8c03                                  357
-  Fantasy                Classics               tmdb discover (fixed rule)                              52
-  Romance                Trending               tmdb.discover.movie.romance-trending.v5x117          69
-  Romance                Popular                merged.43ba59178bab                                  700
-  Romance                New                    merged.70f4919fb16d                                  700
-  Romance                Top Rated              tmdb discover (fixed rule)                              384
-  Romance                Hidden Gems            tmdb.discover.movie.romance-gems.v5x119              621
-  Romance                Classics               tmdb discover (fixed rule)                              99
-  Mystery                Trending               merged.812165586077                                  140
-  Mystery                Popular                merged.beeb6516612b                                  1649
-  Mystery                New                    merged.9aaca6149527                                  58
-  Mystery                Top Rated              merged.b5b98f83adef                                  2005
-  Mystery                Hidden Gems            merged.433e4a087ea6                                  352
-  Mystery                Classics               tmdb discover (fixed rule)                              65
-  Animation              Trending               merged.7c4f0fa4687b                                  158
-  Animation              Popular                merged.3053d1845a48                                  1000
-  Animation              New                    merged.03b0037c5afb                                  1000
-  Animation              Top Rated              merged.2b2c188fc9b8                                  795
-  Animation              Hidden Gems            merged.60734dc58720                                  1457
-  Animation              Classics               tmdb discover (fixed rule)                              46
-  Documentary            Trending               merged.9d025813270b                                  71
-  Documentary            Popular                merged.b4c362f83e6a                                  1000
-  Documentary            New                    merged.8d44cbf9d1f3                                  700
-  Documentary            Top Rated              merged.0bde14afbf07                                  2500
-  Documentary            Hidden Gems            merged.8e14bbb73708                                  538
+  Action                 Trending Movies            tmdb.discover.movie.action-trending.v5x068       114
+  Action                 Trending Series            tmdb.discover.series.action-trending.v5x069      43
+  Action                 Popular Movies             mdblist.91211                                    500
+  Action                 Popular Series             mdblist.91213                                    500
+  Action                 New Movies                 mdblist.128037                                   500
+  Action                 New Series                 mdblist.128029                                   500
+  Action                 Top Rated Movies           tmdb discover (fixed rule)                          877
+  Action                 Top Rated Series           tmdb discover (fixed rule)                          216
+  Action                 Hidden Gem Movies          tmdb.discover.movie.action-gems.v5x072           299
+  Action                 Classic Movies             tmdb discover (fixed rule)                          132
+  Action                 Classic Series             tmdb discover (fixed rule)                          35
+  Comedy                 Trending Movies            tmdb.discover.movie.comedy-trending.v5x075       184
+  Comedy                 Trending Series            tmdb.discover.series.comedy-trending.v5x076      101
+  Comedy                 Popular Movies             mdblist.91223                                    500
+  Comedy                 Popular Series             mdblist.91224                                    500
+  Comedy                 New Movies                 mdblist.128040                                   500
+  Comedy                 New Series                 mdblist.128041                                   500
+  Comedy                 Top Rated Movies           tmdb discover (fixed rule)                          751
+  Comedy                 Top Rated Series           tmdb discover (fixed rule)                          227
+  Comedy                 Hidden Gem Movies          tmdb.discover.movie.comedy-gems.v5x079           884
+  Comedy                 Classic Movies             tmdb discover (fixed rule)                          215
+  Comedy                 Classic Series             tmdb discover (fixed rule)                          60
+  Drama                  Trending Movies            tmdb.discover.movie.drama-trending.v5x082        210
+  Drama                  Trending Series            tmdb.discover.series.drama-trending.v5x083       308
+  Drama                  Popular Movies             mdblist.91296                                    500
+  Drama                  Popular Series             mdblist.91297                                    500
+  Drama                  New Movies                 mdblist.128043                                   500
+  Drama                  New Series                 mdblist.128044                                   500
+  Drama                  Top Rated Movies           tmdb discover (fixed rule)                          1018
+  Drama                  Top Rated Series           tmdb discover (fixed rule)                          677
+  Drama                  Hidden Gem Movies          tmdb.discover.movie.drama-gems.v5x086            2026
+  Drama                  Classic Movies             tmdb discover (fixed rule)                          300
+  Drama                  Classic Series             tmdb discover (fixed rule)                          62
+  Thriller               Trending Movies            tmdb.discover.movie.thriller-trending.v5x089     160
+  Thriller               Popular Movies             mdblist.91893                                    500
+  Thriller               Popular Series             mdblist.91894                                    500
+  Thriller               New Movies                 mdblist.128049                                   500
+  Thriller               New Series                 mdblist.128050                                   500
+  Thriller               Top Rated Movies           tmdb discover (fixed rule)                          793
+  Thriller               Hidden Gem Movies          tmdb.discover.movie.thriller-gems.v5x091         391
+  Thriller               Classic Movies             tmdb discover (fixed rule)                          175
+  Crime                  Trending Movies            tmdb.discover.movie.crime-trending.v5x093        77
+  Crime                  Trending Series            tmdb.discover.series.crime-trending.v5x094       121
+  Crime                  Popular Movies             tmdb discover (fixed rule)                          1777
+  Crime                  Popular Series             tmdb discover (fixed rule)                          789
+  Crime                  New Movies                 tmdb.discover.movie.crime-new.v5x097             21
+  Crime                  New Series                 tmdb.discover.series.crime-new.v5x098            62
+  Crime                  Top Rated Movies           tmdb discover (fixed rule)                          451
+  Crime                  Top Rated Series           tmdb discover (fixed rule)                          215
+  Crime                  Hidden Gem Movies          tmdb.discover.movie.crime-gems.v5x101            420
+  Crime                  Classic Movies             tmdb discover (fixed rule)                          115
+  Crime                  Classic Series             tmdb discover (fixed rule)                          25
+  Horror                 Trending Movies            tmdb.discover.movie.horror-trending.v5x104       93
+  Horror                 Popular Movies             mdblist.91215                                    500
+  Horror                 Popular Series             mdblist.91217                                    454
+  Horror                 New Movies                 mdblist.128045                                   500
+  Horror                 New Series                 mdblist.128046                                   440
+  Horror                 Top Rated Movies           tmdb discover (fixed rule)                          391
+  Horror                 Top Rated Series           mdblist.10665                                    322
+  Horror                 Hidden Gem Movies          tmdb.discover.movie.horror-gems.v5x106           107
+  Horror                 Classic Movies             tmdb discover (fixed rule)                          128
+  Sci-Fi                 Trending Movies            tmdb.discover.movie.sci-fi-trending.v5x108       45
+  Sci-Fi                 Trending Series            tmdb.discover.series.sci-fi-trending.v5x109      42
+  Sci-Fi                 Popular Movies             mdblist.91220                                    500
+  Sci-Fi                 Popular Series             mdblist.91221                                    500
+  Sci-Fi                 New Movies                 mdblist.128047                                   500
+  Sci-Fi                 New Series                 mdblist.128048                                   500
+  Sci-Fi                 Top Rated Movies           tmdb discover (fixed rule)                          475
+  Sci-Fi                 Top Rated Series           tmdb discover (fixed rule)                          296
+  Sci-Fi                 Hidden Gem Movies          tmdb.discover.movie.sci-fi-gems.v5x112           89
+  Sci-Fi                 Classic Movies             tmdb discover (fixed rule)                          106
+  Sci-Fi                 Classic Series             tmdb discover (fixed rule)                          43
+  Fantasy                Trending Movies            tmdb.discover.movie.fantasy-trending.v5x115      31
+  Fantasy                Trending Series            tmdb.discover.series.fantasy-trending.v5x116     42
+  Fantasy                Popular Movies             tmdb discover (fixed rule)                          912
+  Fantasy                Popular Series             tmdb discover (fixed rule)                          735
+  Fantasy                New Series                 tmdb.discover.series.fantasy-new.v5x120          18
+  Fantasy                Top Rated Movies           tmdb discover (fixed rule)                          332
+  Fantasy                Top Rated Series           tmdb discover (fixed rule)                          296
+  Fantasy                Hidden Gem Movies          tmdb.discover.movie.fantasy-gems.v5x123          150
+  Fantasy                Classic Movies             tmdb discover (fixed rule)                          52
+  Fantasy                Classic Series             tmdb discover (fixed rule)                          43
+  Romance                Trending Movies            tmdb.discover.movie.romance-trending.v5x126      69
+  Romance                Popular Movies             mdblist.128262                                   500
+  Romance                Popular Series             mdblist.128265                                   200
+  Romance                New Movies                 mdblist.128261                                   500
+  Romance                New Series                 mdblist.128264                                   200
+  Romance                Top Rated Movies           tmdb discover (fixed rule)                          384
+  Romance                Hidden Gem Movies          tmdb.discover.movie.romance-gems.v5x128          621
+  Romance                Classic Movies             tmdb discover (fixed rule)                          99
+  Mystery                Trending Movies            tmdb.discover.movie.mystery-trending.v5x130      42
+  Mystery                Trending Series            tmdb.discover.series.mystery-trending.v5x131     98
+  Mystery                Popular Movies             tmdb discover (fixed rule)                          1010
+  Mystery                Popular Series             tmdb discover (fixed rule)                          639
+  Mystery                New Series                 tmdb.discover.series.mystery-new.v5x135          52
+  Mystery                Top Rated Movies           tmdb discover (fixed rule)                          256
+  Mystery                Top Rated Series           tmdb discover (fixed rule)                          188
+  Mystery                Hidden Gem Movies          tmdb.discover.movie.mystery-gems.v5x138          154
+  Mystery                Classic Movies             tmdb discover (fixed rule)                          65
+  Mystery                Classic Series             tmdb discover (fixed rule)                          19
+  Animation              Trending Movies            tmdb.discover.movie.animation-trending.v5x141    40
+  Animation              Trending Series            tmdb.discover.series.animation-trending.v5x142   118
+  Animation              Popular Movies             mdblist.116037                                   500
+  Animation              Popular Series             mdblist.116038                                   500
+  Animation              New Movies                 mdblist.128035                                   500
+  Animation              New Series                 mdblist.128034                                   500
+  Animation              Top Rated Movies           tmdb discover (fixed rule)                          273
+  Animation              Top Rated Series           tmdb discover (fixed rule)                          313
+  Animation              Hidden Gem Movies          tmdb.discover.movie.animation-gems.v5x145        679
+  Animation              Classic Movies             tmdb discover (fixed rule)                          46
+  Animation              Classic Series             tmdb discover (fixed rule)                          64
+  Documentary            Trending Movies            tmdb.discover.movie.documentary-trending.v5x148  40
+  Documentary            Trending Series            tmdb.discover.series.documentary-trending.v5x149 31
+  Documentary            Popular Movies             mdblist.128051                                   500
+  Documentary            Popular Series             mdblist.128052                                   500
+  Documentary            New Movies                 mdblist.128027                                   200
+  Documentary            New Series                 mdblist.128028                                   500
+  Documentary            Top Rated Movies           tmdb discover (fixed rule)                          84
+  Documentary            Top Rated Series           tmdb discover (fixed rule)                          160
+  Documentary            Hidden Gem Movies          tmdb.discover.movie.documentary-gems.v5x152      458
 
 == Indian Cinema (ROWS)
-  Bollywood              In Cinemas Now         tmdb.discover.movie.bollywood-cinemas.v5x140         65
-  Bollywood              New on Streaming       tmdb.discover.movie.bollywood-streaming.v5x141       25
-  Bollywood              Popular                merged.f44ef2001bf5                                  1429
-  Bollywood              Blockbusters           tmdb discover (fixed rule)                              10721
-  Bollywood              Top Rated              tmdb discover (fixed rule)                              57
-  Bollywood              Series                 tmdb discover (fixed rule)                              481
-  Bollywood              Classics               tmdb discover (fixed rule)                              3074
-  Tollywood              In Cinemas Now         tmdb.discover.movie.tollywood-cinemas.v5x148         23
-  Tollywood              New on Streaming       tmdb.discover.movie.tollywood-streaming.v5x149       15
-  Tollywood              Popular                merged.0a5f14212771                                  183
-  Tollywood              Blockbusters           tmdb discover (fixed rule)                              4128
-  Tollywood              Top Rated              tmdb discover (fixed rule)                              18
-  Tollywood              Series                 tmdb discover (fixed rule)                              28
-  Tollywood              Classics               tmdb discover (fixed rule)                              769
-  Kollywood              In Cinemas Now         tmdb.discover.movie.kollywood-cinemas.v5x156         47
-  Kollywood              New on Streaming       tmdb.discover.movie.kollywood-streaming.v5x157       23
-  Kollywood              Popular                merged.c54f0dcaa715                                  315
-  Kollywood              Blockbusters           tmdb discover (fixed rule)                              6553
-  Kollywood              Top Rated              tmdb discover (fixed rule)                              35
-  Kollywood              Series                 tmdb discover (fixed rule)                              37
-  Kollywood              Classics               tmdb discover (fixed rule)                              1589
-  Mollywood              In Cinemas Now         tmdb.discover.movie.mollywood-cinemas.v5x164         30
-  Mollywood              New on Streaming       tmdb.discover.movie.mollywood-streaming.v5x165       18
-  Mollywood              Popular                merged.395db3427d0d                                  179
-  Mollywood              Blockbusters           tmdb discover (fixed rule)                              5195
-  Mollywood              Top Rated              tmdb discover (fixed rule)                              12
-  Mollywood              Series                 tmdb discover (fixed rule)                              14
-  Mollywood              Classics               tmdb discover (fixed rule)                              1032
-  Sandalwood             In Cinemas Now         tmdb.discover.movie.sandalwood-cinemas.v5x172        23
-  Sandalwood             Popular                merged.deb869629d5c                                  51
-  Sandalwood             Blockbusters           tmdb discover (fixed rule)                              2619
-  Sandalwood             Top Rated              tmdb discover (fixed rule)                              11
-  Sandalwood             Series                 tmdb discover (fixed rule)                              11
-  Sandalwood             Classics               tmdb discover (fixed rule)                              604
-  Bengali                In Cinemas Now         tmdb.discover.movie.bengali-cinemas.v5x180           15
-  Bengali                Popular                merged.0e930160a4c1                                  166
-  Bengali                Blockbusters           tmdb discover (fixed rule)                              4701
-  Bengali                Top Rated              tmdb discover (fixed rule)                              21
-  Bengali                Series                 tmdb discover (fixed rule)                              158
-  Bengali                Classics               tmdb discover (fixed rule)                              747
-  Marathi                Popular                merged.f0653ca2fe79                                  31
-  Marathi                Blockbusters           tmdb discover (fixed rule)                              1630
-  Marathi                Top Rated              tmdb discover (fixed rule)                              8
-  Marathi                Series                 tmdb discover (fixed rule)                              17
-  Marathi                Classics               tmdb discover (fixed rule)                              507
-  Punjabi                In Cinemas Now         tmdb.discover.movie.punjabi-cinemas.v5x196           11
-  Punjabi                Popular                merged.7ca12fe1181f                                  15
-  Punjabi                Blockbusters           tmdb discover (fixed rule)                              1083
-  Punjabi                Classics               tmdb discover (fixed rule)                              118
+  Bollywood              In Cinemas Now             tmdb.discover.movie.bollywood-cinemas.v5x155     65
+  Bollywood              New Movies on Streaming    tmdb.discover.movie.bollywood-streaming.v5x156   25
+  Bollywood              Popular Movies             tmdb discover (fixed rule)                          948
+  Bollywood              Popular Series             tmdb discover (fixed rule)                          481
+  Bollywood              Blockbusters               tmdb discover (fixed rule)                          10721
+  Bollywood              Top Rated Movies           tmdb discover (fixed rule)                          57
+  Bollywood              Classic Movies             tmdb discover (fixed rule)                          3074
+  Tollywood              In Cinemas Now             tmdb.discover.movie.tollywood-cinemas.v5x162     23
+  Tollywood              New Movies on Streaming    tmdb.discover.movie.tollywood-streaming.v5x163   15
+  Tollywood              Popular Movies             tmdb discover (fixed rule)                          155
+  Tollywood              Popular Series             tmdb discover (fixed rule)                          28
+  Tollywood              Blockbusters               tmdb discover (fixed rule)                          4128
+  Tollywood              Classic Movies             tmdb discover (fixed rule)                          769
+  Kollywood              In Cinemas Now             tmdb.discover.movie.kollywood-cinemas.v5x169     47
+  Kollywood              New Movies on Streaming    tmdb.discover.movie.kollywood-streaming.v5x170   23
+  Kollywood              Popular Movies             tmdb discover (fixed rule)                          278
+  Kollywood              Popular Series             tmdb discover (fixed rule)                          37
+  Kollywood              Blockbusters               tmdb discover (fixed rule)                          6553
+  Kollywood              Top Rated Movies           tmdb discover (fixed rule)                          35
+  Kollywood              Classic Movies             tmdb discover (fixed rule)                          1589
+  Mollywood              In Cinemas Now             tmdb.discover.movie.mollywood-cinemas.v5x176     30
+  Mollywood              New Movies on Streaming    tmdb.discover.movie.mollywood-streaming.v5x177   18
+  Mollywood              Popular Movies             tmdb discover (fixed rule)                          165
+  Mollywood              Popular Series             tmdb discover (fixed rule)                          14
+  Mollywood              Blockbusters               tmdb discover (fixed rule)                          5195
+  Mollywood              Classic Movies             tmdb discover (fixed rule)                          1032
+  Sandalwood             In Cinemas Now             tmdb.discover.movie.sandalwood-cinemas.v5x183    23
+  Sandalwood             Popular Movies             tmdb discover (fixed rule)                          50
+  Sandalwood             Popular Series             tmdb discover (fixed rule)                          11
+  Sandalwood             Blockbusters               tmdb discover (fixed rule)                          2619
+  Sandalwood             Classic Movies             tmdb discover (fixed rule)                          604
+  Bengali                In Cinemas Now             tmdb.discover.movie.bengali-cinemas.v5x190       15
+  Bengali                Popular Movies             tmdb discover (fixed rule)                          125
+  Bengali                Popular Series             tmdb discover (fixed rule)                          158
+  Bengali                Blockbusters               tmdb discover (fixed rule)                          4701
+  Bengali                Top Rated Movies           tmdb discover (fixed rule)                          21
+  Bengali                Classic Movies             tmdb discover (fixed rule)                          747
+  Marathi                Popular Movies             tmdb discover (fixed rule)                          30
+  Marathi                Popular Series             tmdb discover (fixed rule)                          17
+  Marathi                Blockbusters               tmdb discover (fixed rule)                          1630
+  Marathi                Classic Movies             tmdb discover (fixed rule)                          507
+  Punjabi                In Cinemas Now             tmdb.discover.movie.punjabi-cinemas.v5x204       11
+  Punjabi                Popular Movies             tmdb discover (fixed rule)                          15
+  Punjabi                Blockbusters               tmdb discover (fixed rule)                          1083
+  Punjabi                Classic Movies             tmdb discover (fixed rule)                          118
 
 == Around the World (ROWS)
-  African                Made in Kenya          tmdb discover (fixed rule)                              25
-  African                Nollywood              tmdb discover (fixed rule)                              42
-  African                South African          tmdb discover (fixed rule)                              156
-  African                African Cinema         tmdb discover (fixed rule)                              380
-  African                Series                 tmdb discover (fixed rule)                              205
-  K-Drama                Popular                merged.b09a9adf636c                                  1933
-  K-Drama                New                    merged.1a8ec971e28a                                  1925
-  K-Drama                Top Rated              merged.132995414f25                                  1149
-  Anime                  Airing Now             mal.airing                                           
-  Anime                  Trending               merged.751dd29fe7d6                                  400
-  Anime                  Most Popular           mal.most_popular                                     
-  Anime                  Top Rated              mal.top_anime                                        
-  Anime                  Next Season            mal.upcoming                                         
-  Anime                  Films                  mal.top_movies                                       
-  Japanese               Trending               merged.02cca65475c5                                  70
-  Japanese               Popular                merged.4f48768815db                                  974
-  Japanese               New                    merged.d45d45c236ad                                  35
-  Japanese               Top Rated              tmdb discover (fixed rule)                              132
-  Japanese               J-Dramas               tmdb discover (fixed rule)                              587
-  Chinese                Trending               merged.3bcaf1ed9dcb                                  150
-  Chinese                Popular                merged.e00b68a7c1db                                  1097
-  Chinese                New                    merged.5041777a96bb                                  68
-  Chinese                Top Rated              tmdb discover (fixed rule)                              139
-  Chinese                C-Dramas               tmdb discover (fixed rule)                              655
-  Spanish                Trending               merged.3d8529f5caa8                                  176
-  Spanish                Popular                merged.2cfcca4b8ddd                                  2248
-  Spanish                New                    merged.1cb619511191                                  69
-  Spanish                Top Rated              tmdb discover (fixed rule)                              55
-  Spanish                Series                 tmdb discover (fixed rule)                              1065
-  French                 Trending               merged.4ac1494e6e80                                  137
-  French                 Popular                merged.bb07d5d16c49                                  3497
-  French                 New                    merged.2104176cffc9                                  92
-  French                 Top Rated              tmdb discover (fixed rule)                              787
-  French                 Series                 tmdb discover (fixed rule)                              394
-  Turkish                Trending               merged.60ec095c7d81                                  19
-  Turkish                Popular                merged.23f9612f7903                                  484
-  Turkish                New                    merged.2a42a4258bce                                  13
-  Turkish                Top Rated              tmdb discover (fixed rule)                              110
-  Turkish                Dizi                   tmdb discover (fixed rule)                              321
-  Nordic Noir            Trending               merged.3861be8b2fbc                                  10
-  Nordic Noir            Popular                merged.cb0da972183b                                  276
-  Nordic Noir            Top Rated              tmdb discover (fixed rule)                              64
-  Nordic Noir            Series                 tmdb discover (fixed rule)                              160
-  British                Trending               merged.e403243d19ef                                  166
-  British                Popular                merged.b365b6f7791f                                  4640
-  British                New                    merged.a24a866ebe61                                  79
-  British                Top Rated              tmdb discover (fixed rule)                              259
-  British                Series                 tmdb discover (fixed rule)                              2027
+  African                Kenyan Movies              tmdb discover (fixed rule)                          25
+  African                Nollywood Movies           tmdb discover (fixed rule)                          42
+  African                South African Movies       tmdb discover (fixed rule)                          156
+  African                African Cinema             tmdb discover (fixed rule)                          380
+  African                African Series             tmdb discover (fixed rule)                          205
+  K-Drama                Popular Movies             mdblist.130778                                   535
+  K-Drama                Popular K-Dramas           mdblist.130775                                   1398
+  K-Drama                New Movies                 mdblist.130779                                   532
+  K-Drama                New K-Dramas               mdblist.130777                                   1393
+  K-Drama                Top Rated Movies           mdblist.150310                                   176
+  K-Drama                Top Rated K-Dramas         mdblist.3584                                     973
+  Anime                  Airing Now                 mal.airing                                       
+  Anime                  Trending Movies            mdblist.88468                                    200
+  Anime                  Trending Series            mdblist.88469                                    200
+  Anime                  Most Popular               mal.most_popular                                 
+  Anime                  Top Rated                  mal.top_anime                                    
+  Anime                  Next Season                mal.upcoming                                     
+  Anime                  Films                      mal.top_movies                                   
+  Japanese               Trending Movies            tmdb.discover.movie.japanese-trending.v5x212     12
+  Japanese               Trending J-Dramas          tmdb.discover.series.japanese-trending.v5x213    58
+  Japanese               Popular Movies             tmdb discover (fixed rule)                          762
+  Japanese               Popular J-Dramas           tmdb discover (fixed rule)                          587
+  Japanese               New J-Dramas               tmdb.discover.series.japanese-new.v5x217         30
+  Japanese               Top Rated Movies           tmdb discover (fixed rule)                          132
+  Chinese                Trending Movies            tmdb.discover.movie.chinese-trending.v5x219      26
+  Chinese                Trending C-Dramas          tmdb.discover.series.chinese-trending.v5x220     124
+  Chinese                Popular Movies             tmdb discover (fixed rule)                          825
+  Chinese                Popular C-Dramas           tmdb discover (fixed rule)                          655
+  Chinese                New C-Dramas               tmdb.discover.series.chinese-new.v5x224          64
+  Chinese                Top Rated Movies           tmdb discover (fixed rule)                          139
+  Spanish                Trending Movies            tmdb.discover.movie.spanish-trending.v5x226      86
+  Spanish                Trending Series            tmdb.discover.series.spanish-trending.v5x227     90
+  Spanish                Popular Movies             tmdb discover (fixed rule)                          1461
+  Spanish                Popular Series             tmdb discover (fixed rule)                          1065
+  Spanish                New Movies                 tmdb.discover.movie.spanish-new.v5x230           30
+  Spanish                New Series                 tmdb.discover.series.spanish-new.v5x231          39
+  Spanish                Top Rated Movies           tmdb discover (fixed rule)                          55
+  French                 Trending Movies            tmdb.discover.movie.french-trending.v5x233       109
+  French                 Trending Series            tmdb.discover.series.french-trending.v5x234      28
+  French                 Popular Movies             tmdb discover (fixed rule)                          3296
+  French                 Popular Series             tmdb discover (fixed rule)                          394
+  French                 New Movies                 tmdb.discover.movie.french-new.v5x237            63
+  French                 New Series                 tmdb.discover.series.french-new.v5x238           29
+  French                 Top Rated Movies           tmdb discover (fixed rule)                          787
+  Turkish                Trending Movies            tmdb.discover.movie.turkish-trending.v5x240      8
+  Turkish                Trending Dizi              tmdb.discover.series.turkish-trending.v5x241     11
+  Turkish                Popular Movies             tmdb discover (fixed rule)                          304
+  Turkish                Popular Dizi               tmdb discover (fixed rule)                          321
+  Turkish                New Dizi                   tmdb.discover.series.turkish-new.v5x245          10
+  Turkish                Top Rated Movies           tmdb discover (fixed rule)                          110
+  Nordic Noir            Trending Series            tmdb.discover.series.nordic-noir-trending.v5x248 8
+  Nordic Noir            Popular Movies             tmdb discover (fixed rule)                          181
+  Nordic Noir            Popular Series             tmdb discover (fixed rule)                          160
+  Nordic Noir            Top Rated Movies           tmdb discover (fixed rule)                          64
+  British                Trending Movies            tmdb.discover.movie.british-trending.v5x254      78
+  British                Trending Series            tmdb.discover.series.british-trending.v5x255     88
+  British                Popular Movies             tmdb discover (fixed rule)                          3286
+  British                Popular Series             tmdb discover (fixed rule)                          2027
+  British                New Movies                 tmdb.discover.movie.british-new.v5x258           39
+  British                New Series                 tmdb.discover.series.british-new.v5x259          40
+  British                Top Rated Movies           tmdb discover (fixed rule)                          259
 
 == Moods & Themes (ROWS)
-  Christmas              Popular                merged.8e5d91b237c0                                  471
-  Christmas              Top Rated              tmdb discover (fixed rule)                              105
-  Christmas              Series                 tmdb discover (fixed rule)                              46
-  Feel-Good              Popular                merged.f0501e2afae9                                  30
-  Feel-Good              Top Rated              tmdb discover (fixed rule)                              10
-  Feel-Good              Series                 tmdb discover (fixed rule)                              12
-  Date Night             Popular                tmdb discover (fixed rule)                              403
-  Date Night             Top Rated              tmdb discover (fixed rule)                              218
-  Edge of Your Seat      Popular                merged.dc31c3ecd204                                  1109
-  Edge of Your Seat      Top Rated              tmdb discover (fixed rule)                              247
-  Edge of Your Seat      Series                 tmdb discover (fixed rule)                              128
-  Mind-Benders           Popular                merged.b857f4518dd0                                  92
-  Mind-Benders           Top Rated              tmdb discover (fixed rule)                              33
-  Mind-Benders           Series                 tmdb discover (fixed rule)                              16
-  Laugh Out Loud         Popular                merged.77c1f621bd56                                  4558
-  Laugh Out Loud         Top Rated              tmdb discover (fixed rule)                              426
-  Laugh Out Loud         Series                 tmdb discover (fixed rule)                              443
-  Tearjerkers            Popular                merged.73912c449b13                                  28
-  Tearjerkers            Top Rated              tmdb discover (fixed rule)                              9
-  Tearjerkers            Series                 tmdb discover (fixed rule)                              10
-  Family Night           Popular                merged.d53e93412e11                                  2749
-  Family Night           Top Rated              tmdb discover (fixed rule)                              374
-  Family Night           Series                 tmdb discover (fixed rule)                              522
-  Heists                 Popular                merged.263fc311eaff                                  288
-  Heists                 Top Rated              tmdb discover (fixed rule)                              88
-  Heists                 Series                 tmdb discover (fixed rule)                              32
-  Time Travel            Popular                merged.c3a39c0d2b6a                                  403
-  Time Travel            Top Rated              tmdb discover (fixed rule)                              102
-  Time Travel            Series                 tmdb discover (fixed rule)                              144
-  Spies                  Popular                merged.be79b8a9b112                                  272
-  Spies                  Top Rated              tmdb discover (fixed rule)                              50
-  Spies                  Series                 tmdb discover (fixed rule)                              71
-  Superheroes            Popular                merged.3261bdb0a220                                  516
-  Superheroes            Top Rated              tmdb discover (fixed rule)                              145
-  Superheroes            Series                 tmdb discover (fixed rule)                              129
-  True Crime             Popular                merged.8bc22ee1b66c                                  302
-  True Crime             Top Rated              tmdb discover (fixed rule)                              38
-  True Crime             Series                 tmdb discover (fixed rule)                              251
-  True Stories           Popular                merged.bc5cec0ca038                                  1167
-  True Stories           Top Rated              tmdb discover (fixed rule)                              183
-  True Stories           Series                 tmdb discover (fixed rule)                              146
-  Space                  Popular                merged.faff37557ff3                                  311
-  Space                  Top Rated              tmdb discover (fixed rule)                              120
-  Space                  Series                 tmdb discover (fixed rule)                              84
-  Zombies                Popular                merged.2a4d97f25254                                  283
-  Zombies                Top Rated              tmdb discover (fixed rule)                              81
-  Zombies                Series                 tmdb discover (fixed rule)                              30
+  Christmas              Popular Movies             tmdb discover (fixed rule)                          425
+  Christmas              Popular Series             tmdb discover (fixed rule)                          46
+  Christmas              Top Rated Movies           tmdb discover (fixed rule)                          105
+  Feel-Good              Popular Movies             tmdb discover (fixed rule)                          18
+  Feel-Good              Popular Series             tmdb discover (fixed rule)                          12
+  Date Night             Popular Movies             tmdb discover (fixed rule)                          403
+  Date Night             Top Rated Movies           tmdb discover (fixed rule)                          218
+  Edge of Your Seat      Popular Movies             tmdb discover (fixed rule)                          981
+  Edge of Your Seat      Popular Series             tmdb discover (fixed rule)                          128
+  Edge of Your Seat      Top Rated Movies           tmdb discover (fixed rule)                          247
+  Mind-Benders           Popular Movies             tmdb discover (fixed rule)                          76
+  Mind-Benders           Popular Series             tmdb discover (fixed rule)                          16
+  Mind-Benders           Top Rated Movies           tmdb discover (fixed rule)                          33
+  Laugh Out Loud         Popular Movies             tmdb discover (fixed rule)                          4115
+  Laugh Out Loud         Popular Series             tmdb discover (fixed rule)                          443
+  Laugh Out Loud         Top Rated Movies           tmdb discover (fixed rule)                          426
+  Tearjerkers            Popular Movies             tmdb discover (fixed rule)                          18
+  Tearjerkers            Popular Series             tmdb discover (fixed rule)                          10
+  Family Night           Popular Movies             tmdb discover (fixed rule)                          2227
+  Family Night           Popular Series             tmdb discover (fixed rule)                          522
+  Family Night           Top Rated Movies           tmdb discover (fixed rule)                          374
+  Heists                 Popular Movies             tmdb discover (fixed rule)                          256
+  Heists                 Popular Series             tmdb discover (fixed rule)                          32
+  Heists                 Top Rated Movies           tmdb discover (fixed rule)                          88
+  Time Travel            Popular Movies             tmdb discover (fixed rule)                          259
+  Time Travel            Popular Series             tmdb discover (fixed rule)                          144
+  Time Travel            Top Rated Movies           tmdb discover (fixed rule)                          102
+  Spies                  Popular Movies             tmdb discover (fixed rule)                          201
+  Spies                  Popular Series             tmdb discover (fixed rule)                          71
+  Spies                  Top Rated Movies           tmdb discover (fixed rule)                          50
+  Superheroes            Popular Movies             tmdb discover (fixed rule)                          387
+  Superheroes            Popular Series             tmdb discover (fixed rule)                          129
+  Superheroes            Top Rated Movies           tmdb discover (fixed rule)                          145
+  True Crime             Popular Movies             tmdb discover (fixed rule)                          51
+  True Crime             Popular Series             tmdb discover (fixed rule)                          251
+  True Crime             Top Rated Movies           tmdb discover (fixed rule)                          38
+  True Stories           Popular Movies             tmdb discover (fixed rule)                          1021
+  True Stories           Popular Series             tmdb discover (fixed rule)                          146
+  True Stories           Top Rated Movies           tmdb discover (fixed rule)                          183
+  Space                  Popular Movies             tmdb discover (fixed rule)                          227
+  Space                  Popular Series             tmdb discover (fixed rule)                          84
+  Space                  Top Rated Movies           tmdb discover (fixed rule)                          120
+  Zombies                Popular Movies             tmdb discover (fixed rule)                          253
+  Zombies                Popular Series             tmdb discover (fixed rule)                          30
+  Zombies                Top Rated Movies           tmdb discover (fixed rule)                          81
 
 == Stars (ROWS)
-  Lupita Nyong'o         Essentials             tmdb person                                          39
-  Lupita Nyong'o         Newest                 tmdb person                                          39
-  Lupita Nyong'o         Top Rated              tmdb person                                          15
-  Shah Rukh Khan         Essentials             tmdb person                                          114
-  Shah Rukh Khan         Newest                 tmdb person                                          114
-  Shah Rukh Khan         Top Rated              tmdb person                                          80
-  Zendaya                Essentials             tmdb person                                          42
-  Zendaya                Newest                 tmdb person                                          42
-  Zendaya                Top Rated              tmdb person                                          16
-  Zendaya                Series                 tmdb person                                          20001
-  Prabhas                Essentials             tmdb person                                          37
-  Prabhas                Newest                 tmdb person                                          37
-  Prabhas                Top Rated              tmdb person                                          21
-  Denzel Washington      Essentials             tmdb person                                          92
-  Denzel Washington      Newest                 tmdb person                                          92
-  Denzel Washington      Top Rated              tmdb person                                          47
-  Rajinikanth            Essentials             tmdb person                                          186
-  Rajinikanth            Newest                 tmdb person                                          186
-  Rajinikanth            Top Rated              tmdb person                                          25
-  Allu Arjun             Essentials             tmdb person                                          31
-  Allu Arjun             Newest                 tmdb person                                          31
-  Allu Arjun             Top Rated              tmdb person                                          20
-  Deepika Padukone       Essentials             tmdb person                                          43
-  Deepika Padukone       Newest                 tmdb person                                          43
-  Deepika Padukone       Top Rated              tmdb person                                          39
-  Vijay                  Essentials             tmdb person                                          73
-  Vijay                  Newest                 tmdb person                                          73
-  Vijay                  Top Rated              tmdb person                                          31
-  Mohanlal               Essentials             tmdb person                                          395
-  Mohanlal               Newest                 tmdb person                                          395
-  Mohanlal               Top Rated              tmdb person                                          75
-  Tom Cruise             Essentials             tmdb person                                          94
-  Tom Cruise             Newest                 tmdb person                                          94
-  Tom Cruise             Top Rated              tmdb person                                          51
-  Keanu Reeves           Essentials             tmdb person                                          140
-  Keanu Reeves           Newest                 tmdb person                                          140
-  Keanu Reeves           Top Rated              tmdb person                                          69
-  Margot Robbie          Essentials             tmdb person                                          39
-  Margot Robbie          Newest                 tmdb person                                          39
-  Margot Robbie          Top Rated              tmdb person                                          27
-  Pedro Pascal           Essentials             tmdb person                                          49
-  Pedro Pascal           Newest                 tmdb person                                          49
-  Pedro Pascal           Top Rated              tmdb person                                          21
-  Pedro Pascal           Series                 tmdb person                                          20001
-  Viola Davis            Essentials             tmdb person                                          82
-  Viola Davis            Newest                 tmdb person                                          82
-  Viola Davis            Top Rated              tmdb person                                          44
-  Leonardo DiCaprio      Essentials             tmdb person                                          88
-  Leonardo DiCaprio      Newest                 tmdb person                                          88
-  Leonardo DiCaprio      Top Rated              tmdb person                                          33
+  Lupita Nyong'o         Essentials                 tmdb person                                      39
+  Lupita Nyong'o         Newest                     tmdb person                                      39
+  Shah Rukh Khan         Essentials                 tmdb person                                      114
+  Shah Rukh Khan         Newest                     tmdb person                                      114
+  Shah Rukh Khan         Top Rated Movies           tmdb person                                      80
+  Zendaya                Essentials                 tmdb person                                      42
+  Zendaya                Newest                     tmdb person                                      42
+  Zendaya                Series                     tmdb person                                      20001
+  Prabhas                Essentials                 tmdb person                                      37
+  Prabhas                Newest                     tmdb person                                      37
+  Prabhas                Top Rated Movies           tmdb person                                      21
+  Denzel Washington      Essentials                 tmdb person                                      92
+  Denzel Washington      Newest                     tmdb person                                      92
+  Denzel Washington      Top Rated Movies           tmdb person                                      47
+  Rajinikanth            Essentials                 tmdb person                                      186
+  Rajinikanth            Newest                     tmdb person                                      186
+  Rajinikanth            Top Rated Movies           tmdb person                                      25
+  Allu Arjun             Essentials                 tmdb person                                      31
+  Allu Arjun             Newest                     tmdb person                                      31
+  Deepika Padukone       Essentials                 tmdb person                                      43
+  Deepika Padukone       Newest                     tmdb person                                      43
+  Deepika Padukone       Top Rated Movies           tmdb person                                      39
+  Vijay                  Essentials                 tmdb person                                      73
+  Vijay                  Newest                     tmdb person                                      73
+  Vijay                  Top Rated Movies           tmdb person                                      31
+  Mohanlal               Essentials                 tmdb person                                      395
+  Mohanlal               Newest                     tmdb person                                      395
+  Mohanlal               Top Rated Movies           tmdb person                                      75
+  Tom Cruise             Essentials                 tmdb person                                      94
+  Tom Cruise             Newest                     tmdb person                                      94
+  Tom Cruise             Top Rated Movies           tmdb person                                      51
+  Keanu Reeves           Essentials                 tmdb person                                      140
+  Keanu Reeves           Newest                     tmdb person                                      140
+  Keanu Reeves           Top Rated Movies           tmdb person                                      69
+  Margot Robbie          Essentials                 tmdb person                                      39
+  Margot Robbie          Newest                     tmdb person                                      39
+  Margot Robbie          Top Rated Movies           tmdb person                                      27
+  Pedro Pascal           Essentials                 tmdb person                                      49
+  Pedro Pascal           Newest                     tmdb person                                      49
+  Pedro Pascal           Top Rated Movies           tmdb person                                      21
+  Pedro Pascal           Series                     tmdb person                                      20001
+  Viola Davis            Essentials                 tmdb person                                      82
+  Viola Davis            Newest                     tmdb person                                      82
+  Viola Davis            Top Rated Movies           tmdb person                                      44
+  Leonardo DiCaprio      Essentials                 tmdb person                                      88
+  Leonardo DiCaprio      Newest                     tmdb person                                      88
+  Leonardo DiCaprio      Top Rated Movies           tmdb person                                      33
 
 == Directors (ROWS)
-  Christopher Nolan      Essentials             tmdb director                                        32
-  Christopher Nolan      Newest                 tmdb director                                        32
-  Christopher Nolan      Top Rated              tmdb director                                        22
-  S. S. Rajamouli        Essentials             tmdb director                                        26
-  S. S. Rajamouli        Newest                 tmdb director                                        26
-  S. S. Rajamouli        Top Rated              tmdb director                                        15
-  Wanuri Kahiu           Essentials             tmdb director                                        10
-  Wanuri Kahiu           Newest                 tmdb director                                        10
-  Denis Villeneuve       Essentials             tmdb director                                        33
-  Denis Villeneuve       Newest                 tmdb director                                        33
-  Denis Villeneuve       Top Rated              tmdb director                                        12
-  Bong Joon-ho           Essentials             tmdb director                                        30
-  Bong Joon-ho           Newest                 tmdb director                                        30
-  Bong Joon-ho           Top Rated              tmdb director                                        9
-  Mani Ratnam            Essentials             tmdb director                                        46
-  Mani Ratnam            Newest                 tmdb director                                        46
-  Mani Ratnam            Top Rated              tmdb director                                        26
-  Quentin Tarantino      Essentials             tmdb director                                        56
-  Quentin Tarantino      Newest                 tmdb director                                        56
-  Quentin Tarantino      Top Rated              tmdb director                                        32
-  Martin Scorsese        Essentials             tmdb director                                        165
-  Martin Scorsese        Newest                 tmdb director                                        165
-  Martin Scorsese        Top Rated              tmdb director                                        56
-  Steven Spielberg       Essentials             tmdb director                                        177
-  Steven Spielberg       Newest                 tmdb director                                        177
-  Steven Spielberg       Top Rated              tmdb director                                        106
-  Hayao Miyazaki         Essentials             tmdb director                                        68
-  Hayao Miyazaki         Newest                 tmdb director                                        68
-  Hayao Miyazaki         Top Rated              tmdb director                                        24
-  Greta Gerwig           Essentials             tmdb director                                        14
-  Greta Gerwig           Newest                 tmdb director                                        14
-  Greta Gerwig           Top Rated              tmdb director                                        9
-  Lokesh Kanagaraj       Essentials             tmdb director                                        21
-  Lokesh Kanagaraj       Newest                 tmdb director                                        21
-  Sanjay Leela Bhansali  Essentials             tmdb director                                        26
-  Sanjay Leela Bhansali  Newest                 tmdb director                                        26
-  Sanjay Leela Bhansali  Top Rated              tmdb director                                        16
-  Rajkumar Hirani        Essentials             tmdb director                                        16
-  Rajkumar Hirani        Newest                 tmdb director                                        16
-  Rajkumar Hirani        Top Rated              tmdb director                                        12
+  Christopher Nolan      Essentials                 tmdb director                                    32
+  Christopher Nolan      Newest                     tmdb director                                    32
+  Christopher Nolan      Top Rated Movies           tmdb director                                    22
+  S. S. Rajamouli        Essentials                 tmdb director                                    26
+  S. S. Rajamouli        Newest                     tmdb director                                    26
+  Wanuri Kahiu           Essentials                 tmdb director                                    10
+  Denis Villeneuve       Essentials                 tmdb director                                    33
+  Denis Villeneuve       Newest                     tmdb director                                    33
+  Bong Joon-ho           Essentials                 tmdb director                                    30
+  Bong Joon-ho           Newest                     tmdb director                                    30
+  Mani Ratnam            Essentials                 tmdb director                                    46
+  Mani Ratnam            Newest                     tmdb director                                    46
+  Mani Ratnam            Top Rated Movies           tmdb director                                    26
+  Quentin Tarantino      Essentials                 tmdb director                                    56
+  Quentin Tarantino      Newest                     tmdb director                                    56
+  Quentin Tarantino      Top Rated Movies           tmdb director                                    32
+  Martin Scorsese        Essentials                 tmdb director                                    165
+  Martin Scorsese        Newest                     tmdb director                                    165
+  Martin Scorsese        Top Rated Movies           tmdb director                                    56
+  Steven Spielberg       Essentials                 tmdb director                                    177
+  Steven Spielberg       Newest                     tmdb director                                    177
+  Steven Spielberg       Top Rated Movies           tmdb director                                    106
+  Hayao Miyazaki         Essentials                 tmdb director                                    68
+  Hayao Miyazaki         Newest                     tmdb director                                    68
+  Hayao Miyazaki         Top Rated Movies           tmdb director                                    24
+  Greta Gerwig           Essentials                 tmdb director                                    14
+  Lokesh Kanagaraj       Essentials                 tmdb director                                    21
+  Lokesh Kanagaraj       Newest                     tmdb director                                    21
+  Sanjay Leela Bhansali  Essentials                 tmdb director                                    26
+  Sanjay Leela Bhansali  Newest                     tmdb director                                    26
+  Rajkumar Hirani        Essentials                 tmdb director                                    16
 
 == The Canon (ROWS)
-  IMDb Top 250           Movies                 mdblist.12306                                        250
-  IMDb Top 250           Series                 mdblist.94576                                        250
-  Best Picture           Winners                mdblist.110942                                       99
-  Best Picture           Nominees               mdblist.84226                                        189
-  Letterboxd 250         Top 250                mdblist.10526                                        250
-  A24                    A24                    mdblist.6395                                         173
-  Palme d'Or             Every Winner           mdblist.99248                                        98
-  Criterion              The Collection         mdblist.77495                                        3040
-  Criterion              New in the Collection  mdblist.13674                                        1503
+  IMDb Top 250           Top 250 Movies             mdblist.12306                                    250
+  IMDb Top 250           Top 250 Series             mdblist.94576                                    250
+  Best Picture           Winners                    mdblist.110942                                   99
+  Best Picture           Nominees                   mdblist.84226                                    189
+  Letterboxd 250         Top 250                    mdblist.10526                                    250
+  A24                    A24                        mdblist.6395                                     173
+  Palme d'Or             Every Winner               mdblist.99248                                    98
+  Criterion              The Collection             mdblist.77495                                    3040
+  Criterion              New in the Collection      mdblist.13674                                    1503
 
 == Decades (ROWS)
-  ’70s                   Most Watched           tmdb discover (fixed rule)                              1037
-  ’70s                   Top Rated              tmdb discover                                        161
-  ’70s                   Series                 tmdb discover                                        130
-  ’80s                   Most Watched           tmdb discover (fixed rule)                              1657
-  ’80s                   Top Rated              tmdb discover                                        266
-  ’80s                   Series                 tmdb discover                                        160
-  ’90s                   Most Watched           tmdb discover (fixed rule)                              2392
-  ’90s                   Top Rated              tmdb discover                                        329
-  ’90s                   Series                 tmdb discover                                        265
-  2000s                  Most Watched           tmdb discover (fixed rule)                              4388
-  2000s                  Top Rated              tmdb discover                                        513
-  2000s                  Series                 tmdb discover                                        440
-  2010s                  Most Watched           tmdb discover (fixed rule)                              8032
-  2010s                  Top Rated              tmdb discover                                        633
-  2010s                  Series                 tmdb discover                                        738
-  2020s                  Most Watched           tmdb discover (fixed rule)                              4380
-  2020s                  Top Rated              tmdb discover                                        155
-  2020s                  Series                 tmdb discover                                        856
+  ’70s                   Most Watched Movies        tmdb discover (fixed rule)                          1037
+  ’70s                   Top Rated Movies           tmdb discover                                    161
+  ’70s                   Most Watched Series        tmdb discover                                    130
+  ’80s                   Most Watched Movies        tmdb discover (fixed rule)                          1657
+  ’80s                   Top Rated Movies           tmdb discover                                    266
+  ’80s                   Most Watched Series        tmdb discover                                    160
+  ’90s                   Most Watched Movies        tmdb discover (fixed rule)                          2392
+  ’90s                   Top Rated Movies           tmdb discover                                    329
+  ’90s                   Most Watched Series        tmdb discover                                    265
+  2000s                  Most Watched Movies        tmdb discover (fixed rule)                          4388
+  2000s                  Top Rated Movies           tmdb discover                                    513
+  2000s                  Most Watched Series        tmdb discover                                    440
+  2010s                  Most Watched Movies        tmdb discover (fixed rule)                          8032
+  2010s                  Top Rated Movies           tmdb discover                                    633
+  2010s                  Most Watched Series        tmdb discover                                    738
+  2020s                  Most Watched Movies        tmdb discover (fixed rule)                          4380
+  2020s                  Top Rated Movies           tmdb discover                                    155
+  2020s                  Most Watched Series        tmdb discover                                    856
 
-Dropped (fewer than 8 titles today):
-streaming--aha: Top Rated Series (aha · Top Rated Series) had 0
-streaming--sun-nxt: Top Rated Series (Sun NXT · Top Rated Series) had 5
-streaming--hoichoi: Top Rated (Hoichoi · Top Rated) had 5
-streaming--hoichoi: Top Rated Series (Hoichoi · Top Rated Series) had 7
-genres--documentary: Classics (Documentary · Classics) had 2
-indian-cinema--sandalwood: New on Streaming (Sandalwood · New on Streaming) had 2
-indian-cinema--bengali: New on Streaming (Bengali · New on Streaming) had 3
+Dropped (fewer than 8 titles today, or nothing a rail before it lacks):
+streaming--mubi: New Series (MUBI · New · Series) had 2
+streaming--mubi: Top Rated Series (TMDB discover): all 8 titles already in Popular Series
+streaming--aha: New Series (aha · New · Series) had 2
+streaming--aha: Popular Series (aha · Popular · Series) had 0
+streaming--aha: Top Rated Series (aha · Top Rated · Series) had 0
+streaming--sun-nxt: New Series (Sun NXT · New · Series) had 0
+streaming--sun-nxt: Top Rated Series (Sun NXT · Top Rated · Series) had 5
+streaming--hoichoi: New Movies (Hoichoi · New · Movies) had 4
+streaming--hoichoi: Top Rated Movies (Hoichoi · Top Rated · Movies) had 5
+streaming--hoichoi: Top Rated Series (Hoichoi · Top Rated · Series) had 7
+universes--indian-franchises: 3 Idiots (TMDB COLLECTION): only 1 of its films out
+universes--indian-franchises: Devara (TMDB COLLECTION): only 1 of its films out
+universes--indian-franchises: Dostana (TMDB COLLECTION): only 1 of its films out
+universes--indian-franchises: Salaar (TMDB COLLECTION): only 1 of its films out
+genres--fantasy: New Movies (Fantasy · New · Movies) had 7
+genres--mystery: New Movies (Mystery · New · Movies) had 6
+genres--documentary: Classic Movies (Documentary · Classics · Movies) had 2
+genres--documentary: Classic Series (Documentary · Classics · Series) had 2
+indian-cinema--tollywood: Top Rated Movies (TMDB discover): all 18 titles already in Blockbusters
+indian-cinema--mollywood: Top Rated Movies (TMDB discover): all 12 titles already in Blockbusters
+indian-cinema--sandalwood: New Movies on Streaming (Sandalwood · New on Streaming) had 2
+indian-cinema--sandalwood: Top Rated Movies (TMDB discover): all 11 titles already in Blockbusters
+indian-cinema--bengali: New Movies on Streaming (Bengali · New on Streaming) had 3
 indian-cinema--marathi: In Cinemas Now (Marathi · In Cinemas Now) had 7
-indian-cinema--marathi: New on Streaming (Marathi · New on Streaming) had 2
-indian-cinema--punjabi: New on Streaming (Punjabi · New on Streaming) had 3
-indian-cinema--punjabi: Top Rated (Punjabi · Top Rated) had 4
-indian-cinema--punjabi: Series (Punjabi · Series) had 5
-around-the-world--nordic-noir: New (Nordic Noir · New) had 5
-directors--wanuri-kahiu: Top Rated (TMDB DIRECTOR) had 3
-directors--lokesh-kanagaraj: Top Rated (TMDB DIRECTOR) had 7
+indian-cinema--marathi: New Movies on Streaming (Marathi · New on Streaming) had 2
+indian-cinema--marathi: Top Rated Movies (TMDB discover): all 8 titles already in Popular Movies
+indian-cinema--punjabi: New Movies on Streaming (Punjabi · New on Streaming) had 3
+indian-cinema--punjabi: Popular Series (Punjabi · Popular · Series) had 5
+indian-cinema--punjabi: Top Rated Movies (Punjabi · Top Rated) had 4
+around-the-world--japanese: New Movies (Japanese · New · Movies) had 5
+around-the-world--chinese: New Movies (Chinese · New · Movies) had 4
+around-the-world--turkish: New Movies (Turkish · New · Movies) had 3
+around-the-world--nordic-noir: Trending Movies (Nordic Noir · Trending · Movies) had 2
+around-the-world--nordic-noir: New Movies (Nordic Noir · New · Movies) had 3
+around-the-world--nordic-noir: New Series (Nordic Noir · New · Series) had 2
+moods-and-themes--feel-good: Top Rated Movies (TMDB discover): all 10 titles already in Popular Movies
+moods-and-themes--tearjerkers: Top Rated Movies (TMDB discover): all 9 titles already in Popular Movies
+stars--lupita-nyongo: Top Rated Movies (TMDB PERSON): all 15 titles already in Essentials
+stars--zendaya: Top Rated Movies (TMDB PERSON): all 16 titles already in Essentials
+stars--allu-arjun: Top Rated Movies (TMDB PERSON): all 20 titles already in Essentials
+directors--ss-rajamouli: Top Rated Movies (TMDB DIRECTOR): all 15 titles already in Essentials
+directors--wanuri-kahiu: Newest (TMDB DIRECTOR): all 10 titles already in Essentials
+directors--wanuri-kahiu: Top Rated Movies (TMDB DIRECTOR) had 3
+directors--denis-villeneuve: Top Rated Movies (TMDB DIRECTOR): all 12 titles already in Essentials
+directors--bong-joon-ho: Top Rated Movies (TMDB DIRECTOR): all 9 titles already in Essentials
+directors--greta-gerwig: Newest (TMDB DIRECTOR): all 14 titles already in Essentials
+directors--greta-gerwig: Top Rated Movies (TMDB DIRECTOR): all 9 titles already in Essentials
+directors--lokesh-kanagaraj: Top Rated Movies (TMDB DIRECTOR) had 7
+directors--sanjay-leela-bhansali: Top Rated Movies (TMDB DIRECTOR): all 16 titles already in Essentials
+directors--rajkumar-hirani: Newest (TMDB DIRECTOR): all 16 titles already in Essentials
+directors--rajkumar-hirani: Top Rated Movies (TMDB DIRECTOR): all 12 titles already in Essentials

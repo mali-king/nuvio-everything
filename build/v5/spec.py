@@ -1,8 +1,9 @@
 """Everything v5: one spec for the Everything Metadata catalogue addon, the Nuvio collection and its covers.
 
-Usage: python3 -I build/v5/spec.py COVER_BASE [--counts]
+Usage: python3 -I build/v5/spec.py COVER_BASE [--counts] [--tag=TAG]
   COVER_BASE  public URL prefix the covers are served from, ending in "/"
   --counts    check every Discover rail against TMDB first (cached in cache/counts.json)
+  --tag=TAG   name the files for a release ("v5.3": everything-metadata-v5.3.json, everything-collections-v5.3.json)
 
 Writes, under dist/v5/:
   everything-metadata-v5.json   the AIOMetadata import file (API keys excluded; import keeps yours)
@@ -135,6 +136,33 @@ def rail(title, cat, series_name=None):
 
 
 TYPE_NAME = {"movie": "Movies", "series": "Series"}
+TYPE_LABEL = {"movie": "Movie", "series": "Series", "anime": "Anime", "all": "All"}  # what Nuvio appends
+
+# A rail title that could hold either kind -> what its movie and its series rail are called. Every rail's name says
+# which it holds, in the name itself: Nuvio adds " - Movie" / " - Series" to an addon rail only when the profile's
+# Show Catalog Type is on, and never to its own TMDB rails, so a bare "Top 10" pair reads as two identical rails.
+TYPED = {
+    "Top 10": ("Top 10 Movies", "Top 10 Series"),
+    "Trending": ("Trending Movies", "Trending Series"),
+    "Popular": ("Popular Movies", "Popular Series"),
+    "New": ("New Movies", "New Series"),
+    "New This Month": ("New Movies This Month", "New Series This Month"),
+    "Top Rated": ("Top Rated Movies", "Top Rated Series"),
+    "Classics": ("Classic Movies", "Classic Series"),
+    "Hidden Gems": ("Hidden Gem Movies", "Hidden Gem Series"),
+    "Most Watched": ("Most Watched Movies", "Most Watched Series"),
+    "New on Streaming": ("New Movies on Streaming", "New Series on Streaming"),
+}
+
+
+def typed(title, kind, series_name=None):
+    """A rail's name, saying whether it holds movies or series. kind: movie | series | tv (anything else: as is).
+    series_name: what a series rail calls its titles ("J-Dramas" -> "Popular J-Dramas")."""
+    if kind not in ("movie", "series", "tv") or title not in TYPED:
+        return title
+    if kind == "movie":
+        return TYPED[title][0]
+    return f"{title} {series_name}" if series_name else TYPED[title][1]
 
 
 def split(rails):
@@ -149,8 +177,7 @@ def split(rails):
             cat = BY_KEY[(s["catalogId"], s["catalogType"])]
             cat["enabled"] = True
             cat.pop("mergedInto", None)
-            kind = TYPE_NAME[cat["type"]]
-            out.append({"addon": cat, "title": f"{r['title']} - {(kind == 'Series' and r.get('series_name')) or kind}"})
+            out.append({"addon": cat, "title": typed(r["title"], cat["type"], r.get("series_name"))})
     return out
 
 
@@ -221,7 +248,7 @@ def genre_rails(slug, name, mg, tg, mdbl=None, anim=False, top_votes=(2000, 500)
             rail("Hidden Gems", gems), rail("Classics", classics)]
 
 
-def language_rails(slug, name, lang, series_name="Series", movie_lang=None, extra=None, top_votes=300, tv_extra=None):
+def language_rails(slug, name, lang, series_name=None, movie_lang=None, extra=None, top_votes=300, tv_extra=None):
     f = dict(extra or {})
     ml = movie_lang or lang
     tvf = {"without_genres": NO_TV, **(tv_extra or {})}
@@ -229,11 +256,11 @@ def language_rails(slug, name, lang, series_name="Series", movie_lang=None, extr
     T = lambda **p: {"with_original_language": lang, **tvf, **p}
     return [
         rail("Trending", both(f"{slug}-trending", f"{name} · Trending", M(**win(365, "primary_release_date"), **{"vote_count.gte": 15}),
-                              T(**win(365, "first_air_date"), **{"vote_count.gte": 5}), shape="landscape")),
+                              T(**win(365, "first_air_date"), **{"vote_count.gte": 5}), shape="landscape"), series_name),
         rail("Popular", both(f"{slug}-popular", f"{name} · Popular", M(**{"vote_count.gte": 50}), T(**{"vote_count.gte": 10})),
              series_name),
         rail("New", both(f"{slug}-new", f"{name} · New", M(**win(120, "primary_release_date"), **{"vote_count.gte": 5}),
-                         T(**win(120, "first_air_date"), **{"vote_count.gte": 2}))),
+                         T(**win(120, "first_air_date"), **{"vote_count.gte": 2})), series_name),
         rail("Top Rated", disc("movie", f"{slug}-top", f"{name} · Top Rated",
                                M(sort_by="vote_average.desc", **{"vote_count.gte": top_votes}))),
     ]
@@ -477,16 +504,16 @@ ROWS = [
     ]),
     ("Around the World", "around-the-world", "ROWS", [
         S("african", "African", "movie:1013865", "#ffb000", [
-            rail("Made in Kenya", reuse("tmdb.discover.movie.made_in_kenya.mgt7x013", "movie", "Made in Kenya")),
-            rail("Nollywood", reuse("tmdb.discover.movie.nollywood.mgt7x012", "movie", "Nollywood")),
-            rail("South African", disc("movie", "south-african", "South African Films", {"with_origin_country": "ZA", "vote_count.gte": 10})),
+            rail("Kenyan Movies", reuse("tmdb.discover.movie.made_in_kenya.mgt7x013", "movie", "Made in Kenya")),
+            rail("Nollywood Movies", reuse("tmdb.discover.movie.nollywood.mgt7x012", "movie", "Nollywood")),
+            rail("South African Movies", disc("movie", "south-african", "South African Films", {"with_origin_country": "ZA", "vote_count.gte": 10})),
             rail("African Cinema", reuse("tmdb.discover.movie.african_cinema.mgt7x010", "movie", "African Cinema")),
-            rail("Series", reuse("tmdb.discover.series.african_series.mgt7x011", "series", "African Series")),
+            rail("African Series", reuse("tmdb.discover.series.african_series.mgt7x011", "series", "African Series")),
         ], kick="Kenya · Nigeria · South Africa"),
         S("k-drama", "K-Drama", "tv:93405", "#ff5fa2", [
-            rail("Popular", merge("k-drama-popular", "K-Drama · Popular", [mdb(130778, "movie"), mdb(130775, "series")])),
-            rail("New", merge("k-drama-new", "K-Drama · New", [mdb(130779, "movie"), mdb(130777, "series")])),
-            rail("Top Rated", merge("k-drama-top", "Korean · Top Rated", [mdb(150310, "movie"), mdb(3584, "series")])),
+            rail("Popular", merge("k-drama-popular", "K-Drama · Popular", [mdb(130778, "movie"), mdb(130775, "series")]), "K-Dramas"),
+            rail("New", merge("k-drama-new", "K-Drama · New", [mdb(130779, "movie"), mdb(130777, "series")]), "K-Dramas"),
+            rail("Top Rated", merge("k-drama-top", "Korean · Top Rated", [mdb(150310, "movie"), mdb(3584, "series")]), "K-Dramas"),
         ], kick="한국 드라마", script=1),
         S("anime", "Anime", "tv:85937", "#ff4f6d", [
             rail("Airing Now", reuse("mal.airing", "anime", "Anime · Airing Now")),
@@ -560,8 +587,8 @@ ROWS = [
         P("rajkumar-hirani", "Rajkumar Hirani", "Hirani", "#7aa6ff", director("Rajkumar Hirani"), "movie|3 Idiots|2009", person_rails(director("Rajkumar Hirani"), "dir", floor=20), kick="Rajkumar", bw=True),
     ]),
     ("The Canon", "the-canon", "ROWS", [
-        S("imdb-top-250", "IMDb", "movie:238", "#f5c518", [rail("Movies", mdb(12306, "movie", "IMDb Top 250 · Movies")),
-                                                             rail("Series", mdb(94576, "series", "IMDb Top 250 · Series"))],
+        S("imdb-top-250", "IMDb", "movie:238", "#f5c518", [rail("Top 250 Movies", mdb(12306, "movie", "IMDb Top 250 · Movies")),
+                                                             rail("Top 250 Series", mdb(94576, "series", "IMDb Top 250 · Series"))],
           kick="Top 250", nocase=1, title="IMDb Top 250"),
         S("best-picture", "Best Picture", "movie:872585", "#d4af37", [rail("Winners", mdb(110942, "movie", "Best Picture · Winners")),
                                                                        rail("Nominees", mdb(84226, "movie", "Best Picture · Nominees"))],
@@ -579,7 +606,7 @@ ROWS = [
         S(f"{d}", n, still, ac, [rail("Most Watched", reuse(f"tmdb.discover.movie.the_{start}s.mgt7x0{31 + (start - 1970) // 10}", "movie", f"The {d}")),
                                  tm("Top Rated", "DISCOVER", "movie", sort="vote_average.desc", voteCountGte=tv_top,
                                     releaseDateGte=f"{start}-01-01", releaseDateLte=f"{start + 9}-12-31"),
-                                 tm("Series", "DISCOVER", "tv", sort="vote_count.desc", withoutGenres=NO_TV.replace("16|", ""),
+                                 tm("Most Watched Series", "DISCOVER", "tv", sort="vote_count.desc", withoutGenres=NO_TV.replace("16|", ""),
                                     voteCountGte=sv, releaseDateGte=f"{start}-01-01", releaseDateLte=f"{start + 9}-12-31")])
         for d, n, still, ac, start, tv_top, sv in (
             ("70s", "’70s", "movie:1366", "#ff9f43", 1970, 800, 50), ("80s", "’80s", "movie:105", "#ff3cac", 1980, 1200, 80),
@@ -629,9 +656,7 @@ def native_of(cat, title):
         return None
     media = cat["metadata"]["discover"]["mediaType"]
     filters = {TO_NATIVE[k]: v for k, v in params.items() if k in TO_NATIVE}
-    if " - " not in title and title not in TYPE_NAME.values() and cat["type"] in TYPE_NAME:
-        title = f"{title} - {TYPE_NAME[cat['type']]}"  # Nuvio adds the type to addon rails only
-    return tm(title, "DISCOVER", media, sort=params.get("sort_by"), **filters)
+    return tm(typed(title, cat["type"]), "DISCOVER", media, sort=params.get("sort_by"), **filters)
 
 
 # ---------------------------------------------------------------- checking rails against TMDB
@@ -655,7 +680,8 @@ def native_params(s):
          "releaseDateLte": ("primary_release_date.lte", "first_air_date.lte"), "withoutGenres": "without_genres",
          "withGenres": "with_genres", "withKeywords": "with_keywords", "withNetworks": "with_networks",
          "withOriginCountry": "with_origin_country", "withOriginalLanguage": "with_original_language",
-         "voteAverageGte": "vote_average.gte"}
+         "voteAverageGte": "vote_average.gte", "withWatchProviders": "with_watch_providers", "watchRegion": "watch_region",
+         "withCompanies": "with_companies"}
     tv = s["mediaType"] == "tv"
     p = {}
     for k, v in f.items():
@@ -715,6 +741,68 @@ def counts(jobs):
     return {k: cache[qkey[k]] for k in jobs}
 
 
+def page_key(s):
+    return json.dumps({k: v for k, v in s.items() if k != "title"}, sort_keys=True)
+
+
+def pages(rails):
+    """Nuvio TMDB rails -> {page_key: {"n", "ids"}} (first page), or {"parts": [[id, release_date]]} for a saga.
+    Cached in cache/pages.json; delete it to fetch again."""
+    import urllib.parse
+    import urllib.request
+    from concurrent.futures import ThreadPoolExecutor
+    path = os.path.join(HERE, "cache", "pages.json")
+    cache = json.load(open(path)) if os.path.exists(path) else {}
+    key = open(os.path.join(ROOT, "build", ".tmdbkey")).read().strip()
+
+    def one(s):
+        if s["tmdbSourceType"] == "COLLECTION":
+            url = f"https://api.themoviedb.org/3/collection/{s['tmdbId']}?api_key={key}&language=en-US"
+        else:
+            media, p = native_params(s)
+            q = {kk: (str(vv).lower() if isinstance(vv, bool) else vv) for kk, vv in p.items()}
+            url = f"https://api.themoviedb.org/3/discover/{media}?{urllib.parse.urlencode({**q, 'api_key': key, 'language': 'en-US', 'page': 1})}"
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(url, timeout=30) as r:
+                    d = json.load(r)
+                if s["tmdbSourceType"] == "COLLECTION":
+                    return page_key(s), {"parts": [[x["id"], x.get("release_date") or ""] for x in d.get("parts", [])]}
+                return page_key(s), {"n": d.get("total_results", 0), "ids": [x["id"] for x in d.get("results", [])]}
+            except Exception:
+                import time
+                time.sleep(1 + attempt)
+        return page_key(s), None
+
+    todo = {page_key(s): s for s in rails if page_key(s) not in cache and (s["tmdbSourceType"] == "COLLECTION" or native_params(s))}
+    with ThreadPoolExecutor(8) as ex:
+        for k, v in ex.map(one, todo.values()):
+            if v is not None:
+                cache[k] = v
+    json.dump(cache, open(path, "w"), indent=0, ensure_ascii=False)
+    return cache
+
+
+def needless(s, kept, P):
+    """Why a Nuvio TMDB rail adds nothing to its folder, or None: a saga with fewer than two films out, or a rail of
+    20 titles or fewer (so all of it shows at once) that an earlier rail of the folder already shows."""
+    info = P.get(page_key(s))
+    if not info:
+        return None
+    if s["tmdbSourceType"] == "COLLECTION":
+        out = sum(1 for _, d in info["parts"] if d and d <= TODAY.isoformat())
+        return f"only {out} of its films out" if out < 2 else None
+    if not info["ids"] or info["n"] > 20:
+        return None
+    for e in kept:
+        if e.get("provider") != "tmdb" or e["mediaType"] != s["mediaType"] or e["tmdbSourceType"] == "COLLECTION":
+            continue
+        seen = set((P.get(page_key(e)) or {}).get("ids", []))
+        if len(seen & set(info["ids"])) >= 0.9 * len(info["ids"]):
+            return f"all {info['n']} titles already in {e['title']}"
+    return None
+
+
 def catalog_jobs(cat):
     if cat["id"].startswith("tmdb.discover."):
         media = cat["metadata"]["discover"]["mediaType"]
@@ -732,6 +820,8 @@ def main():
     base = sys.argv[1]
     assert base.endswith("/"), "COVER_BASE must end in /"
     check = "--counts" in sys.argv
+    tag = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--tag=")), None)
+    named_as = lambda stem, ext, plain: f"{stem}-{tag}{ext}" if tag else plain
     os.makedirs(DIST, exist_ok=True)
 
     # 1. how many titles each rail has today
@@ -751,6 +841,10 @@ def main():
         res = counts({**jobs, **native})
         n_of = {k: v["n"] for k, v in res.items()}
         first_of = {k: v["first"] for k, v in res.items()}
+        mine = [r for _, _, _, fs in ROWS for f in fs for r in f["rails"] if r and "addon" not in r]
+        mine += [nat for _, _, _, fs in ROWS for f in fs for r in f["rails"] if r and "addon" in r
+                 for nat in [native_of(r["addon"], typed(r["title"], r["addon"]["type"]))] if nat]
+        P = pages([{**r, "title": ""} for r in mine])
 
     def titles(cat):
         """Known title count for a catalog; None when it is not a Discover rail (lists and charts are trusted)."""
@@ -762,7 +856,7 @@ def main():
             return cat.get("metadata", {}).get("itemCount")
         return n_of.get(ckey(cat))
 
-    # 2. drop thin rails, then any merge source a dropped merge no longer needs
+    # 2. drop thin rails (and TMDB rails that add nothing: needless), then any merge source a dropped merge no longer needs
     report, dropped, out = [], [], []
     for title, cslug, view, folders in ROWS:
         coll = {"id": str(uuid.uuid5(NS, f"everything-v5/{cslug}")), "title": title, "backdropImageUrl": None,
@@ -776,47 +870,67 @@ def main():
                     continue
                 if "addon" in r:
                     cat = r["addon"]
+                    name = typed(r["title"], cat["type"])
                     n = titles(cat) if check else None
                     if n is not None and 0 <= n < MIN_TITLES:
-                        dropped.append(f"{key}: {r['title']} ({cat['name']}) had {n}")
+                        dropped.append(f"{key}: {name} ({cat['name']}) had {n}")
                         continue
-                    nat = native_of(cat, r["title"])
+                    nat = native_of(cat, name)
+                    why = needless(nat, sources, P) if nat and check else None
+                    if why:
+                        dropped.append(f"{key}: {name} (TMDB discover): {why}")
+                        continue
                     if nat:
                         sources.append(nat)
-                        report.append(f"  {f['title']:<22} {r['title']:<22} tmdb discover (fixed rule){'':<29} {'' if n is None else n}")
+                        report.append(f"  {f['title']:<22} {name:<26} tmdb discover (fixed rule){'':<25} {'' if n is None else n}")
                         continue
                     sources.append({"provider": "addon", "addonId": ADDON_ID, "addonName": ADDON_NAME,
                                     "type": cat["type"], "catalogId": cat["id"], "catalogName": cat["name"],
-                                    "title": r["title"], "genre": None, "_cat": cat})
-                    report.append(f"  {f['title']:<22} {r['title']:<22} {cat['id']:<52} {'' if n is None else n}")
+                                    "title": name, "genre": None, "_cat": cat})
+                    report.append(f"  {f['title']:<22} {name:<26} {cat['id']:<48} {'' if n is None else n}")
                 else:
                     n = n_of.get(json.dumps(r, sort_keys=True)) if check else None
+                    r = {**r, "title": typed(r["title"], r["mediaType"])}
                     if n is not None and 0 <= n < (3 if cslug == "universes" else MIN_TITLES):
                         dropped.append(f"{key}: {r['title']} (TMDB {r['tmdbSourceType']}) had {n}")
                         continue
+                    why = needless(r, sources, P) if check else None
+                    if why:
+                        dropped.append(f"{key}: {r['title']} (TMDB {r['tmdbSourceType']}): {why}")
+                        continue
                     sources.append(r)
-                    report.append(f"  {f['title']:<22} {r['title']:<22} tmdb {r['tmdbSourceType'].lower():<47} {'' if n is None else n}")
+                    report.append(f"  {f['title']:<22} {r['title']:<26} tmdb {r['tmdbSourceType'].lower():<43} {'' if n is None else n}")
             if not sources:
                 raise SystemExit(f"{key}: every rail was dropped")
             coll["folders"].append({"_key": key, "_f": f, "id": str(uuid.uuid5(NS, f"everything-v5/{cslug}/{f['slug']}")),
                                     "title": f["title"], "sources": sources})
         out.append(coll)
 
-    # 2b. Nuvio titles an addon rail "<catalog name> - <type>" and ignores the rail title in the collection, so each
-    #     catalog takes its rail's name ("Top 10 - Movies", "Popular - Series"); the three Home rows keep theirs.
+    # 2b. Nuvio titles an addon rail with its catalog's name and ignores the rail title in the collection, adding
+    #     " - Movie" / " - Series" only on a profile with Show Catalog Type on. So each catalog takes its rail's full
+    #     name ("Top 10 Movies", "Popular Series"), and Show Catalog Type belongs off; the three Home rows keep theirs.
     #     Card shape is left to Nuvio: rails follow the profile's landscape setting, so no catalog asks for landscape
     #     art (a landscape-flagged catalog sends wide art that a portrait card crops).
-    named = set()
+    named = {}
     for coll in out:
         for f in coll["folders"]:
             for s_ in f["sources"]:
                 cat = s_.get("_cat")
-                if not cat or id(cat) in named or cat in HOME:
+                if not cat or cat in HOME:
                     continue
-                named.add(id(cat))
-                name = re.sub(r"( -)? (Movies|Series)$", "", s_["title"]) or s_["title"]
-                cat["name"] = f["title"] if name in ("Movies", "Series") else name  # "IMDb Top 250 - Movies"
-                s_["catalogName"] = cat["name"]
+                if id(cat) in named and named[id(cat)] != s_["title"]:
+                    raise SystemExit(f"{cat['id']} is both {named[id(cat)]!r} and {s_['title']!r}")
+                named[id(cat)] = cat["name"] = s_["catalogName"] = s_["title"]
+
+    # 2c. no folder may show two rails under one name, whichever way Show Catalog Type is set
+    for coll in out:
+        for f in coll["folders"]:
+            for on in (False, True):
+                seen = [s_["title"] + (f" - {TYPE_LABEL.get(s_['type'], s_['type'].title())}" if on and s_["provider"] == "addon" else "")
+                        for s_ in f["sources"]]
+                twice = sorted({t for t in seen if seen.count(t) > 1})
+                if twice:
+                    raise SystemExit(f"{coll['title']} / {f['title']}: two rails named {twice} (Show Catalog Type {on})")
 
     # 3. the addon config: Home rows, then every catalog a kept rail reads (and its merge sources), in row order
     used = []
@@ -848,11 +962,14 @@ def main():
     cfg.update(addonName="Everything Metadata", catalogs=used, posterRatingProvider="none",
                enableRatingPostersForLibrary=False, showDisabledCatalogs=False, timezone="Africa/Nairobi",
                mdblistWatchTracking=False)  # five profiles share this addon; tracking merged their history
+    # MyAnimeList has no backgrounds, so anime landscape cards were blank (15 of 25 in Airing Now); Cinemeta's are
+    # there for any anime IMDb knows, and AIOMetadata recommends them
+    cfg["artProviders"] = {**cfg["artProviders"], "anime": {**cfg["artProviders"]["anime"], "background": "imdb"}}
     addon_file = {"version": "4.2.3", "exportedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                   "config": cfg,
                   "metadata": {"apiKeysExcluded": True, "totalCatalogs": len(used),
                                "enabledCatalogs": sum(1 for c in used if c["enabled"])}}
-    json.dump(addon_file, open(os.path.join(DIST, "everything-metadata-v5.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(addon_file, open(os.path.join(DIST, named_as("everything-metadata", ".json", "everything-metadata-v5.json")), "w"), ensure_ascii=False, indent=1)
 
     # 4. the Nuvio collection, and the cover specs
     covers = {}
@@ -869,15 +986,15 @@ def main():
             })
             f["sources"] = [{k: v for k, v in s.items() if not k.startswith("_")} for s in f["sources"]]
             covers[key] = {**spec["cover"], "row": cslug, "slug": spec["slug"], "title": spec["title"]}
-    with open(os.path.join(DIST, "everything-collections.json"), "w") as fh:
+    with open(os.path.join(DIST, named_as("everything-collections", ".json", "everything-collections.json")), "w") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
-    with open(os.path.join(DIST, "everything-collections.min.json"), "w") as fh:
+    with open(os.path.join(DIST, named_as("everything-collections", ".min.json", "everything-collections.min.json")), "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     json.dump({"rows": [[t, s] for t, s, v, fs in ROWS], "covers": covers},
               open(os.path.join(DIST, "folders.json"), "w"), ensure_ascii=False, indent=1)
-    with open(os.path.join(DIST, "report.txt"), "w") as fh:
-        fh.write("\n".join(report) + "\n\nDropped (fewer than %d titles today):\n" % MIN_TITLES + "\n".join(dropped) + "\n")
+    with open(os.path.join(DIST, named_as("report", ".txt", "report.txt")), "w") as fh:
+        fh.write("\n".join(report) + "\n\nDropped (fewer than %d titles today, or nothing a rail before it lacks):\n" % MIN_TITLES + "\n".join(dropped) + "\n")
 
     n_f = sum(len(c["folders"]) for c in out)
     n_r = sum(len(f["sources"]) for c in out for f in c["folders"])
@@ -888,7 +1005,7 @@ def main():
     print(f"{len(out)} rows, {n_f} folders, {n_r} rails ({n_a} from {ADDON_NAME}, {n_r - n_a} from TMDB in Nuvio)")
     print(f"addon config: {len(used)} catalogs, {len(vis)} in the manifest "
           f"({sum(1 for c in vis if c['id'].startswith('merged.'))} merged), {sum(1 for c in vis if c['showInHome'])} on Home")
-    print(f"dropped {len(dropped)} thin rails" + (":\n  " + "\n  ".join(dropped) if dropped else ""))
+    print(f"dropped {len(dropped)} rails" + (":\n  " + "\n  ".join(dropped) if dropped else ""))
 
 
 if __name__ == "__main__":

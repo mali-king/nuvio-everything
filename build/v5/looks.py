@@ -3,7 +3,7 @@
 Usage (from the repo root):
   python3 -I build/v5/looks.py art             stills and cut-outs at full size -> design/v5/final/looks/{s,c}/,
                                                every folder's data -> design/v5/looks/data.json
-  python3 -I build/v5/looks.py import BASE     one Nuvio import file per look, from the live collection (v5.2),
+  python3 -I build/v5/looks.py import BASE     one Nuvio import file per look, from the live collection (v5.3),
                                                its covers and loops pointed at BASE<look>/ (BASE ends in "/")
 The covers themselves are drawn by design/v5/looks.html and rendered by build/v5/export_looks.cjs.
 """
@@ -19,7 +19,7 @@ FINAL = os.path.join(ROOT, "design", "v5", "final")
 ART = os.path.join(FINAL, "looks")
 DATA = os.path.join(ROOT, "design", "v5", "looks", "data.json")
 FOLDERS = json.load(open(os.path.join(ROOT, "dist", "v5", "folders.json")))
-LIVE = os.path.join(ROOT, "dist", "v5", "everything-collections-v5.2.json")
+LIVE = os.path.join(ROOT, "dist", "v5", "everything-collections-v5.3.json")
 OLD_BASE = "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/"
 LOOKS = {"tc": "title-card", "bo": "breakout", "sg": "stage", "fp": "focus-pull"}
 PAD = 28  # px of soft edge kept around each cut-out's 40%-alpha bounds

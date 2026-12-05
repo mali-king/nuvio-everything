@@ -21,14 +21,21 @@ with animated collection covers).
 | The Canon | 6 | rows | IMDb Top 250, Best Picture, Letterboxd 250, A24, Palme d'Or, Criterion |
 | Decades | 6 | rows | Most Watched, Top Rated, Series |
 
-508 rails: 207 from Everything Metadata, 301 that Nuvio reads from TMDB itself. ElfHosted's AIOMetadata takes at most
-200 enabled catalogs, so every rail with a fixed rule is one of Nuvio's own TMDB sources; the addon keeps what only it
-can do (195 catalogs): merged rails, rolling date windows, Hidden Gems, lists and charts. Movies and series share one rail
-(AIOMetadata merges them, alternating and de-duplicated); "New" and "Coming Soon" use rolling date windows. Every
-folder opens as rails: Nuvio draws rails as landscape cards when the profile's landscape setting is on, while its grid
-view is always portrait. No catalog asks for landscape art, and each catalog is named after its rail, because Nuvio
-titles an addon rail "<catalog name> - <type>". Every rail was checked against TMDB on 1 Dec 2026 and any
-with fewer than 8 titles left out (3 for a saga); `dist/v5/report.txt` lists each rail and its count.
+583 rails (v5.3): 211 from Everything Metadata, 372 that Nuvio reads from TMDB itself. ElfHosted's AIOMetadata takes at
+most 200 enabled catalogs, so every rail with a fixed rule is one of Nuvio's own TMDB sources; the addon keeps what only
+it can do (199 catalogs): rolling date windows, Hidden Gems, lists and charts. Movies and series are always separate
+rails (only the three Home rows are merged); "New" and "Coming Soon" use rolling date windows. Every folder opens as
+rails: Nuvio draws rails as landscape cards when the profile's landscape setting is on, while its grid view is always
+portrait. No catalog asks for landscape art. Every rail was checked against TMDB on 1 Dec 2026 and any with fewer than
+8 titles left out (3 for a saga); so is a TMDB rail of 20 titles or fewer that an earlier rail in its folder already
+shows in full (a director's Essentials, Newest and Top Rated are often the same handful of films), and a saga with fewer
+than two films out. `v5/report.txt` lists each rail, its count, and what was left out and why.
+
+**Rail names.** Every rail says what it holds: "Top 10 Movies" and "Top 10 Series", "Popular J-Dramas", "Classic
+Movies". Nuvio titles an addon rail with its catalog's name and ignores the title in the collection; it adds
+" - Movie" / " - Series" only on a profile with **Show Catalog Type** on, and never to its own TMDB rails. So the name,
+type included, lives in each catalog, and Show Catalog Type belongs off (on, a rail reads "Top 10 Movies - Movie").
+`spec.py` refuses to build a folder that would show two rails under one name, with the setting either way.
 
 Three addon rows go on Home: **Top 10 in Kenya Today**, **New & Hot** and **Coming Soon**.
 
@@ -37,24 +44,29 @@ Three addon rows go on Home: **Top 10 in Kenya Today**, **New & Hot** and **Comi
 - `v5/everything-collections.min.json`: the Nuvio import file (paste its contents). `v5/everything-collections.json` is the same, indented.
 - `v5/covers/<row>/<folder>.webp`: 1600×900 covers. `v5/anim/<row>/<folder>.webp`: 576×324 hover loops (a Mac
   tile at 2×), 40 frames at 10 fps, every frame a keyframe; frame 0 is the still.
-- The AIOMetadata import file is written to `dist/v5/everything-metadata-v5.json` and is not committed: it carries
+- The AIOMetadata import file is written to `dist/v5/everything-metadata-v5.3.json` and is not committed: it carries
   your settings (API keys are left out and the import keeps the ones you have).
 - `build/v5/`: the pipeline. `design/v5/`: the design page and the cover engine.
 
 ### Switching over
 
 1. Update Nuvio to 0.1.41.
-2. AIOMetadata configure page → Import → `dist/v5/everything-metadata-v5.json` → Save. It replaces the catalogs and
-   keeps your API keys and logins.
-3. Nuvio → Collections → Import → paste `v5/everything-collections.min.json`. Importing replaces the collections on
-   the profile.
-4. Remove TMDB Discover+; in Home settings hide Cinemeta's Popular and Featured rows.
+2. AIOMetadata configure page → Import → `dist/v5/everything-metadata-v5.3.json` → Save. It replaces the catalogs and
+   keeps your API keys and logins. This alone renames the addon rails on every profile.
+3. Nuvio → Collections → Import → paste `v5/everything-collections.min.json` (or a look's file, below). Importing
+   replaces the collections on the profile; it renames the rails Nuvio reads from TMDB ("Popular - Movies" →
+   "Popular Movies").
+4. Nuvio → Settings → Home screen: Show Catalog Type off, on every profile.
+5. Remove TMDB Discover+; in Home settings hide Cinemeta's Popular and Featured rows.
 
 ### Rebuilding
 
 ```sh
 python3 -I build/v5/lookup.py                         # one-off TMDB / MDBList ids  -> build/v5/cache/ids.json
-python3 -I build/v5/spec.py https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/ --counts
+python3 -I build/v5/spec.py https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/ --counts --tag=v5.3
+for x in .json .min.json; do cp dist/v5/everything-collections-v5.3$x v5/everything-collections$x; done
+cp dist/v5/report-v5.3.txt v5/report.txt
+python3 -I build/v5/looks.py import https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-looks/v5/looks/
 python3 -I build/v5/covers.py logos|design|cands|people   # art at 1920 px -> design/v5/final/
 node build/v5/export.cjs --score OUT.json             # score candidate stills; then covers.py pick PICKS.json
 node build/v5/export.cjs --place                      # place every name (design/v5/final/place.json)
@@ -68,7 +80,7 @@ letter, logos 98.5% clear), moving the name or re-framing the still, or bringing
 
 ### Four more looks
 
-The same 135 folders and rails (the v5.2 collection: movies and series in separate rails), with each set of covers
+The same 135 folders and rails (the v5.3 collection), with each set of covers
 drawn in a different look. Importing one replaces the collections on the profile, like any import.
 
 | Look | Cover | Hover loop | Import file |

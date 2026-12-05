@@ -17,7 +17,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.netflix.ke.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -27,7 +27,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.netflix.ke.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -53,7 +53,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.netflix.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -63,7 +63,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.netflix.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -89,7 +89,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.amazon-prime.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -99,7 +99,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.amazon-prime.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -125,7 +125,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.disney.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -135,7 +135,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.disney.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -161,7 +161,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.hbo-max.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -171,7 +171,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.hbo-max.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -197,7 +197,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.apple-tv.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -207,7 +207,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.apple-tv.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -233,7 +233,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.paramount.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -243,7 +243,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.paramount.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           }
@@ -357,7 +357,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.netflix.us.movie",
-            "catalogName": "Netflix Top 10 · Movies",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -367,7 +367,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.netflix.us.series",
-            "catalogName": "Netflix Top 10 · Series",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -375,20 +375,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.26ad4dda39d5",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.86752",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e9cef63bbb81",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.86751",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88328",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88329",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -403,14 +423,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.435868e50772",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "8|1796",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "8|1796",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/netflix.webp",
@@ -434,7 +469,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.amazon-prime.us.movie",
-            "catalogName": "Prime Video Top 10 · Movies",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -444,7 +479,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.amazon-prime.us.series",
-            "catalogName": "Prime Video Top 10 · Series",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -452,20 +487,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2c5aa56d90ef",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.86755",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e576d77b0570",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.86753",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88332",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88333",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -480,14 +535,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.75344f4641c8",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "9|2100",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "9|2100",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/prime-video.webp",
@@ -511,7 +581,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.disney.us.movie",
-            "catalogName": "Disney+ Top 10 · Movies",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -521,7 +591,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.disney.us.series",
-            "catalogName": "Disney+ Top 10 · Series",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -529,20 +599,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.38014101b4d6",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.86759",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.fcf9f433cbdc",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.86758",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88322",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88323",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -557,14 +647,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.1b28115553b9",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "337",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "337",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/disney-plus.webp",
@@ -588,7 +693,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.hbo-max.us.movie",
-            "catalogName": "HBO Max Top 10 · Movies",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -598,7 +703,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.hbo-max.us.series",
-            "catalogName": "HBO Max Top 10 · Series",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -606,20 +711,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.06bd41c4f318",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.89647",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.354d1ad13ee3",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.89649",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88324",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88325",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -635,14 +760,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.86e73d85cae2",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "1899",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "1899",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/hbo-max.webp",
@@ -666,7 +806,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.apple-tv.us.movie",
-            "catalogName": "Apple TV Top 10 · Movies",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -676,7 +816,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.apple-tv.us.series",
-            "catalogName": "Apple TV Top 10 · Series",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -684,20 +824,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.f3bc6abfb6ca",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.86757",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.db22d928d3e1",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.86756",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88317",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88319",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -712,14 +872,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.48e6ac3e360b",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "350",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "350",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/apple-tv.webp",
@@ -743,7 +918,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.paramount.us.movie",
-            "catalogName": "Paramount+ Top 10 · Movies",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -753,7 +928,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.paramount.us.series",
-            "catalogName": "Paramount+ Top 10 · Series",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -761,20 +936,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.51c1c9cd899a",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.86762",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.88be3e9b6354",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.86761",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88330",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88331",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -789,14 +984,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.a5bb72a3f0f7",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "2303|2616",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "2303|2616",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/paramount-plus.webp",
@@ -820,7 +1030,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.hulu.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -830,7 +1040,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.hulu.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -838,20 +1048,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.99b46061d3d0",
-            "catalogName": "New This Month",
-            "title": "New This Month",
+            "type": "movie",
+            "catalogId": "mdblist.216816",
+            "catalogName": "New Movies This Month",
+            "title": "New Movies This Month",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3af3a5415443",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "mdblist.216834",
+            "catalogName": "New Series This Month",
+            "title": "New Series This Month",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.88326",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88327",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -866,14 +1096,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.763282317ec5",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "15",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "15",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/hulu.webp",
@@ -897,7 +1142,7 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "flixpatrol.peacock.us.movie",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Movies",
             "title": "Top 10 Movies",
             "genre": null
           },
@@ -907,7 +1152,7 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "flixpatrol.peacock.us.series",
-            "catalogName": "Top 10",
+            "catalogName": "Top 10 Series",
             "title": "Top 10 Series",
             "genre": null
           },
@@ -915,20 +1160,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c2ee4e6e88d3",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.peacock-new.v5x018",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8f6265504df0",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.peacock-new.v5x019",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.84239",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.84240",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -943,14 +1208,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2b80123a7873",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "386|387",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "386|387",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/peacock.webp",
@@ -974,7 +1254,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "flixpatrol.crunchyroll.us.all",
-            "catalogName": "Crunchyroll Top 10",
+            "catalogName": "Top 10",
             "title": "Top 10",
             "genre": null
           },
@@ -982,20 +1262,40 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.18cc1c48d28c",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.crunchyroll-new.v5x022",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8c37be5c44f6",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.crunchyroll-new.v5x023",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.98862",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.99202",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
@@ -1010,14 +1310,29 @@
             }
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.de5329e44b09",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "283",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "283",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 150
+            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/streaming/crunchyroll.webp",
@@ -1039,45 +1354,47 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.a1982ba8b6ff",
-            "catalogName": "New",
-            "title": "New",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.6fb8e2c3c093",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.mubi-new.v5x026",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "11",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "US",
+              "withWatchProviders": "11",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
               "watchRegion": "US",
               "withWatchProviders": "11",
               "voteCountGte": 25
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated Series",
-            "mediaType": "tv",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "watchRegion": "US",
-              "withWatchProviders": "11",
-              "withoutGenres": "10763|10764|10766|10767",
-              "voteCountGte": 10
             }
           }
         ],
@@ -1102,7 +1419,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "flixpatrol.hotstar.in.all",
-            "catalogName": "JioHotstar Top 10 · India",
+            "catalogName": "Top 10",
             "title": "Top 10",
             "genre": null
           },
@@ -1110,21 +1427,46 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.a7eda23ca52b",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.jiohotstar-new.v5x032",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.65a34dfaa18e",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.jiohotstar-new.v5x033",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "2336",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "2336",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
           },
           {
             "provider": "tmdb",
@@ -1141,7 +1483,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -1183,21 +1525,46 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.900eeb51a1f2",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.sonyliv-new.v5x038",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.9047912d5995",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.sonyliv-new.v5x039",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "237",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "237",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
           },
           {
             "provider": "tmdb",
@@ -1213,7 +1580,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -1257,7 +1624,7 @@
             "addonName": "Everything Metadata",
             "type": "all",
             "catalogId": "flixpatrol.zee5.in.all",
-            "catalogName": "ZEE5 Top 10 · India",
+            "catalogName": "Top 10",
             "title": "Top 10",
             "genre": null
           },
@@ -1265,21 +1632,46 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.47bc29f925e1",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.zee5-new.v5x044",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.97b313920db9",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.zee5-new.v5x045",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "232",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "232",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
           },
           {
             "provider": "tmdb",
@@ -1295,7 +1687,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -1337,21 +1729,23 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e448f723deb0",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.aha-new.v5x050",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.58d596f6e937",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "532",
+              "voteCountGte": 20
+            }
           },
           {
             "provider": "tmdb",
@@ -1368,7 +1762,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -1397,26 +1791,41 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.6a80adac0754",
-            "catalogName": "New",
-            "title": "New",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.4928f568c196",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.sun-nxt-new.v5x056",
+            "catalogName": "New Movies",
+            "title": "New Movies",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "309",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "309",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -1445,21 +1854,36 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.d4a55ba1b39a",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.hoichoi-new.v5x063",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.6c6fe63c0f6c",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "315",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "IN",
+              "withWatchProviders": "315",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 5
+            }
           },
           {
             "provider": "tmdb",
@@ -2093,14 +2517,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "COLLECTION",
-            "title": "3 Idiots",
-            "mediaType": "movie",
-            "tmdbId": 1601866,
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "COLLECTION",
             "title": "Aashiqui",
             "mediaType": "movie",
             "tmdbId": 282971,
@@ -2157,14 +2573,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "COLLECTION",
-            "title": "Devara",
-            "mediaType": "movie",
-            "tmdbId": 1187990,
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "COLLECTION",
             "title": "Dhamaal",
             "mediaType": "movie",
             "tmdbId": 142021,
@@ -2184,14 +2592,6 @@
             "title": "Don",
             "mediaType": "movie",
             "tmdbId": 44724,
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "COLLECTION",
-            "title": "Dostana",
-            "mediaType": "movie",
-            "tmdbId": 772601,
             "filters": {}
           },
           {
@@ -2365,14 +2765,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "COLLECTION",
-            "title": "Salaar",
-            "mediaType": "movie",
-            "tmdbId": 1213248,
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "COLLECTION",
             "title": "Sarkar",
             "mediaType": "movie",
             "tmdbId": 20970,
@@ -2472,56 +2864,100 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.90e741c7ff44",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.action-trending.v5x068",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.dea501c30533",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.action-trending.v5x069",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.42bd92a001dc",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "mdblist.91211",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.7f11ff1a54da",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "series",
+            "catalogId": "mdblist.91213",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.5f70977cbb4a",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "movie",
+            "catalogId": "mdblist.128037",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128029",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "28",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10759",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.action-gems.v5x072",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2529,6 +2965,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10759",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -2551,56 +3000,100 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8b325c2d16ae",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.comedy-trending.v5x075",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.83ab04d5d729",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.comedy-trending.v5x076",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.895fc9980118",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "mdblist.91223",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.84eac6fb9ed7",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "series",
+            "catalogId": "mdblist.91224",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e4b23d51f277",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "movie",
+            "catalogId": "mdblist.128040",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128041",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.comedy-gems.v5x079",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2608,6 +3101,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -2630,56 +3136,100 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e3592fd05081",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.drama-trending.v5x082",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.ebf601fea487",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.drama-trending.v5x083",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c9807d40ab33",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "mdblist.91296",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e20a1e9578cb",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "series",
+            "catalogId": "mdblist.91297",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.1f979358774c",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "movie",
+            "catalogId": "mdblist.128043",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128044",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "18",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "18",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.drama-gems.v5x086",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2687,6 +3237,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "18",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -2710,35 +3273,55 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.thriller-trending.v5x083",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "catalogId": "tmdb.discover.movie.thriller-trending.v5x089",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.b110d133f28a",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "movie",
+            "catalogId": "mdblist.91893",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.4af78e0f1afe",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "mdblist.91894",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.128049",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128050",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2752,15 +3335,15 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.thriller-gems.v5x085",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "catalogId": "tmdb.discover.movie.thriller-gems.v5x091",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2790,56 +3373,104 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0aefc32d9532",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.crime-trending.v5x093",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.a8eb8a0a3c9e",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.6c28908888ec",
-            "catalogName": "New",
-            "title": "New",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.eb383e95c0e3",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.efcbf14dc149",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.crime-trending.v5x094",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": "16",
+              "voteCountGte": 300
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 100
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.crime-new.v5x097",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.crime-new.v5x098",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.crime-gems.v5x101",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2847,6 +3478,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -2870,39 +3514,9 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.horror-trending.v5x098",
-            "catalogName": "Trending",
-            "title": "Trending",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.5e075454dffc",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.be12413c320b",
-            "catalogName": "New",
-            "title": "New",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.245100c95d80",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "catalogId": "tmdb.discover.movie.horror-trending.v5x104",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
@@ -2910,15 +3524,77 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.horror-gems.v5x099",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "catalogId": "mdblist.91215",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.91217",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.128045",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128046",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "27",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.10665",
+            "catalogName": "Top Rated Series",
+            "title": "Top Rated Series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.horror-gems.v5x106",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -2948,56 +3624,100 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2ed16cc209ee",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.sci-fi-trending.v5x108",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.47b4efe8aa29",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.sci-fi-trending.v5x109",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3c88af0e6edd",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "mdblist.91220",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8c1c8a6e561a",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "series",
+            "catalogId": "mdblist.91221",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.a7e235ad9c68",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "movie",
+            "catalogId": "mdblist.128047",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128048",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "878",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10765",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.sci-fi-gems.v5x112",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3005,6 +3725,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10765",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -3027,56 +3760,94 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0ca8a33cb178",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.fantasy-trending.v5x115",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.31288caa309d",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.64d3194248dd",
-            "catalogName": "New",
-            "title": "New",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.1243aa2ea894",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.39f7af8d8c03",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.fantasy-trending.v5x116",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "14",
+              "withoutGenres": "16",
+              "voteCountGte": 300
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10765",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 100
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.fantasy-new.v5x120",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "14",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10765",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.fantasy-gems.v5x123",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3084,6 +3855,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10765",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -3107,35 +3891,55 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.romance-trending.v5x117",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "catalogId": "tmdb.discover.movie.romance-trending.v5x126",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.43ba59178bab",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "movie",
+            "catalogId": "mdblist.128262",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.70f4919fb16d",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "mdblist.128265",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.128261",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128264",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3149,15 +3953,15 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.romance-gems.v5x119",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "catalogId": "tmdb.discover.movie.romance-gems.v5x128",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3187,56 +3991,94 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.812165586077",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.mystery-trending.v5x130",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.beeb6516612b",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.9aaca6149527",
-            "catalogName": "New",
-            "title": "New",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.b5b98f83adef",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.433e4a087ea6",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.mystery-trending.v5x131",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16",
+              "voteCountGte": 300
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 100
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.mystery-new.v5x135",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.mystery-gems.v5x138",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3244,6 +4086,19 @@
               "withoutGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "9648",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -3266,62 +4121,118 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.7c4f0fa4687b",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.animation-trending.v5x141",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3053d1845a48",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.animation-trending.v5x142",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.03b0037c5afb",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "mdblist.116037",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2b2c188fc9b8",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "series",
+            "catalogId": "mdblist.116038",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.60734dc58720",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "movie",
+            "catalogId": "mdblist.128035",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128034",
+            "catalogName": "New Series",
+            "title": "New Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "16",
+              "voteCountGte": 2000
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "16",
+              "withoutGenres": "10763|10764|10766|10767",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.animation-gems.v5x145",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
               "withGenres": "16",
               "releaseDateLte": "1989-12-31",
               "voteCountGte": 800
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Classic Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "16",
+              "withoutGenres": "10763|10764|10766|10767",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
             }
           }
         ],
@@ -3344,50 +4255,94 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.9d025813270b",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.documentary-trending.v5x148",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.b4c362f83e6a",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.documentary-trending.v5x149",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8d44cbf9d1f3",
-            "catalogName": "New",
-            "title": "New",
+            "type": "movie",
+            "catalogId": "mdblist.128051",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0bde14afbf07",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "series",
+            "catalogId": "mdblist.128052",
+            "catalogName": "Popular Series",
+            "title": "Popular Series",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8e14bbb73708",
-            "catalogName": "Hidden Gems",
-            "title": "Hidden Gems",
+            "type": "movie",
+            "catalogId": "mdblist.128027",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.128028",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "99",
+              "withoutGenres": "16",
+              "voteCountGte": 500
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Series",
+            "mediaType": "tv",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "99",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 100
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.documentary-gems.v5x152",
+            "catalogName": "Hidden Gem Movies",
+            "title": "Hidden Gem Movies",
             "genre": null
           }
         ],
@@ -3421,7 +4376,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-cinemas.v5x140",
+            "catalogId": "tmdb.discover.movie.bollywood-cinemas.v5x155",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3431,20 +4386,33 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.bollywood-streaming.v5x141",
-            "catalogName": "New on Streaming",
-            "title": "New on Streaming",
+            "catalogId": "tmdb.discover.movie.bollywood-streaming.v5x156",
+            "catalogName": "New Movies on Streaming",
+            "title": "New Movies on Streaming",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.f44ef2001bf5",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
             "provider": "tmdb",
@@ -3459,7 +4427,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3470,19 +4438,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 3
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -3511,7 +4467,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-cinemas.v5x148",
+            "catalogId": "tmdb.discover.movie.tollywood-cinemas.v5x162",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3521,20 +4477,33 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.tollywood-streaming.v5x149",
-            "catalogName": "New on Streaming",
-            "title": "New on Streaming",
+            "catalogId": "tmdb.discover.movie.tollywood-streaming.v5x163",
+            "catalogName": "New Movies on Streaming",
+            "title": "New Movies on Streaming",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0a5f14212771",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
             "provider": "tmdb",
@@ -3549,30 +4518,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "voteCountGte": 100
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 3
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -3601,7 +4547,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-cinemas.v5x156",
+            "catalogId": "tmdb.discover.movie.kollywood-cinemas.v5x169",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3611,20 +4557,33 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.kollywood-streaming.v5x157",
-            "catalogName": "New on Streaming",
-            "title": "New on Streaming",
+            "catalogId": "tmdb.discover.movie.kollywood-streaming.v5x170",
+            "catalogName": "New Movies on Streaming",
+            "title": "New Movies on Streaming",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c54f0dcaa715",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
             "provider": "tmdb",
@@ -3639,7 +4598,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3650,19 +4609,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 3
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -3691,7 +4638,7 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-cinemas.v5x164",
+            "catalogId": "tmdb.discover.movie.mollywood-cinemas.v5x176",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
@@ -3701,20 +4648,33 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.mollywood-streaming.v5x165",
-            "catalogName": "New on Streaming",
-            "title": "New on Streaming",
+            "catalogId": "tmdb.discover.movie.mollywood-streaming.v5x177",
+            "catalogName": "New Movies on Streaming",
+            "title": "New Movies on Streaming",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.395db3427d0d",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ml",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ml",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 3
+            }
           },
           {
             "provider": "tmdb",
@@ -3729,30 +4689,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "ml",
-              "voteCountGte": 100
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ml",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 3
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -3781,20 +4718,33 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.sandalwood-cinemas.v5x172",
+            "catalogId": "tmdb.discover.movie.sandalwood-cinemas.v5x183",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.deb869629d5c",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "kn",
+              "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "kn",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 1
+            }
           },
           {
             "provider": "tmdb",
@@ -3809,30 +4759,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "kn",
-              "voteCountGte": 40
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "kn",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 1
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -3861,20 +4788,33 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.bengali-cinemas.v5x180",
+            "catalogId": "tmdb.discover.movie.bengali-cinemas.v5x190",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.0e930160a4c1",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "bn",
+              "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "bn",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 1
+            }
           },
           {
             "provider": "tmdb",
@@ -3889,7 +4829,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -3900,19 +4840,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "bn",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 1
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -3937,14 +4865,27 @@
         "title": "Marathi",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.f0653ca2fe79",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "mr",
+              "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Series",
+            "mediaType": "tv",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "mr",
+              "withoutGenres": "16|10763|10764|10766|10767",
+              "voteCountGte": 1
+            }
           },
           {
             "provider": "tmdb",
@@ -3959,30 +4900,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "mr",
-              "voteCountGte": 20
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Series",
-            "mediaType": "tv",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "mr",
-              "withoutGenres": "16|10763|10764|10766|10767",
-              "voteCountGte": 1
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -4011,20 +4929,21 @@
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
             "type": "movie",
-            "catalogId": "tmdb.discover.movie.punjabi-cinemas.v5x196",
+            "catalogId": "tmdb.discover.movie.punjabi-cinemas.v5x204",
             "catalogName": "In Cinemas Now",
             "title": "In Cinemas Now",
             "genre": null
           },
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.7ca12fe1181f",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular Movies",
+            "mediaType": "movie",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "pa",
+              "voteCountGte": 10
+            }
           },
           {
             "provider": "tmdb",
@@ -4039,7 +4958,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Classics",
+            "title": "Classic Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -4076,7 +4995,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Made in Kenya",
+            "title": "Kenyan Movies",
             "mediaType": "movie",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4087,7 +5006,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Nollywood",
+            "title": "Nollywood Movies",
             "mediaType": "movie",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4098,7 +5017,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "South African",
+            "title": "South African Movies",
             "mediaType": "movie",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4120,7 +5039,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "African Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4148,30 +5067,60 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.b09a9adf636c",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "movie",
+            "catalogId": "mdblist.130778",
+            "catalogName": "Popular Movies",
+            "title": "Popular Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.1a8ec971e28a",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "mdblist.130775",
+            "catalogName": "Popular K-Dramas",
+            "title": "Popular K-Dramas",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.132995414f25",
-            "catalogName": "Top Rated",
-            "title": "Top Rated",
+            "type": "movie",
+            "catalogId": "mdblist.130779",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.130777",
+            "catalogName": "New K-Dramas",
+            "title": "New K-Dramas",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "mdblist.150310",
+            "catalogName": "Top Rated Movies",
+            "title": "Top Rated Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.3584",
+            "catalogName": "Top Rated K-Dramas",
+            "title": "Top Rated K-Dramas",
             "genre": null
           }
         ],
@@ -4204,10 +5153,20 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.751dd29fe7d6",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "mdblist.88468",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "mdblist.88469",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
@@ -4270,54 +5229,66 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.02cca65475c5",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.japanese-trending.v5x212",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.4f48768815db",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.d45d45c236ad",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.japanese-trending.v5x213",
+            "catalogName": "Trending J-Dramas",
+            "title": "Trending J-Dramas",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ja",
               "withoutGenres": "16",
-              "voteCountGte": 300
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "J-Dramas",
+            "title": "Popular J-Dramas",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ja",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.japanese-new.v5x217",
+            "catalogName": "New J-Dramas",
+            "title": "New J-Dramas",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "ja",
+              "withoutGenres": "16",
+              "voteCountGte": 300
             }
           }
         ],
@@ -4340,54 +5311,66 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3bcaf1ed9dcb",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.chinese-trending.v5x219",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e00b68a7c1db",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.5041777a96bb",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.chinese-trending.v5x220",
+            "catalogName": "Trending C-Dramas",
+            "title": "Trending C-Dramas",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "zh|cn",
               "withoutGenres": "16",
-              "voteCountGte": 300
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "C-Dramas",
+            "title": "Popular C-Dramas",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "zh",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.chinese-new.v5x224",
+            "catalogName": "New C-Dramas",
+            "title": "New C-Dramas",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "zh|cn",
+              "withoutGenres": "16",
+              "voteCountGte": 300
             }
           }
         ],
@@ -4410,53 +5393,74 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3d8529f5caa8",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.spanish-trending.v5x226",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2cfcca4b8ddd",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.1cb619511191",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.spanish-trending.v5x227",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "es",
-              "voteCountGte": 1000
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "es",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.spanish-new.v5x230",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.spanish-new.v5x231",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "es",
+              "voteCountGte": 1000
             }
           }
         ],
@@ -4479,53 +5483,74 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.4ac1494e6e80",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.french-trending.v5x233",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.bb07d5d16c49",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2104176cffc9",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.french-trending.v5x234",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "fr",
-              "voteCountGte": 300
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "fr",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.french-new.v5x237",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.french-new.v5x238",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "fr",
+              "voteCountGte": 300
             }
           }
         ],
@@ -4548,53 +5573,64 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.60ec095c7d81",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.turkish-trending.v5x240",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.23f9612f7903",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2a42a4258bce",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.turkish-trending.v5x241",
+            "catalogName": "Trending Dizi",
+            "title": "Trending Dizi",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "tr",
-              "voteCountGte": 100
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Dizi",
+            "title": "Popular Dizi",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "tr",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.turkish-new.v5x245",
+            "catalogName": "New Dizi",
+            "title": "New Dizi",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "tr",
+              "voteCountGte": 100
             }
           }
         ],
@@ -4617,38 +5653,28 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3861be8b2fbc",
-            "catalogName": "Trending",
-            "title": "Trending",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.cb0da972183b",
-            "catalogName": "Popular",
-            "title": "Popular",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.nordic-noir-trending.v5x248",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "sv|da|no|fi|is",
               "withGenres": "80|53|9648",
-              "voteCountGte": 200
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4656,6 +5682,18 @@
               "withoutGenres": "16|10763|10764|10766|10767",
               "withGenres": "80|9648",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "sv|da|no|fi|is",
+              "withGenres": "80|53|9648",
+              "voteCountGte": 200
             }
           }
         ],
@@ -4678,48 +5716,38 @@
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.e403243d19ef",
-            "catalogName": "Trending",
-            "title": "Trending",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.british-trending.v5x254",
+            "catalogName": "Trending Movies",
+            "title": "Trending Movies",
             "genre": null
           },
           {
             "provider": "addon",
             "addonId": "aio-metadata",
             "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.b365b6f7791f",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.a24a866ebe61",
-            "catalogName": "New",
-            "title": "New",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.british-trending.v5x255",
+            "catalogName": "Trending Series",
+            "title": "Trending Series",
             "genre": null
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "en",
               "withOriginCountry": "GB",
-              "voteCountGte": 2000
+              "voteCountGte": 50
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4727,6 +5755,38 @@
               "withoutGenres": "16|10763|10764|10766|10767",
               "withOriginCountry": "GB",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.british-new.v5x258",
+            "catalogName": "New Movies",
+            "title": "New Movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "addonName": "Everything Metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.british-new.v5x259",
+            "catalogName": "New Series",
+            "title": "New Series",
+            "genre": null
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "en",
+              "withOriginCountry": "GB",
+              "voteCountGte": 2000
             }
           }
         ],
@@ -4756,36 +5816,37 @@
         "title": "Christmas",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8e5d91b237c0",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "207317",
-              "voteCountGte": 800
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "207317",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "207317",
+              "voteCountGte": 800
             }
           }
         ],
@@ -4805,30 +5866,20 @@
         "title": "Feel-Good",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.f0501e2afae9",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "383896|275276|319357",
-              "voteCountGte": 1000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4856,7 +5907,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Popular",
+            "title": "Popular Movies",
             "mediaType": "movie",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4867,7 +5918,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -4892,31 +5943,21 @@
         "title": "Edge of Your Seat",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.dc31c3ecd204",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withGenres": "53",
               "voteAverageGte": 7,
-              "voteCountGte": 3000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
@@ -4924,6 +5965,18 @@
               "voteAverageGte": 7.5,
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 100
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "53",
+              "voteAverageGte": 7,
+              "voteCountGte": 3000
             }
           }
         ],
@@ -4943,36 +5996,37 @@
         "title": "Mind-Benders",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.b857f4518dd0",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "362567|326438|10854|157171",
-              "voteCountGte": 1000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "362567|326438|10854|157171",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "362567|326438|10854|157171",
+              "voteCountGte": 1000
             }
           }
         ],
@@ -4992,37 +6046,39 @@
         "title": "Laugh Out Loud",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.77c1f621bd56",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withGenres": "35",
               "withoutGenres": "18|10749|16",
-              "voteCountGte": 2000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withGenres": "35",
               "withoutGenres": "18|16|10763|10764|10766|10767",
               "voteCountGte": 100
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": "18|10749|16",
+              "voteCountGte": 2000
             }
           }
         ],
@@ -5042,30 +6098,20 @@
         "title": "Tearjerkers",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.73912c449b13",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "156924|346048",
-              "voteCountGte": 500
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
@@ -5091,36 +6137,37 @@
         "title": "Family Night",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.d53e93412e11",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withGenres": "10751",
-              "voteCountGte": 2000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withGenres": "10751",
               "withoutGenres": "10763|10764|10766|10767",
               "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withGenres": "10751",
+              "voteCountGte": 2000
             }
           }
         ],
@@ -5140,36 +6187,37 @@
         "title": "Heists",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.263fc311eaff",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "10051|15363|191845",
-              "voteCountGte": 1000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "10051|15363|191845",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "10051|15363|191845",
+              "voteCountGte": 1000
             }
           }
         ],
@@ -5189,36 +6237,37 @@
         "title": "Time Travel",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.c3a39c0d2b6a",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "4379",
-              "voteCountGte": 1000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "4379",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "4379",
+              "voteCountGte": 1000
             }
           }
         ],
@@ -5238,36 +6287,37 @@
         "title": "Spies",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.be79b8a9b112",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "470",
-              "voteCountGte": 3000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "470",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "470",
+              "voteCountGte": 3000
             }
           }
         ],
@@ -5287,36 +6337,37 @@
         "title": "Superheroes",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.3261bdb0a220",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "9715",
-              "voteCountGte": 2000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "9715",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9715",
+              "voteCountGte": 2000
             }
           }
         ],
@@ -5336,36 +6387,37 @@
         "title": "True Crime",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.8bc22ee1b66c",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "33722",
-              "voteCountGte": 150
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "33722",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 10
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "33722",
+              "voteCountGte": 150
             }
           }
         ],
@@ -5385,36 +6437,37 @@
         "title": "True Stories",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.bc5cec0ca038",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "9672",
-              "voteCountGte": 2000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "9672",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9672",
+              "voteCountGte": 2000
             }
           }
         ],
@@ -5434,36 +6487,37 @@
         "title": "Space",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.faff37557ff3",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "9882|161176|3801",
-              "voteCountGte": 1000
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "9882|161176|3801",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "9882|161176|3801",
+              "voteCountGte": 1000
             }
           }
         ],
@@ -5483,36 +6537,37 @@
         "title": "Zombies",
         "sources": [
           {
-            "provider": "addon",
-            "addonId": "aio-metadata",
-            "addonName": "Everything Metadata",
-            "type": "all",
-            "catalogId": "merged.2a4d97f25254",
-            "catalogName": "Popular",
-            "title": "Popular",
-            "genre": null
-          },
-          {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Popular Movies",
             "mediaType": "movie",
-            "sortBy": "vote_average.desc",
+            "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "12377",
-              "voteCountGte": 800
+              "voteCountGte": 100
             }
           },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Popular Series",
             "mediaType": "tv",
             "sortBy": "popularity.desc",
             "filters": {
               "withKeywords": "12377",
               "withoutGenres": "16|10763|10764|10766|10767",
               "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated Movies",
+            "mediaType": "movie",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withKeywords": "12377",
+              "voteCountGte": 800
             }
           }
         ],
@@ -5558,17 +6613,6 @@
             "tmdbId": 1267329,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 1267329,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 200
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/stars/lupita-nyongo.webp",
@@ -5607,7 +6651,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 35742,
             "sortBy": "vote_average.desc",
@@ -5648,17 +6692,6 @@
             "tmdbId": 505710,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 505710,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 200
-            }
           },
           {
             "provider": "tmdb",
@@ -5708,7 +6741,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 237045,
             "sortBy": "vote_average.desc",
@@ -5753,7 +6786,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 5292,
             "sortBy": "vote_average.desc",
@@ -5798,7 +6831,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 91555,
             "sortBy": "vote_average.desc",
@@ -5839,17 +6872,6 @@
             "tmdbId": 108215,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 108215,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 20
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/stars/allu-arjun.webp",
@@ -5888,7 +6910,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 53975,
             "sortBy": "vote_average.desc",
@@ -5933,7 +6955,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 91547,
             "sortBy": "vote_average.desc",
@@ -5978,7 +7000,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 82732,
             "sortBy": "vote_average.desc",
@@ -6023,7 +7045,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 500,
             "sortBy": "vote_average.desc",
@@ -6068,7 +7090,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 6384,
             "sortBy": "vote_average.desc",
@@ -6113,7 +7135,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 234352,
             "sortBy": "vote_average.desc",
@@ -6158,7 +7180,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 1253360,
             "sortBy": "vote_average.desc",
@@ -6214,7 +7236,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 19492,
             "sortBy": "vote_average.desc",
@@ -6259,7 +7281,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "PERSON",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 6193,
             "sortBy": "vote_average.desc",
@@ -6314,7 +7336,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 525,
             "sortBy": "vote_average.desc",
@@ -6355,17 +7377,6 @@
             "tmdbId": 147021,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 147021,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 20
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/directors/ss-rajamouli.webp",
@@ -6390,15 +7401,6 @@
             "mediaType": "movie",
             "tmdbId": 132360,
             "sortBy": "vote_count.desc",
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Newest",
-            "mediaType": "movie",
-            "tmdbId": 132360,
-            "sortBy": "primary_release_date.desc",
             "filters": {}
           }
         ],
@@ -6434,17 +7436,6 @@
             "tmdbId": 137427,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 137427,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 200
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/directors/denis-villeneuve.webp",
@@ -6479,17 +7470,6 @@
             "tmdbId": 21684,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 21684,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 200
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/directors/bong-joon-ho.webp",
@@ -6528,7 +7508,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 78747,
             "sortBy": "vote_average.desc",
@@ -6573,7 +7553,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 138,
             "sortBy": "vote_average.desc",
@@ -6618,7 +7598,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 1032,
             "sortBy": "vote_average.desc",
@@ -6663,7 +7643,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 488,
             "sortBy": "vote_average.desc",
@@ -6708,7 +7688,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "tmdbId": 608,
             "sortBy": "vote_average.desc",
@@ -6740,26 +7720,6 @@
             "tmdbId": 45400,
             "sortBy": "vote_count.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Newest",
-            "mediaType": "movie",
-            "tmdbId": 45400,
-            "sortBy": "primary_release_date.desc",
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 45400,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 20
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/directors/greta-gerwig.webp",
@@ -6828,17 +7788,6 @@
             "tmdbId": 42804,
             "sortBy": "primary_release_date.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 42804,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 20
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/directors/sanjay-leela-bhansali.webp",
@@ -6864,26 +7813,6 @@
             "tmdbId": 85675,
             "sortBy": "vote_count.desc",
             "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Newest",
-            "mediaType": "movie",
-            "tmdbId": 85675,
-            "sortBy": "primary_release_date.desc",
-            "filters": {}
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DIRECTOR",
-            "title": "Top Rated",
-            "mediaType": "movie",
-            "tmdbId": 85675,
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "voteCountGte": 20
-            }
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/covers/directors/rajkumar-hirani.webp",
@@ -6917,8 +7846,8 @@
             "addonName": "Everything Metadata",
             "type": "movie",
             "catalogId": "mdblist.12306",
-            "catalogName": "IMDb Top 250",
-            "title": "Movies",
+            "catalogName": "Top 250 Movies",
+            "title": "Top 250 Movies",
             "genre": null
           },
           {
@@ -6927,8 +7856,8 @@
             "addonName": "Everything Metadata",
             "type": "series",
             "catalogId": "mdblist.94576",
-            "catalogName": "IMDb Top 250",
-            "title": "Series",
+            "catalogName": "Top 250 Series",
+            "title": "Top 250 Series",
             "genre": null
           }
         ],
@@ -7110,7 +8039,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Most Watched",
+            "title": "Most Watched Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7122,7 +8051,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -7134,7 +8063,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Most Watched Series",
             "mediaType": "tv",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7163,7 +8092,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Most Watched",
+            "title": "Most Watched Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7175,7 +8104,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -7187,7 +8116,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Most Watched Series",
             "mediaType": "tv",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7216,7 +8145,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Most Watched",
+            "title": "Most Watched Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7228,7 +8157,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -7240,7 +8169,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Most Watched Series",
             "mediaType": "tv",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7269,7 +8198,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Most Watched",
+            "title": "Most Watched Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7281,7 +8210,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -7293,7 +8222,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Most Watched Series",
             "mediaType": "tv",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7322,7 +8251,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Most Watched",
+            "title": "Most Watched Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7334,7 +8263,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -7346,7 +8275,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Most Watched Series",
             "mediaType": "tv",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7375,7 +8304,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Most Watched",
+            "title": "Most Watched Movies",
             "mediaType": "movie",
             "sortBy": "vote_count.desc",
             "filters": {
@@ -7387,7 +8316,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Top Rated",
+            "title": "Top Rated Movies",
             "mediaType": "movie",
             "sortBy": "vote_average.desc",
             "filters": {
@@ -7399,7 +8328,7 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "title": "Series",
+            "title": "Most Watched Series",
             "mediaType": "tv",
             "sortBy": "vote_count.desc",
             "filters": {
