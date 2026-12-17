@@ -1,5 +1,5 @@
-// Everything v5, four looks: every folder's still and hover loop in one look, drawn by design/v5/looks.html.
-// Usage: node build/v5/export_looks.cjs LOOK [OUT_DIR]       LOOK: tc | bo | sg | fp; OUT_DIR defaults to v5/looks/<name>
+// Everything v5 looks (the four, and the Cinema set): every folder's still and hover loop in one look, drawn by design/v5/looks.html.
+// Usage: node build/v5/export_looks.cjs LOOK [OUT_DIR]       LOOK: tc | bo | sg | fp | cl | dt | am; OUT_DIR defaults to v5/looks/<name>
 //          (KEYS=a,b to render only some; NOANIM=1 / ONLYANIM=1; SKIP=1 keeps files already rendered)
 //        node build/v5/export_looks.cjs LOOK --sheet OUT.jpg [ROW] [P]   a contact sheet (P: the hover pose, 0 to 1)
 //        node build/v5/export_looks.cjs fp --place      Focus Pull: frame each cover clear of its text -> design/v5/looks/place-fp.json
@@ -18,7 +18,7 @@ const ROOT = path.resolve(__dirname, "..", "..");
 const PORT = 8768;
 const PAGE = `http://127.0.0.1:${PORT}/design/v5/looks.html`;
 const FRAMES = 40;
-const NAMES = { tc: "title-card", bo: "breakout", sg: "stage", fp: "focus-pull" };
+const NAMES = { tc: "title-card", bo: "breakout", sg: "stage", fp: "focus-pull", cl: "clearlogo", dt: "duotone", am: "ambient" };
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, "design", "v5", "looks", "data.json"), "utf8")).data;
 
 async function serve() {

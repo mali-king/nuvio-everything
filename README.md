@@ -109,6 +109,30 @@ In Focus Pull the title sits over the scene, so `--place` searches each cover's 
 keeps the star (faces most) clear of the title, kicker and logo without cropping it; a wide shot can shrink into the top
 right corner, fading into a darker, softer copy of itself. 23 covers are placed this way; the rest keep the default framing.
 
+### The Cinema set
+
+Three looks drawn for Nuvio 0.1.43 and later, which puts a blurred, tinted copy of the hero behind the whole home and
+draws every card's edge light, sheen and accent focus ring itself. So these covers carry no frame, floor or reflection
+of their own; each sets one big name in Inter (the face Nuvio's JetBrains Sans is drawn from) that still reads on a
+160 pt card, and the Top 10 cards are told apart by logo and country ("Top 10 · Kenya"), not by a repeated "10".
+The same 135 folders and rails (the v5.3 collection).
+
+| Look | Cover | Hover loop | Import file |
+|---|---|---|---|
+| Clearlogo | the scene full bleed, the name set like a title logo at the bottom left, as Nuvio's own landscape cards show theirs | a slow push in | `v5/looks/clearlogo/everything-collections.min.json` |
+| Duotone | the scene in two tones picked by the folder's colour, the star in full colour in front | the colour floods back into the scene | `v5/looks/duotone/everything-collections.min.json` |
+| Ambient | the scene melted into a field of its own colours, the star sharp in front, the name on a frosted plate | the light rises, the star steps in | `v5/looks/ambient/everything-collections.min.json` |
+
+Where a folder's cut-out is a group much wider than tall, or the whole frame (15 folders: Horror, Heists, Apple TV…),
+Ambient shows the scene itself, sharp on the right and melting into the field on the left, rather than shrink the group
+to fit. Duotone lifts each still's grey until its mean sits near the middle, so dark stills show both tones. The names
+are set in a copy of Inter kept in `design/v5/fonts/` (SIL Open Font License). The import files point at tag `v5-cinema`.
+
+```sh
+node build/v5/export_looks.cjs cl|dt|am               # render one look's covers and loops into v5/looks/<look>/
+python3 -I build/v5/looks.py import https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-cinema/v5/looks/ cl dt am
+```
+
 ## Earlier versions
 
 Seven Home rows and 78 folders for Nuvio, built on one AIOMetadata addon, **Everything Metadata**

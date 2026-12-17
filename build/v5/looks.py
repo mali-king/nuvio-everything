@@ -1,10 +1,13 @@
-"""Everything v5, four looks: art and import files for Title Card, Breakout, Stage and Focus Pull.
+"""Everything v5 looks: art and import files for Title Card, Breakout, Stage and Focus Pull (tag v5-looks), and the
+Cinema set: Clearlogo, Duotone and Ambient.
 
 Usage (from the repo root):
   python3 -I build/v5/looks.py art             stills and cut-outs at full size -> design/v5/final/looks/{s,c}/,
                                                every folder's data -> design/v5/looks/data.json
-  python3 -I build/v5/looks.py import BASE     one Nuvio import file per look, from the live collection (v5.3),
-                                               its covers and loops pointed at BASE<look>/ (BASE ends in "/")
+  python3 -I build/v5/looks.py import BASE [LOOK ...]
+                                               one Nuvio import file per look (all, or the looks named: tc bo sg fp
+                                               cl dt am), from the live collection (v5.3), its covers and loops
+                                               pointed at BASE<look>/ (BASE ends in "/")
 The covers themselves are drawn by design/v5/looks.html and rendered by build/v5/export_looks.cjs.
 """
 import json
@@ -21,7 +24,8 @@ DATA = os.path.join(ROOT, "design", "v5", "looks", "data.json")
 FOLDERS = json.load(open(os.path.join(ROOT, "dist", "v5", "folders.json")))
 LIVE = os.path.join(ROOT, "dist", "v5", "everything-collections-v5.3.json")
 OLD_BASE = "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/"
-LOOKS = {"tc": "title-card", "bo": "breakout", "sg": "stage", "fp": "focus-pull"}
+LOOKS = {"tc": "title-card", "bo": "breakout", "sg": "stage", "fp": "focus-pull",
+         "cl": "clearlogo", "dt": "duotone", "am": "ambient"}
 PAD = 28  # px of soft edge kept around each cut-out's 40%-alpha bounds
 
 
@@ -104,11 +108,13 @@ def art():
     print(f"{len(keys)} stills and cut-outs in {ART}, {len(data)} folders in {DATA}")
 
 
-def import_files(base):
+def import_files(base, looks=()):
     assert base.endswith("/"), "BASE must end in /"
+    unknown = [k for k in looks if k not in LOOKS]
+    assert not unknown, f"unknown look {unknown}: one of {' '.join(LOOKS)}"
     live = open(LIVE).read()
     assert live.count(OLD_BASE) == 405, "the live collection's cover URLs have changed"
-    for name in LOOKS.values():
+    for name in (LOOKS[k] for k in (looks or LOOKS)):
         out = json.loads(live.replace(OLD_BASE, f"{base}{name}/"))
         dst = os.path.join(ROOT, "v5", "looks", name)
         os.makedirs(dst, exist_ok=True)
@@ -122,4 +128,4 @@ def import_files(base):
 
 
 if __name__ == "__main__":
-    {"art": art, "import": lambda: import_files(sys.argv[2])}[sys.argv[1]]()
+    {"art": art, "import": lambda: import_files(sys.argv[2], sys.argv[3:])}[sys.argv[1]]()

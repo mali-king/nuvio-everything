@@ -7,7 +7,7 @@
        looks.html?look=tc&k=<row--slug>   one cover, full window (1600x900 for the still); window.setT(t) poses its hover
                                           loop at t in [0, 1), t = 0 being the still; window.renderReady turns true once drawn
        looks.html?look=tc&sheet=1         every cover at 480 px (&row=<slug> for one row, &p=1 for the hover pose)
-     look: tc Title Card, bo Breakout, sg Stage, fp Focus Pull. -->
+     look: tc Title Card, bo Breakout, sg Stage, fp Focus Pull; the Cinema set: cl Clearlogo, dt Duotone, am Ambient. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=DM+Serif+Display&family=Geist+Mono:wght@400..600&family=Manrope:wght@700;800&family=Schibsted+Grotesk:wght@600..900&family=Noto+Sans+Devanagari:wght@600&family=Noto+Sans+Telugu:wght@600&family=Noto+Sans+Tamil:wght@600&family=Noto+Sans+Malayalam:wght@600&family=Noto+Sans+Kannada:wght@600&family=Noto+Sans+Bengali:wght@600&family=Noto+Sans+Gurmukhi:wght@600&family=Noto+Sans+KR:wght@600&family=Noto+Sans+JP:wght@600&family=Noto+Sans+SC:wght@600&display=block">
 <style>
 :root { --mono: "Geist Mono", ui-monospace, Menlo, monospace; --scripts: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans Gurmukhi", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", sans-serif; }
@@ -79,6 +79,58 @@ h2 { color: #f3c26b; font: 600 13px var(--mono); margin: 18px 0 8px; }
 .fp .txt { position: absolute; left: 5.5cqw; bottom: 5.5cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.3cqw; }
 .fp .k { color: rgba(255, 255, 255, .78); }
 .fp .t { font: 700 7.6cqw/1 "Manrope", sans-serif; letter-spacing: -.04em; color: #fff; }
+
+/* Inter 4 (variable, opsz 14-32; SIL OFL 1.1, fonts/Inter-OFL.txt), served from the repo so a render never depends on
+   the network or on fonts installed on the machine */
+@font-face { font-family: "Inter Cinema"; src: url(fonts/InterVariable.ttf) format("truetype"); font-weight: 100 900; font-display: block; }
+/* ---------- Cinema set: three looks for Nuvio 0.1.43+ ----------
+   Nuvio now draws every card's edge light, sheen and accent focus ring itself, over a cinematic background, so these
+   covers carry no frame, floor or reflection, and no text too small to read on a 160 pt card. Inter is the face
+   JetBrains Sans (Nuvio's own type) is drawn from. */
+.cl, .dt, .am { --sh: 0 .25cqw 1.8cqw rgba(0, 0, 0, .38); }
+.cl .txt, .dt .txt, .am .txt { position: absolute; left: 6cqw; bottom: 6cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.1cqw; }
+.cl .t, .dt .t, .am .t { font: 800 11cqw/.9 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.045em; color: #fff; text-shadow: var(--sh); }
+.cl .fn, .dt .fn, .am .fn { font: 500 5.4cqw/1 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.02em; color: rgba(255, 255, 255, .86); text-shadow: var(--sh); margin-bottom: -.2cqw; }
+.cl .sub, .dt .sub, .am .sub { font: 600 4.6cqw/1.1 "Inter Cinema", sans-serif; letter-spacing: -.005em; color: rgba(255, 255, 255, .74); text-shadow: var(--sh); white-space: nowrap; }
+.cl .sub.script, .dt .sub.script, .am .sub.script { font-family: var(--scripts); font-weight: 600; font-size: 5cqw; }
+.cl .tt, .dt .tt, .am .tt { font: 500 6.2cqw/1 "Inter Cinema", sans-serif; letter-spacing: -.02em; color: rgba(255, 255, 255, .88); text-shadow: var(--sh); }
+.cl .tt b, .dt .tt b, .am .tt b { font-weight: 800; color: #fff; }
+.cl .lg, .dt .lg, .am .lg { filter: drop-shadow(0 .3cqw 1.6cqw rgba(0, 0, 0, .35)); }
+.cl .lg.white, .dt .lg.white, .am .lg.white { filter: brightness(0) invert(1) drop-shadow(0 .3cqw 1.6cqw rgba(0, 0, 0, .35)); }
+.cl .grp, .dt .grp, .am .grp { position: absolute; inset: 0; transform-origin: 66% 60%; }
+
+/* A · Clearlogo: the scene full bleed, the name set like a title logo at the bottom left, as Nuvio's own landscape
+   cards show theirs. Hover: a slow push in. */
+.cl { background: #000; }
+.cl .grp { transform: scale(calc(1 + .07 * var(--p))); }
+.cl .st { filter: saturate(1.06) contrast(1.03); }
+.cl .bk { filter: blur(.8cqw) brightness(.62) saturate(1.1); }
+.cl .wash { background: linear-gradient(115deg, color-mix(in srgb, var(--c1) 55%, transparent) 0%, transparent 70%); mix-blend-mode: multiply; }
+.cl .scrim { background: linear-gradient(to top, rgba(0, 0, 0, .8) 0%, rgba(0, 0, 0, .34) 36%, transparent 60%), linear-gradient(to right, rgba(0, 0, 0, .52), transparent 58%); }
+.cl .txt { translate: 0 calc(-.6cqw * var(--p)); }
+
+/* B · Duotone: the scene in two tones of the folder's colour, the star in full colour in front. Hover: the colour
+   floods back into the scene. */
+.dt { background: var(--dk); }
+.dt .duo { position: absolute; inset: 0; background: var(--lt); isolation: isolate; opacity: calc(1 - .92 * var(--p)); }
+.dt .duo img { filter: grayscale(1) brightness(calc(1.18 * var(--lift, 1))) contrast(1.22); mix-blend-mode: multiply; }
+.dt .duo::after { content: ""; position: absolute; inset: 0; background: var(--dk); mix-blend-mode: lighten; }
+.dt .grp { transform: scale(calc(1 + .04 * var(--p))); }
+.dt .ct { filter: drop-shadow(0 .6cqw 2.4cqw rgba(0, 0, 0, .45)); }
+.dt .scrim { background: linear-gradient(to top, color-mix(in srgb, var(--dk) 82%, transparent) 0%, transparent 46%), linear-gradient(to right, color-mix(in srgb, var(--dk) 55%, transparent), transparent 55%); }
+
+/* C · Ambient: the scene melted into a field of its own colour (as Nuvio's cinematic background treats the hero),
+   the star sharp in front, the name on a frosted plate like Nuvio's top bar. Hover: the light rises, the star steps in. */
+.am { background: #050505; }
+.am .wash { filter: blur(5cqw) saturate(1.9) brightness(calc(.58 + .12 * var(--p))); }
+.am .tone { background: radial-gradient(52% 72% at 68% 58%, hsl(var(--h) 85% 62% / calc(.34 + .16 * var(--p))), transparent 72%), linear-gradient(to top, rgba(0, 0, 0, .42), transparent 45%); }
+.am .grp { transform-origin: 68% 100%; transform: scale(calc(1 + .045 * var(--p))); }
+.am .ct { filter: drop-shadow(0 .8cqw 2.2cqw rgba(0, 0, 0, .5)); }
+/* a wide group: the scene itself, sharp on the right, melting into the field on the left; hover: the sharp part widens */
+.am .win { position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to right, transparent calc(10% - 8% * var(--p)), #000 calc(58% - 12% * var(--p))); mask-image: linear-gradient(to right, transparent calc(10% - 8% * var(--p)), #000 calc(58% - 12% * var(--p))); }
+.am .win img { filter: saturate(1.08) brightness(calc(.9 + .1 * var(--p))); }
+.am .plate { left: 4.6cqw; bottom: 4.6cqw; padding: 2.6cqw 3.4cqw 2.8cqw; border-radius: 3.2cqw; gap: 1cqw; background: rgba(16, 16, 18, .36); -webkit-backdrop-filter: blur(2.6cqw) saturate(1.5); backdrop-filter: blur(2.6cqw) saturate(1.5); box-shadow: inset 0 .16cqw 0 rgba(255, 255, 255, .16), inset 0 0 0 .1cqw rgba(255, 255, 255, .06), 0 1.6cqw 4cqw rgba(0, 0, 0, .28); }
+.am .t { font-size: 9cqw; }
 </style>
 <div id="out"></div>
 <script>
@@ -236,7 +288,81 @@ function fp(f) {
   return `${back}<div class="grp">${grp}</div><div class="lyr vig"></div><div class="lyr shade"></div>${extra}<div class="txt">${txt}</div>`;
 }
 
-const LOOKS = { tc, bo, sg, fp };
+
+/* ---------- Cinema set ---------- */
+// The name: a star's first name over their surname; a scene's or brand's name with its descriptor (or native script) under it.
+function ciName(f, max, fs = 11) {
+  if (f.t === "person") return (f.kick ? `<div class="fn">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="${max}" data-fs="${fs}">${esc(f.one)}</div>`;
+  const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="${max}">${esc(f.kick)}</div>` : "";
+  return `<div class="t" data-fit="${max}" data-fs="${fs}">${f.lines.map(esc).join("<br>")}</div>` + sub;
+}
+const topTen = (f) => `<div class="tt"><b>Top 10</b> · ${esc(f.where)}</div>`;
+// JioHotstar's purple wordmark is lost on a dark card, so the Cinema looks draw it white.
+const CI_WHITE = new Set(["jiohotstar"]);
+const ciLogo = (f, s = 1) => logo(CI_WHITE.has(f.logo) ? { ...f, white: true } : f, { area: 370 * s, maxW: 50 * s, maxH: 14.5 * s });
+
+/* ---------- A · Clearlogo ---------- */
+function cl(f) {
+  let pic, txt;
+  if (f.t === "chart") { pic = fullShot(f, "st", 1.06) + `<div class="lyr wash"></div>`; txt = ciLogo(f) + topTen(f); }
+  else if (f.t === "person") { pic = fullShot(f, "bk", 1.08) + portrait(f, { h: 100, cx: 71 }); txt = ciName(f, 54); }
+  else {
+    const fr = frame(f, { cx: 66, cy: 46, minS: 1.04 });
+    pic = `<img class="st" src="${still(f)}" ${IMG} style="${fr.img}">`;
+    txt = f.t === "brand" ? ciLogo(f) : ciName(f, 56);
+  }
+  return `<div class="grp">${pic}</div><div class="lyr scrim"></div><div class="txt">${txt}</div>`;
+}
+
+/* ---------- B · Duotone ---------- */
+// Curated pairs: a light tone over a deep one of a neighbouring hue, picked by the folder's colour, so amber and orange
+// folders don't fall to sepia. [from hue, light, deep]
+const DUO = [[0, "#ff6b7d", "#2b0730"], [18, "#ff8a4c", "#2c0b3e"], [38, "#ffc94d", "#3b0f2e"], [62, "#c8f56a", "#0b2a2c"],
+  [100, "#6ff0a8", "#08283a"], [165, "#62e3f5", "#0f1c4a"], [200, "#79b4ff", "#160f45"], [235, "#a59cff", "#1c0a3e"],
+  [262, "#cf98ff", "#260a3a"], [295, "#ff8fd6", "#2d0a3c"], [335, "#ff6b9a", "#2b0730"]];
+function duoPair(f) {
+  if (f.t === "chart") return [`color-mix(in srgb, ${f.c1} 78%, #fff)`, `color-mix(in srgb, ${f.c2} 75%, #000)`];
+  if (f.s < 0.25) return ["#ece8e0", "#121215"];
+  let pick = DUO[0];
+  for (const p of DUO) if (f.h >= p[0]) pick = p;
+  return [pick[1], pick[2]];
+}
+function dt(f) {
+  const duo = (img) => `<div class="duo">${img}</div>`, g = f.t === "chart" ? f.lend : f;
+  let pic, txt;
+  if (f.t === "person") { pic = fullShot(f, "st", 1.08) + duo(fullShot(f, "st", 1.08)) + portrait(f, { h: 100, cx: 70 }); txt = ciName(f, 54); }
+  else {
+    const fr = frame(g, { cx: 66, cy: 46, minS: 1.04 }), shot = `<img src="${still(f)}" ${IMG} style="${fr.img}">`;
+    pic = shot + duo(shot) + `<img class="ct" src="${cutSrc(g)}" ${IMG} style="${fr.cut}">`;
+    // a service's own colours vanish on a duotone of them, so its logo is drawn white
+    // (a badge, SonyLIV's, carries its own ground and stays as it is)
+    const mark = ciLogo(f.logo === "sonyliv" ? f : { ...f, white: true });
+    txt = f.t === "chart" ? mark + topTen(f) : f.t === "brand" ? mark : ciName(f, 56);
+  }
+  const [lt, dk] = duoPair(f);
+  return `<div class="grp" style="--dk:${dk};--lt:${lt}">${pic}</div><div class="lyr scrim" style="--dk:${dk}"></div><div class="txt">${txt}</div>`;
+}
+
+/* ---------- C · Ambient ---------- */
+// A cut-out much wider than tall (a group, a crowd), or one that is the whole frame, would shrink to dolls beside the
+// plate, so those folders show their scene instead (the subject's box, as on the source still: aspect >= 1.75 or area >= 85%).
+const amWide = (g) => { const [, , bw, bh] = g.n; return (bw / bh) * (16 / 9) >= 1.75 || bw * bh >= 0.85; };
+function am(f) {
+  let star = "", txt;
+  if (f.t === "person") { star = portrait(f, { h: 104, cx: 70, bottom: 104 }); txt = ciName(f, 52, 9); }
+  else {
+    const g = f.t === "chart" ? f.lend : f;
+    if (amWide(g)) star = `<div class="win"><img src="${still(f)}" ${IMG} style="${frame(g, { cx: 64, cy: 48, minS: 1.04 }).img}"></div>`;
+    else {
+      const fr = frame(g, f.t === "chart" ? { cx: 70, h: 98, maxW: 58, bottom: 102, free: true, stand: true } : { cx: 68, h: 98, maxW: 62, bottom: 102, free: true, stand: true });
+      star = `<img class="ct" src="${cutSrc(g)}" ${IMG} style="${fr.cut}">`;
+    }
+    txt = f.t === "chart" ? ciLogo(f, 0.86) + topTen(f) : f.t === "brand" ? ciLogo(f, 0.86) : ciName(f, 52, 9);
+  }
+  return `${fullShot(f, "wash", 1.4)}<div class="lyr tone"></div><div class="grp">${star}</div><div class="txt plate">${txt}</div>`;
+}
+
+const LOOKS = { tc, bo, sg, fp, cl, dt, am };
 function tile(look, f) {
   const vars = `--h:${f.h};--tint:hsl(${f.h} 75% 76%);--c1:${f.c1 || f.ac};--c2:${f.c2 || f.ac}`;
   return `<div class="tile ${look}" data-k="${f.k}" style="${vars}">${LOOKS[look](f)}</div>`;
@@ -253,6 +379,19 @@ function fit(root = document) {
     const to = (fs * target) / w, min = +el.dataset.min || 0;
     if (to >= min) { el.style.fontSize = to.toFixed(3) + "cqw"; return; }
     Object.assign(el.style, { fontSize: min + "cqw", whiteSpace: "normal", maxWidth: max + "cqw" });
+  });
+}
+// Duotone: a dark still would map almost wholly to the deep tone, so each still's grey is lifted until its mean sits
+// near the middle (the light tone then shows in every card, not only in bright ones).
+function lift(root) {
+  const c = document.createElement("canvas"); c.width = 64; c.height = 36;
+  const x = c.getContext("2d", { willReadFrequently: true });
+  root.querySelectorAll(".dt .duo img").forEach((img) => {
+    x.drawImage(img, 0, 0, 64, 36);
+    const d = x.getImageData(0, 0, 64, 36).data;
+    let sum = 0;
+    for (let i = 0; i < d.length; i += 4) sum += 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2];
+    img.style.setProperty("--lift", clamp(0.42 / Math.max(sum / (d.length / 4) / 255, 0.05), 1, 2.4).toFixed(3));
   });
 }
 // The hover loop as a pose: rest, ease into the hover state, hold it for about a second, ease back. 0 at t = 0, so
@@ -322,12 +461,13 @@ function placeFp(data) {
 (async () => {
   const q = new URLSearchParams(location.search);
   const look = q.get("look") || "tc";
-  if (!LOOKS[look]) throw new Error("look must be one of tc, bo, sg, fp");
+  if (!LOOKS[look]) throw new Error("look must be one of " + Object.keys(LOOKS).join(", "));
   const d = await (await fetch("looks/data.json", { cache: "no-store" })).json();
   ROWNAME = Object.fromEntries(d.rows.map(([t, s]) => [s, t]));
   LOGO = d.logo;
   if (look === "fp" && !q.get("place")) PLACE = await fetch("looks/place-fp.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const data = d.data.map(prep);
+  for (const f of data) if (f.t === "chart") f.lend = data.find((x) => x.k === f.photo); // the Cinema looks borrow the service's star
   const out = document.getElementById("out");
   const settle = async () => {
     await document.fonts.ready;
@@ -337,6 +477,7 @@ function placeFp(data) {
       ? (i.naturalWidth ? null : Promise.reject(failed(i)))
       : new Promise((res, rej) => { i.addEventListener("load", res, { once: true }); i.addEventListener("error", () => rej(failed(i)), { once: true }); })))));
     fit(out);
+    lift(out);
   };
 
   if (q.get("k")) {
