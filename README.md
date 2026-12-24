@@ -133,6 +133,28 @@ node build/v5/export_looks.cjs cl|dt|am               # render one look's covers
 python3 -I build/v5/looks.py import https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-cinema/v5/looks/ cl dt am
 ```
 
+### The Studio set
+
+Eight redesigned looks (A–H) for Nuvio 0.1.44+ across all 135 v5.3 folders and rails, each with `1600×900` covers
+(`v5/looks/<look>/covers/`) and `576×324` 40-frame 10 fps animated WebP hover loops (`v5/looks/<look>/anim/`).
+The import files point at tag `v5-studio`.
+
+| Look | Cover | Hover loop | Import file |
+|---|---|---|---|
+| A · Monograph | archival split-field collector edition: tinted obsidian spine with index, title and color-key bar beside an unobstructed cinema aperture | cinema aperture widens, shot dollies in, seam pip glides down the rail | `v5/looks/monograph/everything-collections.min.json` |
+| B · Reeded Prism | full-bleed film refracted vertically through cylindrical fluted glass ribs on the left, meeting a sharp widescreen frame and horizontal anamorphic flare | fluted glass prism glides open, glass ribs shimmer laterally, flare brightens | `v5/looks/reeded-prism/everything-collections.min.json` |
+| C · Eclipse | OLED void with a luminous chromatic portal framing the scene while single-subject stars break sculpturally over the glowing top rim | corona expands and warms, outer tick ring rotates, hero rises slightly | `v5/looks/eclipse/everything-collections.min.json` |
+| D · Pigment Studio | jewel-toned signature pigment sleeves (neutral alabaster for monochrome folders) with flush Swiss type, index stamp and recessed cinema plate | cinema plate lifts with deeper shadow while a diagonal silk-foil sheen sweeps across | `v5/looks/pigment-studio/everything-collections.min.json` |
+| E · Alabaster Gallery | warm cotton-ivory collector paper, charcoal Baskerville typography, letterpress hairline frame and a vivid mounted cinema plate | color wash blooms warmer, letterpress border illuminates, print glides forward | `v5/looks/alabaster-gallery/everything-collections.min.json` |
+| F · 70mm IMAX Gate | matte black 70mm celluloid gate with backlit translucent sprocket perforations glowing with the movie's own live color and amber edge codes | 70mm sprocket strip advances laterally while warm halation blooms | `v5/looks/imax-70mm/everything-collections.min.json` |
+| G · Prestige Noir | double-exposure opening-credit aesthetic: atmospheric monochrome mist, chiaroscuro hero and wide-tracked Didot credit typography | cinema color awakens out of monochrome mist and title tracking widens subtly | `v5/looks/prestige-noir/everything-collections.min.json` |
+| H · 3D Parallax Slab | frameless cinema glass screen suspended at a 3D perspective angle with a luminous beveled edge, faint studio grid and flat foreground type | 3D screen swings flatter toward the viewer (`-18° → -7°`) with a glass reflection sweep | `v5/looks/parallax-slab/everything-collections.min.json` |
+
+```sh
+node build/v5/export_looks.cjs mo|rp|ec|pg|al|im|pn|sl   # render one look's covers and loops into v5/looks/<look>/
+python3 -I build/v5/looks.py import https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-studio/v5/looks/ mo rp ec pg al im pn sl
+```
+
 ## Earlier versions
 
 Seven Home rows and 78 folders for Nuvio, built on one AIOMetadata addon, **Everything Metadata**
