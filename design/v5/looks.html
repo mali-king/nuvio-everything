@@ -10,7 +10,7 @@
      look: tc Title Card, bo Breakout, sg Stage, fp Focus Pull; the Cinema set: cl Clearlogo, dt Duotone, am Ambient. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=DM+Serif+Display&family=Geist+Mono:wght@400..600&family=Manrope:wght@700;800&family=Schibsted+Grotesk:wght@600..900&family=Noto+Sans+Devanagari:wght@600&family=Noto+Sans+Telugu:wght@600&family=Noto+Sans+Tamil:wght@600&family=Noto+Sans+Malayalam:wght@600&family=Noto+Sans+Kannada:wght@600&family=Noto+Sans+Bengali:wght@600&family=Noto+Sans+Gurmukhi:wght@600&family=Noto+Sans+KR:wght@600&family=Noto+Sans+JP:wght@600&family=Noto+Sans+SC:wght@600&display=block">
 <style>
-:root { --mono: "Geist Mono", ui-monospace, Menlo, monospace; --scripts: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans Gurmukhi", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", sans-serif; }
+:root { --mono: "Geist Mono", "SF Mono", ui-monospace, Menlo, monospace; --cond: "DIN Condensed", "Avenir Next Condensed", "Inter Cinema", sans-serif; --serif: "Baskerville", "Bodoni 72", "Didot", Georgia, serif; --didot: "Didot", "Bodoni 72", Georgia, serif; --scripts: "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Bengali", "Noto Sans Gurmukhi", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Kohinoor Devanagari", "Kohinoor Telugu", "Tamil Sangam MN", "Malayalam Sangam MN", "Kannada Sangam MN", "Kohinoor Bangla", "Mukta Mahee", "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", sans-serif; }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: #000; -webkit-font-smoothing: antialiased; }
 body.one .tile { width: 100vw; height: 100vh; aspect-ratio: auto; }
@@ -131,6 +131,188 @@ h2 { color: #f3c26b; font: 600 13px var(--mono); margin: 18px 0 8px; }
 .am .win img { filter: saturate(1.08) brightness(calc(.9 + .1 * var(--p))); }
 .am .plate { left: 4.6cqw; bottom: 4.6cqw; padding: 2.6cqw 3.4cqw 2.8cqw; border-radius: 3.2cqw; gap: 1cqw; background: rgba(16, 16, 18, .36); -webkit-backdrop-filter: blur(2.6cqw) saturate(1.5); backdrop-filter: blur(2.6cqw) saturate(1.5); box-shadow: inset 0 .16cqw 0 rgba(255, 255, 255, .16), inset 0 0 0 .1cqw rgba(255, 255, 255, .06), 0 1.6cqw 4cqw rgba(0, 0, 0, .28); }
 .am .t { font-size: 9cqw; }
+
+/* ---------- Studio set (v5-studio): eight redesigned looks (A–H) ---------- */
+.tile .lg.ink { filter: brightness(0) opacity(.9); }
+.tile .lg.emr { filter: brightness(.62) saturate(1.18); }
+
+/* A · Monograph (mo): archival split-field collector edition */
+.mo { --spine: calc(36.5% - 6% * var(--p)); background: color-mix(in srgb, var(--ac) 10%, #0d0d11); }
+.mo .grain { opacity: .06; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; z-index: 4; }
+.mo .spine-bg { position: absolute; left: 0; top: 0; bottom: 0; width: var(--spine); background: linear-gradient(170deg, color-mix(in srgb, var(--ac) 14%, #131318) 0%, color-mix(in srgb, var(--ac) 6%, #0b0b0e) 100%); z-index: 2; }
+.mo .aperture { position: absolute; left: var(--spine); right: 0; top: 0; bottom: 0; overflow: hidden; background: #050507; z-index: 1; }
+.mo .aperture .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.01 + .075 * var(--p))); filter: contrast(1.05) saturate(1.06); }
+.mo .aperture .bk { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(1.2cqw) brightness(.52) saturate(1.1); transform: scale(1.1); }
+.mo .aperture .edge-sh { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0, 0, 0, .48) 0%, transparent 14%), linear-gradient(to top, rgba(0, 0, 0, .22) 0%, transparent 25%); }
+.mo .aperture .person-ct { filter: drop-shadow(-1cqw .8cqw 2.4cqw rgba(0, 0, 0, .55)); transform-origin: 50% 100%; transform: scale(calc(1 + .05 * var(--p))); }
+.mo .seam { position: absolute; top: 0; bottom: 0; left: var(--spine); width: .14cqw; background: rgba(255, 255, 255, .14); z-index: 6; }
+.mo .seam-pip { position: absolute; left: -.08cqw; top: calc(9% + 48% * var(--p)); width: .3cqw; height: 26%; border-radius: .2cqw; background: var(--ac-hi); box-shadow: 0 0 1.4cqw var(--ac); }
+.mo .ghost-num { position: absolute; left: -2cqw; top: 20%; font: 800 32cqw/.8 "Inter Cinema", sans-serif; letter-spacing: -.06em; color: transparent; -webkit-text-stroke: .22cqw color-mix(in srgb, var(--ac-hi) 24%, transparent); z-index: 3; }
+.mo .spine-ui { position: absolute; left: 0; top: 0; bottom: 0; width: var(--spine); padding: 5.5cqw 3.4cqw 5.2cqw 4.6cqw; display: flex; flex-direction: column; justify-content: space-between; z-index: 5; }
+.mo .meta-top { display: flex; align-items: center; gap: 1.3cqw; }
+.mo .dot { width: 1.25cqw; height: 1.25cqw; border-radius: 50%; background: var(--ac-hi); flex: none; box-shadow: 0 0 .9cqw var(--ac); }
+.mo .cat { font: 600 1.62cqw/1.1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .58); white-space: nowrap; }
+.mo .lockup { display: flex; flex-direction: column; align-items: flex-start; gap: 1.1cqw; }
+.mo .fn { font: 500 3.4cqw/1 "Inter Cinema", sans-serif; letter-spacing: .01em; color: rgba(255, 255, 255, .68); }
+.mo .t { font: 800 6.8cqw/.92 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.042em; color: #f6f4ef; }
+.mo .sub { font: 600 2.55cqw/1.15 "Inter Cinema", sans-serif; letter-spacing: .03em; color: var(--ac-hi); }
+.mo .sub.script { font-family: var(--scripts); font-size: 3.4cqw; letter-spacing: .02em; }
+.mo .keybar { margin-top: 1.3cqw; display: flex; gap: .7cqw; width: 14cqw; height: .65cqw; }
+.mo .keybar span:nth-child(1) { flex: 3; background: var(--ac-hi); border-radius: .12cqw; }
+.mo .keybar span:nth-child(2) { flex: 1.4; background: var(--c2-hi); border-radius: .12cqw; opacity: .82; }
+.mo .keybar span:nth-child(3) { flex: .7; background: rgba(255, 255, 255, .28); border-radius: .12cqw; }
+
+/* B · Reeded Prism (rp): fluted optical glass & Panavision horizontal flare */
+.rp { --glass-w: calc(40.5% - 6% * var(--p)); background: #040406; }
+.rp .scene-wrap { position: absolute; inset: 0; transform-origin: 68% 52%; transform: scale(calc(1.01 + .06 * var(--p))); }
+.rp .scene-wrap .st { filter: saturate(1.1) contrast(1.06); }
+.rp .scene-wrap .bk { filter: blur(1.1cqw) brightness(.55) saturate(1.15); }
+.rp .scene-wrap .person-ct { filter: drop-shadow(0 .8cqw 2.6cqw rgba(0, 0, 0, .6)); }
+.rp .glass-pane { position: absolute; left: 0; top: 0; bottom: 0; width: var(--glass-w); overflow: hidden; z-index: 3; box-shadow: 1.4cqw 0 4cqw rgba(0, 0, 0, .52); }
+.rp .glass-refract { position: absolute; left: 0; top: 0; width: 100cqw; height: 100%; transform: scaleX(1.14) translateX(calc(-3% + 1.8% * var(--p))); filter: blur(2.4cqw) saturate(1.45) brightness(.64) contrast(1.12); }
+.rp .reeds { position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, rgba(0, 0, 0, .38) 0cqw, rgba(255, 255, 255, .15) .35cqw, rgba(255, 255, 255, .02) 1.05cqw, rgba(0, 0, 0, .22) 2.05cqw, rgba(255, 255, 255, .22) 2.38cqw, rgba(0, 0, 0, .42) 2.55cqw); background-position: calc(var(--p) * 3.8cqw) 0; mix-blend-mode: overlay; opacity: .95; }
+.rp .reeds-spec { position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, transparent 0cqw, rgba(255, 255, 255, .14) .28cqw, transparent .65cqw, transparent 2.55cqw); background-position: calc(var(--p) * 3.8cqw) 0; }
+.rp .glass-tint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 6, 10, .42) 0%, rgba(6, 6, 10, .14) 45%, rgba(6, 6, 10, .65) 100%), linear-gradient(90deg, color-mix(in srgb, var(--ac) 22%, transparent) 0%, transparent 92%); }
+.rp .glass-edge { position: absolute; top: 0; bottom: 0; left: var(--glass-w); width: .35cqw; background: linear-gradient(180deg, rgba(255, 255, 255, .55) 0%, rgba(255, 255, 255, .2) 35%, color-mix(in srgb, var(--ac-hi) 85%, #fff) 54%, rgba(255, 255, 255, .18) 72%, rgba(255, 255, 255, .45) 100%); box-shadow: 0 0 1.6cqw color-mix(in srgb, var(--ac) 60%, transparent); z-index: 6; }
+.rp .flare { position: absolute; left: calc(var(--glass-w) - 24cqw); top: 52%; width: 68cqw; height: .55cqw; border-radius: 50%; background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--ac-hi) 55%, transparent) 24%, #ffffff 36%, color-mix(in srgb, var(--ac-hi) 80%, #fff) 50%, transparent 100%); filter: blur(.25cqw); opacity: calc(.62 + .38 * var(--p)); transform: scaleX(calc(.92 + .18 * var(--p))); mix-blend-mode: screen; z-index: 7; }
+.rp .flare-glow { position: absolute; left: calc(var(--glass-w) - 14cqw); top: 44%; width: 48cqw; height: 16%; background: radial-gradient(50% 50% at 32% 50%, color-mix(in srgb, var(--ac-hi) 42%, transparent), transparent 74%); opacity: calc(.55 + .4 * var(--p)); mix-blend-mode: screen; z-index: 5; }
+.rp .ui { position: absolute; left: 4.6cqw; top: 5.2cqw; bottom: 5.5cqw; width: 33cqw; display: flex; flex-direction: column; justify-content: space-between; z-index: 8; }
+.rp .tag { display: inline-flex; align-items: center; gap: 1.1cqw; font: 600 1.85cqw/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 255, 255, .82); text-shadow: 0 .2cqw 1.2cqw rgba(0, 0, 0, .75); }
+.rp .tag .bar { width: 2.2cqw; height: .32cqw; background: var(--ac-hi); box-shadow: 0 0 .8cqw var(--ac); flex: none; }
+.rp .lockup { display: flex; flex-direction: column; align-items: flex-start; gap: 1cqw; transform: translateY(calc(-.8cqw * var(--p))); }
+.rp .fn { font: 500 3.5cqw/1 "Inter Cinema", sans-serif; letter-spacing: .04em; text-transform: uppercase; color: rgba(255, 255, 255, .78); text-shadow: 0 .25cqw 1.4cqw rgba(0, 0, 0, .65); }
+.rp .t { font: 700 11.2cqw/.88 var(--cond); letter-spacing: .01em; text-transform: uppercase; color: #ffffff; text-shadow: 0 .4cqw 2.4cqw rgba(0, 0, 0, .65); }
+.rp .t.nocase { text-transform: none; }
+.rp .sub { font: 600 3cqw/1.1 "Inter Cinema", sans-serif; color: color-mix(in srgb, var(--ac-hi) 86%, #fff); text-shadow: 0 .2cqw 1.4cqw rgba(0, 0, 0, .7); }
+.rp .sub.script { font-family: var(--scripts); font-size: 3.8cqw; }
+.rp .tt { font: 600 3cqw/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .92); text-shadow: 0 .2cqw 1.2cqw rgba(0, 0, 0, .7); }
+.rp .tt b { color: var(--ac-hi); }
+
+/* C · Eclipse (ec): OLED void, luminous chromatic portal & sculpted top-rim breakout */
+.ec { background: #050507; }
+.ec .aura { background: radial-gradient(48% 82% at 69% 53%, color-mix(in srgb, var(--ac) calc(34% + 18% * var(--p)), transparent) 0%, color-mix(in srgb, var(--c2-hi) calc(12% + 8% * var(--p)), transparent) 44%, transparent 76%); }
+.ec .corona { position: absolute; left: 48.5cqw; top: 9.5cqw; width: 41cqw; height: 41cqw; transform-origin: 50% 62%; transform: scale(calc(1 + .038 * var(--p))); border-radius: 50%; box-shadow: 0 0 calc(3.2cqw + 2.2cqw * var(--p)) color-mix(in srgb, var(--ac-hi) 68%, transparent), 0 0 calc(8.5cqw + 3.5cqw * var(--p)) color-mix(in srgb, var(--ac) 36%, transparent), inset 0 0 2.5cqw color-mix(in srgb, var(--ac-hi) 45%, transparent); border: .32cqw solid color-mix(in srgb, var(--ac-hi) 80%, #ffffff); z-index: 2; }
+.ec .orbit { position: absolute; left: 44.5cqw; top: 5.5cqw; width: 49cqw; height: 49cqw; transform-origin: 50% 50%; transform: rotate(calc(var(--p) * 20deg)); border-radius: 50%; border: .12cqw dashed rgba(255, 255, 255, .13); z-index: 1; }
+.ec .portal { position: absolute; left: 48.5cqw; top: 9.5cqw; width: 41cqw; height: 41cqw; transform-origin: 50% 62%; transform: scale(calc(1 + .038 * var(--p))); border-radius: 50%; overflow: hidden; background: #0a0a0e; z-index: 3; }
+.ec .portal-in { position: absolute; width: 72.889cqw; height: 41cqw; left: 50%; bottom: 0; transform-origin: 50% 82%; transform: translateX(-50%) scale(calc(1 + .035 * var(--p))); }
+.ec .portal-rim { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 .35cqw 1.8cqw rgba(255, 255, 255, .32), inset 0 -2cqw 4cqw rgba(0, 0, 0, .55); z-index: 4; }
+.ec .break-clip { position: absolute; left: 48.5cqw; top: 0; width: 41cqw; height: 50.5cqw; border-radius: 0 0 20.5cqw 20.5cqw; overflow: hidden; transform-origin: 50% 69%; transform: scale(calc(1 + .038 * var(--p))); z-index: 5; }
+.ec .break-in { position: absolute; width: 72.889cqw; height: 41cqw; left: 50%; bottom: 0; transform-origin: 50% 82%; transform: translateX(-50%) scale(calc(1 + .048 * var(--p))); }
+.ec .break-in img { filter: drop-shadow(0 .4cqw 1.8cqw rgba(0, 0, 0, .68)) brightness(calc(1 + .06 * var(--p))); }
+.ec .chart-10 { position: absolute; inset: 0; display: grid; place-items: center; font: 800 25cqw/1 "Inter Cinema", sans-serif; letter-spacing: -.06em; color: rgba(255, 255, 255, .92); text-shadow: 0 .6cqw 3cqw rgba(0, 0, 0, .65); z-index: 4; }
+.ec .ui { position: absolute; left: 5.5cqw; top: 50%; transform: translateY(-50%); width: 37cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.4cqw; z-index: 8; }
+.ec .kicker { display: flex; align-items: center; gap: 1.2cqw; font: 600 1.9cqw/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--ac-hi); }
+.ec .kicker::before { content: ""; width: 2.2cqw; height: .24cqw; background: var(--ac-hi); box-shadow: 0 0 .8cqw var(--ac); flex: none; }
+.ec .fn { font: 300 4.4cqw/1 "Inter Cinema", sans-serif; letter-spacing: .01em; color: rgba(255, 255, 255, .72); margin-bottom: -.5cqw; }
+.ec .t { font: 800 8.8cqw/.92 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.042em; color: #ffffff; }
+.ec .sub { font: 500 3.1cqw/1.15 "Inter Cinema", sans-serif; color: rgba(255, 255, 255, .58); }
+.ec .sub.script { font-family: var(--scripts); font-size: 4cqw; color: rgba(255, 255, 255, .74); }
+
+/* D · Pigment Studio (pg): jewel-toned signature color-field vinyl/editorial sleeve */
+.pg { background: linear-gradient(138deg, var(--pg-hi) 0%, var(--pg-mid) 52%, var(--pg-lo) 100%); color: var(--pg-ink); filter: brightness(calc(1 + .05 * var(--p))); }
+.pg .silk { background: linear-gradient(118deg, transparent calc(4% + 34% * var(--p)), rgba(255, 255, 255, calc(.12 + .18 * var(--p))) calc(28% + 34% * var(--p)), transparent calc(52% + 34% * var(--p))); mix-blend-mode: screen; opacity: .55; z-index: 6; }
+.pg .grain { opacity: .075; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; z-index: 2; }
+.pg .rule-top { position: absolute; left: 4.8cqw; right: 4.8cqw; top: 27.5%; height: .12cqw; background: var(--pg-rule); z-index: 3; }
+.pg .header { position: absolute; left: 4.8cqw; right: 4.8cqw; top: 4.5%; height: 21.5%; display: flex; align-items: center; justify-content: space-between; gap: 2cqw; z-index: 5; }
+.pg .t { font: 800 8.2cqw/.88 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.048em; color: var(--pg-ink); }
+.pg .hdr-right { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: .5cqw; flex: none; }
+.pg .row-pill { font: 600 1.85cqw/1 var(--mono); letter-spacing: .15em; text-transform: uppercase; color: var(--pg-ink-mut); }
+.pg .hdr-sub { font: 700 2.6cqw/1 "Inter Cinema", sans-serif; color: var(--pg-ink); opacity: .88; }
+.pg .hdr-sub.script { font-family: var(--scripts); font-size: 3.3cqw; }
+.pg .stamp { position: absolute; left: 4.8cqw; bottom: 6.2%; width: 28cqw; display: flex; flex-direction: column; gap: 1.2cqw; z-index: 5; }
+.pg .stamp-big { font: 800 16cqw/.82 "Inter Cinema", sans-serif; letter-spacing: -.06em; color: var(--pg-ink); opacity: .2; }
+.pg .stamp-label { font: 600 1.95cqw/1.3 var(--mono); letter-spacing: .11em; text-transform: uppercase; color: var(--pg-ink-mut); }
+.pg .stamp-bar { width: 7cqw; height: .45cqw; background: var(--pg-ink); opacity: .65; border-radius: .12cqw; }
+.pg .frame-wrap { position: absolute; right: 4.8cqw; bottom: 6%; width: 60cqw; height: 60%; border-radius: 2cqw; overflow: hidden; background: #09090c; box-shadow: 0 calc(1.8cqw + 1.2cqw * var(--p)) calc(4.2cqw + 2.2cqw * var(--p)) rgba(0, 0, 0, .44), 0 0 0 .12cqw rgba(255, 255, 255, .16); transform-origin: 100% 100%; transform: translateY(calc(-1.2cqw * var(--p))) scale(calc(1 + .045 * var(--p))); z-index: 4; }
+.pg .frame-wrap .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.02 + .06 * var(--p))); filter: contrast(1.06) saturate(1.08); }
+.pg .frame-wrap .bk { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(1cqw) brightness(.58) saturate(1.15); transform: scale(1.12); }
+.pg .frame-wrap .person-ct { transform-origin: 50% 100%; transform: scale(calc(1 + .05 * var(--p))); filter: drop-shadow(0 .5cqw 1.8cqw rgba(0, 0, 0, .5)); }
+.pg .frame-wrap::after { content: ""; position: absolute; inset: 0; border-radius: 2cqw; box-shadow: inset 0 .12cqw 0 rgba(255, 255, 255, .28); pointer-events: none; }
+.pg .badge-10 { position: absolute; right: 2.2cqw; bottom: 1.8cqw; padding: .7cqw 1.6cqw; border-radius: 1cqw; background: rgba(0, 0, 0, .74); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font: 800 3cqw/1 var(--mono); letter-spacing: .04em; color: #fff; border: .12cqw solid rgba(255, 255, 255, .22); z-index: 5; }
+
+/* E · Alabaster Gallery (al): warm cotton-ivory collector print */
+.al { background: linear-gradient(142deg, #f5f0e7 0%, #ebe3d5 56%, #dfd6c6 100%); color: #151412; }
+.al .paper-grain { opacity: .14; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: multiply; z-index: 8; }
+.al .wash { background: radial-gradient(54% 84% at 70% 56%, color-mix(in srgb, var(--ac) calc(28% + 16% * var(--p)), transparent) 0%, color-mix(in srgb, var(--ac) calc(8% + 6% * var(--p)), transparent) 52%, transparent 76%); z-index: 1; }
+.al .mat-frame { position: absolute; inset: 3.2cqw; border: .12cqw solid color-mix(in srgb, var(--ac-dk) calc(22% + 36% * var(--p)), rgba(21, 20, 18, .15)); border-radius: 1.4cqw; z-index: 7; pointer-events: none; }
+.al .plate { position: absolute; right: 5.4cqw; top: 5.6cqw; bottom: 5.6cqw; width: 52cqw; border-radius: 1.6cqw; overflow: hidden; background: #141312; box-shadow: 0 calc(1.4cqw + 1cqw * var(--p)) calc(3.4cqw + 1.8cqw * var(--p)) rgba(28, 22, 14, .26), 0 .3cqw .9cqw rgba(28, 22, 14, .16); transform-origin: 50% 50%; transform: scale(calc(1 + .035 * var(--p))); z-index: 3; }
+.al .plate .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.02 + .06 * var(--p))); filter: contrast(1.05) saturate(1.06); }
+.al .plate .bk { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(1.1cqw) brightness(.65) saturate(1.1); transform: scale(1.12); }
+.al .plate .person-ct { transform-origin: 50% 100%; transform: scale(calc(1 + .05 * var(--p))); filter: drop-shadow(0 .4cqw 1.6cqw rgba(0, 0, 0, .42)); }
+.al .chart-stamp { position: absolute; right: 2.2cqw; top: 2.2cqw; padding: .8cqw 1.6cqw; border-radius: .8cqw; background: #f4efe6; color: #151412; font: 800 3cqw/1 var(--mono); letter-spacing: .04em; box-shadow: 0 .4cqw 1.4cqw rgba(0, 0, 0, .35); z-index: 5; }
+.al .ui { position: absolute; left: 6cqw; top: 6cqw; bottom: 6cqw; width: 34cqw; display: flex; flex-direction: column; justify-content: space-between; z-index: 6; }
+.al .top-meta { display: flex; flex-direction: column; gap: 1.1cqw; }
+.al .edition { display: inline-flex; align-items: center; gap: 1.2cqw; font: 600 1.68cqw/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(21, 20, 18, .58); }
+.al .swatch { width: 1.4cqw; height: 1.4cqw; border-radius: 50%; background: var(--ac-dk); flex: none; }
+.al .hairline { width: 9cqw; height: .16cqw; background: var(--ac-dk); opacity: .75; }
+.al .lockup { display: flex; flex-direction: column; align-items: flex-start; gap: 1.1cqw; }
+.al .fn { font: 400 italic 3.8cqw/1 var(--serif); color: rgba(21, 20, 18, .68); }
+.al .t { font: 600 8.2cqw/.94 var(--serif); letter-spacing: -.025em; color: #141312; }
+.al .sub { font: 600 2.4cqw/1.1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ac-dk); }
+.al .sub.script { font-family: var(--scripts); font-size: 3.4cqw; text-transform: none; letter-spacing: 0; }
+.al .folio { font: 600 1.6cqw/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(21, 20, 18, .44); }
+
+/* F · 70mm IMAX Gate (im): backlit celluloid sprockets & warm halation */
+.im { background: #060607; }
+.im .backlight { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(2.6cqw) saturate(1.9) brightness(calc(.85 + .25 * var(--p))); transform: scale(1.15); z-index: 1; }
+.im .rail { position: absolute; left: 0; right: 0; height: 11.5%; z-index: 6; overflow: hidden; }
+.im .rail.top { top: 0; }
+.im .rail.bot { bottom: 0; }
+.im .sprockets { position: absolute; inset: 0; background: linear-gradient(180deg, #0b0b0e 0%, #070709 100%); -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='40'%3E%3Cpath fill-rule='evenodd' fill='black' d='M0 0 H64 V40 H0 Z M20 10 H44 A4 4 0 0 1 48 14 V26 A4 4 0 0 1 44 30 H20 A4 4 0 0 1 16 26 V14 A4 4 0 0 1 20 10 Z'/%3E%3C/svg%3E"); -webkit-mask-size: 5.8cqw 100%; -webkit-mask-repeat: repeat-x; -webkit-mask-position: calc(-11.6cqw * var(--p)) 0; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='40'%3E%3Cpath fill-rule='evenodd' fill='black' d='M0 0 H64 V40 H0 Z M20 10 H44 A4 4 0 0 1 48 14 V26 A4 4 0 0 1 44 30 H20 A4 4 0 0 1 16 26 V14 A4 4 0 0 1 20 10 Z'/%3E%3C/svg%3E"); mask-size: 5.8cqw 100%; mask-repeat: repeat-x; mask-position: calc(-11.6cqw * var(--p)) 0; }
+.im .edge-code { position: absolute; left: 4.5cqw; right: 4.5cqw; display: flex; justify-content: space-between; align-items: center; font: 700 1.4cqw/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: rgba(255, 206, 122, .76); text-shadow: 0 0 .9cqw rgba(255, 138, 38, .65); z-index: 8; }
+.im .edge-code.top { top: 13.4%; }
+.im .edge-code.bot { bottom: 13.4%; }
+.im .gate { position: absolute; left: 0; right: 0; top: 11.5%; bottom: 11.5%; overflow: hidden; background: #040405; border-top: .12cqw solid rgba(255, 255, 255, .12); border-bottom: .12cqw solid rgba(255, 255, 255, .12); z-index: 4; }
+.im .gate-in { position: absolute; inset: 0; transform-origin: 65% 50%; transform: scale(calc(1.01 + .075 * var(--p))); }
+.im .gate .st { filter: contrast(1.08) saturate(1.08); }
+.im .gate .bk { filter: blur(1cqw) brightness(.52) saturate(1.12); }
+.im .gate .person-ct { filter: drop-shadow(0 .6cqw 2cqw rgba(0, 0, 0, .62)); }
+.im .halation { background: radial-gradient(45% 85% at 72% 45%, color-mix(in srgb, var(--ac-hi) calc(18% + 14% * var(--p)), transparent), transparent 68%), linear-gradient(90deg, rgba(5, 5, 7, .86) 0%, rgba(5, 5, 7, .52) 34%, transparent 62%); z-index: 5; }
+.im .grain { opacity: .08; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; z-index: 6; }
+.im .ui { position: absolute; left: 5cqw; top: 50%; transform: translateY(-50%); width: 44cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.2cqw; z-index: 7; }
+.im .fn { font: 500 3.3cqw/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: rgba(255, 210, 145, .82); }
+.im .t { font: 800 9.4cqw/.92 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.04em; color: #fffdf8; text-shadow: 0 .3cqw 2cqw rgba(0, 0, 0, .68); }
+.im .sub { font: 600 2.7cqw/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 210, 145, .86); }
+.im .sub.script { font-family: var(--scripts); font-size: 3.8cqw; letter-spacing: 0; text-transform: none; }
+.im .leader-10 { position: absolute; right: 5cqw; top: 50%; transform: translateY(-50%); width: 18cqw; height: 18cqw; border-radius: 50%; border: .25cqw solid rgba(255, 220, 160, .65); box-shadow: inset 0 0 0 .6cqw rgba(0, 0, 0, .45), 0 0 2cqw rgba(0, 0, 0, .6); background: rgba(0, 0, 0, .42); display: grid; place-items: center; font: 800 10cqw/1 var(--mono); color: #fff8ea; z-index: 7; }
+
+/* G · Prestige Noir (pn): HBO / A24 double-exposure title sequence */
+.pn { background: color-mix(in srgb, var(--ac) 7%, #07080b); }
+.pn .mist { position: absolute; inset: 0; transform-origin: 68% 60%; transform: scale(calc(1 + .045 * var(--p))); filter: grayscale(calc(.92 - .68 * var(--p))) contrast(1.25) brightness(calc(.34 + .2 * var(--p))) blur(calc(.55cqw - .35cqw * var(--p))); opacity: .88; }
+.pn .veil { background: radial-gradient(58% 92% at 68% 48%, color-mix(in srgb, var(--ac) calc(22% + 18% * var(--p)), transparent) 0%, transparent 66%), linear-gradient(90deg, #07080b 0%, rgba(7, 8, 11, .84) 32%, rgba(7, 8, 11, .22) 60%, rgba(7, 8, 11, .55) 100%), linear-gradient(to top, #07080b 0%, transparent 38%); z-index: 2; }
+.pn .hero-wrap { position: absolute; inset: 0; transform-origin: 68% 60%; transform: scale(calc(1 + .05 * var(--p))); -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 22%), linear-gradient(to right, transparent 24%, #000 46%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to top, transparent 0%, #000 22%), linear-gradient(to right, transparent 24%, #000 46%); mask-composite: intersect; z-index: 3; }
+.pn .hero-wrap img { filter: grayscale(calc(.38 - .38 * var(--p))) contrast(1.16) brightness(calc(.92 + .12 * var(--p))) drop-shadow(0 0 3.2cqw color-mix(in srgb, var(--ac) 34%, transparent)); }
+.pn .txt-scrim { background: linear-gradient(90deg, rgba(7, 8, 11, .84) 0%, rgba(7, 8, 11, .42) 34%, transparent 52%); z-index: 4; }
+.pn .pn-win { position: absolute; inset: 0; -webkit-mask-image: radial-gradient(55% 78% at 72% 48%, #000 25%, transparent 82%); mask-image: radial-gradient(55% 78% at 72% 48%, #000 25%, transparent 82%); }
+.pn .grain { opacity: .09; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; z-index: 5; }
+.pn .ui { position: absolute; left: 6cqw; top: 50%; transform: translateY(-50%); width: 44cqw; display: flex; flex-direction: column; align-items: flex-start; gap: 1.9cqw; z-index: 7; }
+.pn .kicker { font: 500 1.8cqw/1 "Inter Cinema", sans-serif; letter-spacing: .36em; text-transform: uppercase; color: color-mix(in srgb, var(--ac-hi) 85%, #fff); }
+.pn .rule { width: calc(6cqw + 5cqw * var(--p)); height: .14cqw; background: linear-gradient(90deg, var(--ac-hi), transparent); }
+.pn .fn { font: 300 3.1cqw/1 "Inter Cinema", sans-serif; letter-spacing: .24em; text-transform: uppercase; color: rgba(255, 255, 255, .72); margin-bottom: -1cqw; }
+.pn .t { font: 400 7.2cqw/1.02 var(--didot); letter-spacing: calc((.1 + .05 * var(--p)) * 1em); text-transform: uppercase; color: #f7f4ee; text-shadow: 0 .3cqw 2.4cqw rgba(0, 0, 0, .7); }
+.pn .t.nocase { text-transform: none; letter-spacing: calc((.04 + .03 * var(--p)) * 1em); }
+.pn .sub { font: 400 2.5cqw/1 "Inter Cinema", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: rgba(255, 255, 255, .64); }
+.pn .sub.script { font-family: var(--scripts); font-size: 3.6cqw; letter-spacing: .04em; text-transform: none; }
+.pn .big-10 { position: absolute; right: 7cqw; bottom: 5cqw; font: 400 italic 20cqw/.85 var(--didot); color: rgba(255, 255, 255, .88); text-shadow: 0 0 3cqw color-mix(in srgb, var(--ac) 60%, transparent); z-index: 6; }
+
+/* H · 3D Parallax Slab (sl): floating angled glass screen & multi-plane depth */
+.sl { background: radial-gradient(85% 95% at 72% 52%, color-mix(in srgb, var(--ac) calc(22% + 12% * var(--p)), #101219) 0%, #08090e 65%, #040508 100%); perspective: 950px; }
+.sl .grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px); background-size: 6cqw 6cqw; -webkit-mask-image: radial-gradient(75% 75% at 68% 55%, #000 10%, transparent 72%); mask-image: radial-gradient(75% 75% at 68% 55%, #000 10%, transparent 72%); z-index: 1; }
+.sl .backlight-bar { position: absolute; right: 8cqw; top: 14%; width: 48cqw; height: 72%; border-radius: 3cqw; background: radial-gradient(65% 65% at 50% 50%, var(--ac-hi), transparent 72%); filter: blur(4.2cqw); opacity: calc(.42 + .28 * var(--p)); z-index: 2; }
+.sl .screen-3d { position: absolute; right: 4.2cqw; top: 9.5%; width: 59cqw; height: 81%; border-radius: 2.2cqw; overflow: hidden; background: #0a0b10; transform-origin: 65% 50%; transform: rotateY(calc(-18deg + 11deg * var(--p))) rotateX(calc(2.5deg - 2deg * var(--p))) scale(calc(.97 + .06 * var(--p))); border-left: .45cqw solid color-mix(in srgb, var(--ac-hi) 85%, #ffffff); box-shadow: calc(-2.4cqw + 1cqw * var(--p)) 2cqw 5cqw rgba(0, 0, 0, .72), -.5cqw 0 2.4cqw color-mix(in srgb, var(--ac) 52%, transparent), 0 0 0 .18cqw rgba(255, 255, 255, .22), inset 0 .25cqw 0 rgba(255, 255, 255, .4); z-index: 4; }
+.sl .screen-3d .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.04 + .05 * var(--p))); filter: contrast(1.06) saturate(1.1); }
+.sl .screen-3d .bk { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(1.2cqw) brightness(.55) saturate(1.15); transform: scale(1.12); }
+.sl .screen-3d .person-ct { transform-origin: 50% 100%; transform: scale(calc(1 + .05 * var(--p))); }
+.sl .screen-3d::after { content: ""; position: absolute; inset: 0; background: linear-gradient(122deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, .04) calc(28% + 18% * var(--p)), transparent calc(46% + 18% * var(--p))); pointer-events: none; z-index: 6; }
+.sl .float-chip { position: absolute; right: 2.2cqw; top: 2.2cqw; padding: .9cqw 1.8cqw; border-radius: 999px; background: rgba(12, 13, 18, .82); border: .12cqw solid color-mix(in srgb, var(--ac-hi) 68%, rgba(255, 255, 255, .24)); box-shadow: 0 .8cqw 2cqw rgba(0, 0, 0, .55); font: 800 2.3cqw/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #fff; z-index: 9; }
+.sl .ui { position: absolute; left: 5.2cqw; top: 5.5cqw; bottom: 5.8cqw; width: 35cqw; display: flex; flex-direction: column; justify-content: space-between; z-index: 8; }
+.sl .top-pill { display: inline-flex; align-items: center; gap: 1.1cqw; width: fit-content; padding: .8cqw 1.5cqw; border-radius: 999px; background: rgba(255, 255, 255, .07); border: .12cqw solid rgba(255, 255, 255, .14); font: 600 1.65cqw/1 var(--mono); letter-spacing: .13em; text-transform: uppercase; color: rgba(255, 255, 255, .84); }
+.sl .top-pill i { width: 1.05cqw; height: 1.05cqw; border-radius: 50%; background: var(--ac-hi); box-shadow: 0 0 .8cqw var(--ac-hi); flex: none; }
+.sl .lockup { display: flex; flex-direction: column; align-items: flex-start; gap: 1.1cqw; }
+.sl .fn { font: 500 3.5cqw/1 "Inter Cinema", sans-serif; color: rgba(255, 255, 255, .7); }
+.sl .t { font: 800 8.6cqw/.92 "Inter Cinema", sans-serif; font-variation-settings: "opsz" 32; letter-spacing: -.045em; color: #ffffff; }
+.sl .sub { font: 600 2.8cqw/1.1 "Inter Cinema", sans-serif; color: var(--ac-hi); }
+.sl .sub.script { font-family: var(--scripts); font-size: 3.6cqw; }
 </style>
 <div id="out"></div>
 <script>
@@ -362,9 +544,252 @@ function am(f) {
   return `${fullShot(f, "wash", 1.4)}<div class="lyr tone"></div><div class="grp">${star}</div><div class="txt plate">${txt}</div>`;
 }
 
-const LOOKS = { tc, bo, sg, fp, cl, dt, am };
+const ROW_INDEX = {
+  "top-10-today": "01", "streaming": "02", "universes": "03", "genres": "04",
+  "indian-cinema": "05", "around-the-world": "06", "moods-and-themes": "07",
+  "stars": "08", "directors": "09", "the-canon": "10", "decades": "11"
+};
+const ROW_DESC = {
+  "top-10-today": "DAILY CHART", "streaming": "ORIGINALS & TOP RATED", "universes": "STORY ORDER & SERIES",
+  "genres": "POPULAR · GEMS · CLASSICS", "indian-cinema": "CINEMAS & STREAMING", "around-the-world": "GLOBAL CINEMA",
+  "moods-and-themes": "CURATED MOOD", "stars": "ESSENTIALS · TOP RATED", "directors": "FILMOGRAPHY",
+  "the-canon": "ESSENTIAL CANON", "decades": "ERA ARCHIVE"
+};
+// Logo visibility on ivory paper: marks containing white/pale text print in archival charcoal ink; Hulu deepens to emerald.
+const LIGHT_PAPER_INK = new Set(["apple-tv", "disney-plus", "hbo-max", "mubi", "peacock", "uni--star-wars", "uni--middle-earth", "zee5"]);
+const studioWide = (g) => { if (!g || !g.n) return true; const [, , bw, bh] = g.n; return (bw / bh) * (16 / 9) >= 1.65 || bw * bh >= 0.78; };
+function stLogo(f, { area, maxW, maxH, mode = "dark" }) {
+  const ar = LOGO[f.logo] || 3;
+  let w = Math.sqrt(area * ar), h = w / ar;
+  if (w > maxW) { w = maxW; h = w / ar; }
+  if (h > maxH) { h = maxH; w = h * ar; }
+  let cls = "";
+  if (f.logo === "sonyliv") cls = ""; // full-bleed rounded badge keeps its own ground everywhere
+  else if (mode === "light") cls = LIGHT_PAPER_INK.has(f.logo) ? " ink" : f.logo === "hulu" ? " emr" : "";
+  else if (mode === "white") cls = " white";
+  else cls = (f.white || CI_WHITE.has(f.logo)) ? " white" : "";
+  return `<img class="lg${cls}" src="${L}${f.logo}.webp" alt="${esc(f.one)}" style="width:${w.toFixed(2)}cqw;height:${h.toFixed(2)}cqw">`;
+}
+function pigmentStyle(f) {
+  if (f.t === "chart") {
+    const [h, s] = hexHsl(f.c1 || "#d4101b");
+    if (s < 0.18) return { light: false, css: "--pg-hi:#343640;--pg-mid:#21232b;--pg-lo:#101116;--pg-ink:#faf8f4;--pg-ink-mut:rgba(250,248,244,.72);--pg-rule:rgba(255,255,255,.22)" };
+    const hh = Math.round(h);
+    return { light: false, css: `--pg-hi:hsl(${hh} 72% 40%);--pg-mid:hsl(${hh} 70% 27%);--pg-lo:hsl(${hh} 68% 13%);--pg-ink:#fff9f6;--pg-ink-mut:rgba(255,248,244,.74);--pg-rule:rgba(255,255,255,.24)` };
+  }
+  if (f.s < 0.18) return { light: true, css: "--pg-hi:#e8e3d9;--pg-mid:#d2cbc0;--pg-lo:#b5ada0;--pg-ink:#111114;--pg-ink-mut:rgba(17,17,20,.62);--pg-rule:rgba(17,17,20,.18)" };
+  const h = f.h;
+  let hi, mid, lo;
+  if (h >= 20 && h < 52) { hi = `hsl(${h} 66% 42%)`; mid = `hsl(${Math.max(18, h - 5)} 64% 31%)`; lo = `hsl(${Math.max(14, h - 10)} 62% 18%)`; }
+  else if (h >= 180 && h < 235) { hi = `hsl(${Math.min(220, h + 8)} 74% 38%)`; mid = `hsl(${Math.min(228, h + 14)} 72% 26%)`; lo = `hsl(${Math.min(238, h + 18)} 70% 15%)`; }
+  else if (h >= 255 && h < 305) { hi = `hsl(${h} 64% 42%)`; mid = `hsl(${h} 62% 30%)`; lo = `hsl(${h} 60% 16%)`; }
+  else if (h >= 305 || h < 20) { hi = `hsl(${h} 68% 42%)`; mid = `hsl(${h} 66% 30%)`; lo = `hsl(${h} 64% 17%)`; }
+  else { hi = `hsl(${h} 58% 38%)`; mid = `hsl(${h} 58% 27%)`; lo = `hsl(${h} 56% 15%)`; }
+  return { light: false, css: `--pg-hi:${hi};--pg-mid:${mid};--pg-lo:${lo};--pg-ink:#faf8f4;--pg-ink-mut:rgba(250,248,244,.72);--pg-rule:rgba(255,255,255,.22)` };
+}
+
+/* A · Monograph (mo) */
+function mo(f) {
+  const g = f.t === "chart" ? f.lend : f, idx = ROW_INDEX[f.row] || "00";
+  const topLabel = f.t === "chart" ? `${idx} · TOP 10` : `${idx} · ${f.rowName}`;
+  let ap = "", lockup = "", ghost = "";
+  if (f.t === "chart") {
+    ap = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    ghost = `<div class="ghost-num">10</div>`;
+    lockup = stLogo(f, { area: 195, maxW: 26, maxH: 9.5 }) + `<div class="sub">Top 10 · ${esc(f.where)}</div>`;
+  } else if (f.t === "person") {
+    ap = `<img class="bk" src="${still(f)}" ${IMG}>` + portrait(f, { h: 102, cx: 53, bottom: 103, box: (16 * 0.64) / 9, cls: "person-ct" });
+    lockup = (f.kick ? `<div class="fn" data-fit="28" data-fs="3.4">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="28" data-fs="6.8">${esc(f.one)}</div>`;
+  } else if (f.t === "brand") {
+    ap = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    lockup = stLogo(f, { area: 215, maxW: 27, maxH: 10.5 });
+  } else {
+    ap = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="28">${esc(f.kick)}</div>` : "";
+    lockup = `<div class="t" data-fit="28" data-fs="6.8">${f.tight.map(esc).join("<br>")}</div>` + sub;
+  }
+  return `<div class="spine-bg"></div><div class="lyr grain"></div>${ghost}<div class="aperture">${ap}<div class="edge-sh"></div></div><div class="seam"><div class="seam-pip"></div></div><div class="spine-ui"><div class="meta-top"><span class="dot"></span><span class="cat" data-fit="27" data-fs="1.62">${esc(topLabel)}</span></div><div class="lockup">${lockup}<div class="keybar"><span></span><span></span><span></span></div></div></div>`;
+}
+
+/* B · Reeded Prism (rp) */
+function rp(f) {
+  const g = f.t === "chart" ? f.lend : f;
+  let scene = "", refr = "", tag = "", lockup = "";
+  if (f.t === "person") {
+    scene = fullShot(f, "bk", 1.1) + portrait(f, { h: 103, cx: 70, bottom: 104, cls: "person-ct" });
+    refr = fullShot(f, "st", 1.12);
+    tag = f.rowName;
+    lockup = (f.kick ? `<div class="fn" data-fit="32" data-fs="3.5">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="32" data-fs="11">${esc(f.one)}</div>`;
+  } else {
+    const fr = frame(g, { cx: 73, cy: 47, minS: 1.08 });
+    scene = `<img class="st" src="${still(f)}" ${IMG} style="${fr.img}">`;
+    refr = `<img src="${still(f)}" ${IMG} style="${fr.img}">`;
+    if (f.t === "chart") { tag = `TOP 10 · ${f.where}`; lockup = stLogo(f, { area: 260, maxW: 31, maxH: 11.5 }) + `<div class="tt"><b>#01–10</b> ${esc(f.where)}</div>`; }
+    else if (f.t === "brand") { tag = f.rowName; lockup = stLogo(f, { area: 280, maxW: 32, maxH: 12.5 }); }
+    else {
+      tag = f.rowName;
+      const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="32">${esc(f.kick)}</div>` : "";
+      lockup = `<div class="t${f.nocase ? " nocase" : ""}" data-fit="32" data-fs="11.4">${f.tight.map(esc).join("<br>")}</div>` + sub;
+    }
+  }
+  return `<div class="scene-wrap">${scene}</div><div class="glass-pane"><div class="glass-refract">${refr}</div><div class="reeds"></div><div class="reeds-spec"></div><div class="glass-tint"></div></div><div class="flare-glow"></div><div class="glass-edge"></div><div class="flare"></div><div class="ui"><div class="tag"><span class="bar"></span><span data-fit="28" data-fs="1.85">${esc(tag)}</span></div><div class="lockup">${lockup}</div></div>`;
+}
+
+/* C · Eclipse (ec) */
+function ec(f) {
+  const g = f.t === "chart" ? f.lend : f;
+  let portalContent = "", breakContent = "", kicker = "", lockup = "";
+  if (f.t === "chart") {
+    portalContent = fullShot(f, "st", 1.15, "filter:brightness(.72) saturate(1.15)") + `<div class="chart-10">10</div>`;
+    kicker = `TOP 10 · ${f.where}`;
+    lockup = stLogo(f, { area: 300, maxW: 34, maxH: 12.5 }) + `<div class="sub">Most watched today</div>`;
+  } else if (f.t === "person") {
+    portalContent = fullShot(f, "st", 1.2, "filter:blur(1.2cqw) brightness(.52) saturate(1.2)");
+    breakContent = portrait(f, { h: 110, cx: 50, bottom: 100, box: 16 / 9, cls: "person-ct" });
+    kicker = f.rowName;
+    lockup = (f.kick ? `<div class="fn" data-fit="36" data-fs="4.4">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="36" data-fs="8.8">${esc(f.one)}</div>`;
+  } else {
+    const canBreak = !studioWide(g);
+    const fr = canBreak ? frame(g, { cx: 50, h: 110, maxW: 50, bottom: 100, minS: 1.06, free: true, stand: true }) : frame(g, { cx: 50, cy: 48, minS: 1.06 });
+    const fb = fullShot(f, "st", 1.15, "filter:blur(2cqw) brightness(.55) saturate(1.1)");
+    portalContent = fb + `<img src="${still(f)}" ${IMG} style="${fr.img};filter:brightness(.84) saturate(1.12)">`;
+    if (canBreak) breakContent = `<img src="${cutSrc(g)}" ${IMG} style="${fr.cut}">`;
+    kicker = f.rowName;
+    if (f.t === "brand") lockup = stLogo(f, { area: 310, maxW: 34, maxH: 13 });
+    else {
+      const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="36">${esc(f.kick)}</div>` : "";
+      lockup = `<div class="t" data-fit="36" data-fs="8.8">${f.lines.map(esc).join("<br>")}</div>` + sub;
+    }
+  }
+  return `<div class="lyr aura"></div><div class="orbit"></div><div class="corona"></div><div class="portal"><div class="portal-in">${portalContent}</div><div class="portal-rim"></div></div>${breakContent ? `<div class="break-clip"><div class="break-in">${breakContent}</div></div>` : ""}<div class="ui"><div class="kicker">${esc(kicker)}</div>${lockup}</div>`;
+}
+
+/* D · Pigment Studio (pg) */
+function pg(f) {
+  const g = f.t === "chart" ? f.lend : f, idx = ROW_INDEX[f.row] || "00";
+  const ps = pigmentStyle(f), lmode = ps.light ? "light" : "white";
+  let hdrLeft = "", hdrSub = "", frameBody = "", badge = "", stampBig = idx;
+  if (f.t === "chart") {
+    hdrLeft = stLogo(f, { area: 175, maxW: 32, maxH: 7.4, mode: lmode });
+    hdrSub = `<div class="hdr-sub">${esc(f.where)}</div>`;
+    frameBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    badge = `<div class="badge-10">TOP 10</div>`;
+    stampBig = "10";
+  } else if (f.t === "person") {
+    hdrLeft = `<div class="t" data-fit="62" data-fs="7.8">${esc(f.title)}</div>`;
+    frameBody = `<img class="bk" src="${still(f)}" ${IMG}>` + portrait(f, { h: 108, cx: 52, bottom: 105, box: 16 / 9, cls: "person-ct" });
+  } else if (f.t === "brand") {
+    hdrLeft = stLogo(f, { area: 175, maxW: 32, maxH: 7.4, mode: lmode });
+    frameBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+  } else {
+    hdrLeft = `<div class="t" data-fit="62" data-fs="8.2">${esc(f.one)}</div>`;
+    if (f.kick) hdrSub = `<div class="hdr-sub${f.script ? " script" : ""}">${esc(f.kick)}</div>`;
+    frameBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+  }
+  return `<div class="lyr grain"></div><div class="lyr silk"></div><div class="header"><div>${hdrLeft}</div><div class="hdr-right"><div class="row-pill">${esc(f.t === "chart" ? "TOP 10 TODAY" : f.rowName)}</div>${hdrSub}</div></div><div class="rule-top"></div><div class="stamp"><div class="stamp-big">${esc(stampBig)}</div><div class="stamp-bar"></div><div class="stamp-label">${esc(ROW_DESC[f.row] || f.rowName)}</div></div><div class="frame-wrap">${frameBody}${badge}</div>`;
+}
+
+/* E · Alabaster Gallery (al) */
+function al(f) {
+  const g = f.t === "chart" ? f.lend : f, idx = ROW_INDEX[f.row] || "00";
+  let plateBody = "", lockup = "", stamp = "";
+  if (f.t === "chart") {
+    plateBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    stamp = `<div class="chart-stamp">TOP 10</div>`;
+    lockup = stLogo(f, { area: 210, maxW: 30, maxH: 10, mode: "light" }) + `<div class="sub">${esc(f.where)} · Today</div>`;
+  } else if (f.t === "person") {
+    plateBody = `<img class="bk" src="${still(f)}" ${IMG}>` + portrait(f, { h: 106, cx: 50, bottom: 103, box: 52 / 45, cls: "person-ct" });
+    lockup = (f.kick ? `<div class="fn" data-fit="32" data-fs="3.8">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="32" data-fs="8.2">${esc(f.one)}</div>`;
+  } else if (f.t === "brand") {
+    plateBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    lockup = stLogo(f, { area: 230, maxW: 31, maxH: 11, mode: "light" });
+  } else {
+    plateBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="32">${esc(f.kick)}</div>` : "";
+    lockup = `<div class="t" data-fit="32" data-fs="8.2">${f.tight.map(esc).join("<br>")}</div>` + sub;
+  }
+  return `<div class="lyr wash"></div><div class="plate">${plateBody}${stamp}</div><div class="ui"><div class="top-meta"><div class="edition"><span class="swatch"></span><span data-fit="28" data-fs="1.68">${esc(f.rowName)}</span></div><div class="hairline"></div></div><div class="lockup">${lockup}</div><div class="folio">EDITION NO. ${idx}</div></div><div class="mat-frame"></div><div class="lyr paper-grain"></div>`;
+}
+
+/* F · 70mm IMAX Gate (im) */
+function im(f) {
+  const g = f.t === "chart" ? f.lend : f, idx = ROW_INDEX[f.row] || "00";
+  let gateBody = "", lockup = "", leader = "";
+  if (f.t === "person") {
+    gateBody = fullShot(f, "bk", 1.1) + portrait(f, { h: 110, cx: 73, bottom: 106, box: 16 / (9 * 0.77), cls: "person-ct" });
+    lockup = (f.kick ? `<div class="fn" data-fit="42" data-fs="3.3">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="42" data-fs="9.2">${esc(f.one)}</div>`;
+  } else {
+    const fr = frame(g, { cx: 70, cy: 48, minS: 1.08 });
+    gateBody = `<img class="st" src="${still(f)}" ${IMG} style="${fr.img}">`;
+    if (f.t === "chart") { leader = `<div class="leader-10">10</div>`; lockup = stLogo(f, { area: 280, maxW: 36, maxH: 11.5 }) + `<div class="sub">Top 10 · ${esc(f.where)}</div>`; }
+    else if (f.t === "brand") lockup = stLogo(f, { area: 310, maxW: 38, maxH: 13 });
+    else {
+      const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="42">${esc(f.kick)}</div>` : "";
+      lockup = `<div class="t" data-fit="42" data-fs="9.4">${f.lines.map(esc).join("<br>")}</div>` + sub;
+    }
+  }
+  return `<img class="backlight" src="${still(f)}" ${IMG}><div class="rail top"><div class="sprockets"></div></div><div class="rail bot"><div class="sprockets"></div></div><div class="edge-code top"><span>70MM · ${esc(f.rowName)}</span><span>NUVIO 5219 · ${idx}A</span></div><div class="edge-code bot"><span>2.39:1 ANAMORPHIC</span><span>${esc(f.t === "chart" ? f.where + " CHART" : "CURATED REEL")}</span></div><div class="gate"><div class="gate-in">${gateBody}</div><div class="lyr halation"></div><div class="lyr grain"></div><div class="ui">${lockup}</div>${leader}</div>`;
+}
+
+/* G · Prestige Noir (pn) */
+function pn(f) {
+  const g = f.t === "chart" ? f.lend : f;
+  let mistImg = "", hero = "", kicker = "", lockup = "", big10 = "";
+  if (f.t === "chart") {
+    kicker = `TOP 10 · ${f.where}`;
+    lockup = stLogo(f, { area: 290, maxW: 36, maxH: 11.5 }) + `<div class="sub">Daily Chart</div>`;
+    big10 = `<div class="big-10">10</div>`;
+    const fr = frame(g, { cx: 68, cy: 50, minS: 1.06 });
+    mistImg = `<img class="mist" src="${still(f)}" ${IMG} style="${fr.img}">`;
+    hero = studioWide(g) ? `<div class="pn-win"><img src="${still(f)}" ${IMG} style="${fr.img}"></div>` : `<img src="${cutSrc(g)}" ${IMG} style="${fr.cut}">`;
+  } else if (f.t === "person") {
+    kicker = f.rowName;
+    mistImg = fullShot(f, "mist", 1.08);
+    hero = portrait(f, { h: 102, cx: 70, bottom: 103, cls: "person-ct" });
+    lockup = (f.kick ? `<div class="fn" data-fit="40" data-fs="3.1">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="40" data-fs="7.2">${esc(f.one)}</div>`;
+  } else {
+    kicker = f.rowName;
+    const fr = frame(g, { cx: 72, cy: 48, minS: 1.08 });
+    mistImg = `<img class="mist" src="${still(f)}" ${IMG} style="${fr.img}">`;
+    hero = studioWide(g) ? `<div class="pn-win"><img src="${still(f)}" ${IMG} style="${fr.img}"></div>` : `<img src="${cutSrc(g)}" ${IMG} style="${fr.cut}">`;
+    if (f.t === "brand") lockup = stLogo(f, { area: 300, maxW: 35, maxH: 12.5 });
+    else {
+      const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="36">${esc(f.kick)}</div>` : "";
+      lockup = `<div class="t${f.nocase ? " nocase" : ""}" data-fit="36" data-fs="7.2">${f.lines.map(esc).join("<br>")}</div>` + sub;
+    }
+  }
+  return `${mistImg}<div class="lyr veil"></div><div class="hero-wrap">${hero}</div><div class="lyr txt-scrim"></div>${big10}<div class="lyr grain"></div><div class="ui"><div class="kicker">${esc(kicker)}</div><div class="rule"></div>${lockup}</div>`;
+}
+
+/* H · 3D Parallax Slab (sl) */
+function sl(f) {
+  const g = f.t === "chart" ? f.lend : f;
+  let screenBody = "", lockup = "", chip = "";
+  if (f.t === "chart") {
+    screenBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    chip = `<div class="float-chip">#1–10 · ${esc(f.where)}</div>`;
+    lockup = stLogo(f, { area: 260, maxW: 32, maxH: 11 }) + `<div class="sub">Top 10 Today</div>`;
+  } else if (f.t === "person") {
+    screenBody = `<img class="bk" src="${still(f)}" ${IMG}>` + portrait(f, { h: 108, cx: 52, bottom: 104, box: 59 / 45, cls: "person-ct" });
+    lockup = (f.kick ? `<div class="fn" data-fit="33" data-fs="3.5">${esc(f.kick)}</div>` : "") + `<div class="t" data-fit="33" data-fs="8.4">${esc(f.one)}</div>`;
+  } else if (f.t === "brand") {
+    screenBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    lockup = stLogo(f, { area: 270, maxW: 33, maxH: 11.5 });
+  } else {
+    screenBody = `<img class="shot" src="${still(f)}" ${IMG} style="object-position:${pct(subjX(g))} ${pct(subjY(g))}">`;
+    const sub = f.kick ? `<div class="sub${f.script ? " script" : ""}" data-fit="33">${esc(f.kick)}</div>` : "";
+    lockup = `<div class="t" data-fit="33" data-fs="8.6">${f.tight.map(esc).join("<br>")}</div>` + sub;
+  }
+  return `<div class="grid-bg"></div><div class="backlight-bar"></div><div class="screen-3d">${screenBody}${chip}</div><div class="ui"><div class="top-pill"><i></i>${esc(f.t === "chart" ? "TOP 10 TODAY" : f.rowName)}</div><div class="lockup">${lockup}</div></div>`;
+}
+
+const LOOKS = { tc, bo, sg, fp, cl, dt, am, mo, rp, ec, pg, al, im, pn, sl };
 function tile(look, f) {
-  const vars = `--h:${f.h};--tint:hsl(${f.h} 75% 76%);--c1:${f.c1 || f.ac};--c2:${f.c2 || f.ac}`;
+  const acHi = f.s < 0.2 ? "#e8e4dc" : `hsl(${f.h} 86% 68%)`;
+  const acDk = f.s < 0.2 ? "#2d2a26" : `hsl(${f.h} 72% 36%)`;
+  const c2Hi = f.c2 ? f.c2 : `hsl(${(f.h + 26) % 360} 72% 58%)`;
+  const extra = look === "pg" ? `;${pigmentStyle(f).css}` : "";
+  const vars = `--h:${f.h};--tint:hsl(${f.h} 75% 76%);--c1:${f.c1 || f.ac};--c2:${f.c2 || f.ac};--ac:${f.ac || "#888888"};--ac-hi:${acHi};--ac-dk:${acDk};--c2-hi:${c2Hi}${extra}`;
   return `<div class="tile ${look}" data-k="${f.k}" style="${vars}">${LOOKS[look](f)}</div>`;
 }
 // Shrink any title wider than its share of the tile. Sizes stay in cqw, so they hold at every tile width.

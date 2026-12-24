@@ -1,13 +1,13 @@
-"""Everything v5 looks: art and import files for Title Card, Breakout, Stage and Focus Pull (tag v5-looks), and the
-Cinema set: Clearlogo, Duotone and Ambient.
+"""Everything v5 looks: art and import files for Title Card, Breakout, Stage and Focus Pull (tag v5-looks),
+the Cinema set (Clearlogo, Duotone and Ambient; tag v5-cinema), and the Studio set (A–H; tag v5-studio).
 
 Usage (from the repo root):
   python3 -I build/v5/looks.py art             stills and cut-outs at full size -> design/v5/final/looks/{s,c}/,
                                                every folder's data -> design/v5/looks/data.json
   python3 -I build/v5/looks.py import BASE [LOOK ...]
                                                one Nuvio import file per look (all, or the looks named: tc bo sg fp
-                                               cl dt am), from the live collection (v5.3), its covers and loops
-                                               pointed at BASE<look>/ (BASE ends in "/")
+                                               cl dt am mo rp ec pg al im pn sl), from the live collection (v5.3),
+                                               its covers and loops pointed at BASE<look>/ (BASE ends in "/")
 The covers themselves are drawn by design/v5/looks.html and rendered by build/v5/export_looks.cjs.
 """
 import json
@@ -25,7 +25,9 @@ FOLDERS = json.load(open(os.path.join(ROOT, "dist", "v5", "folders.json")))
 LIVE = os.path.join(ROOT, "dist", "v5", "everything-collections-v5.3.json")
 OLD_BASE = "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5/v5/"
 LOOKS = {"tc": "title-card", "bo": "breakout", "sg": "stage", "fp": "focus-pull",
-         "cl": "clearlogo", "dt": "duotone", "am": "ambient"}
+         "cl": "clearlogo", "dt": "duotone", "am": "ambient",
+         "mo": "monograph", "rp": "reeded-prism", "ec": "eclipse", "pg": "pigment-studio",
+         "al": "alabaster-gallery", "im": "imax-70mm", "pn": "prestige-noir", "sl": "parallax-slab"}
 PAD = 28  # px of soft edge kept around each cut-out's 40%-alpha bounds
 
 

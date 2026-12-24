@@ -1,5 +1,5 @@
-// Everything v5 looks (the four, and the Cinema set): every folder's still and hover loop in one look, drawn by design/v5/looks.html.
-// Usage: node build/v5/export_looks.cjs LOOK [OUT_DIR]       LOOK: tc | bo | sg | fp | cl | dt | am; OUT_DIR defaults to v5/looks/<name>
+// Everything v5 looks (v5-looks, v5-cinema, and v5-studio A–H): every folder's still and hover loop in one look, drawn by design/v5/looks.html.
+// Usage: node build/v5/export_looks.cjs LOOK [OUT_DIR]       LOOK: tc|bo|sg|fp|cl|dt|am|mo|rp|ec|pg|al|im|pn|sl; OUT_DIR defaults to v5/looks/<name>
 //          (KEYS=a,b to render only some; NOANIM=1 / ONLYANIM=1; SKIP=1 keeps files already rendered)
 //        node build/v5/export_looks.cjs LOOK --sheet OUT.jpg [ROW] [P]   a contact sheet (P: the hover pose, 0 to 1)
 //        node build/v5/export_looks.cjs fp --place      Focus Pull: frame each cover clear of its text -> design/v5/looks/place-fp.json
@@ -7,34 +7,45 @@
 // OUT_DIR/anim/<row>/<slug>.webp     576x324 (a Mac tile at 2x), 40 frames at 10 fps, every frame a keyframe (focusGifUrl)
 // Frame i is drawn at t = i / 40, so frame 0 is the still and the loop closes. Serves the repo root itself.
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "/Users/elmarco/Projects/kabacade-hq/node_modules/@playwright/test");
-const { execFileSync, execFile, spawn } = require("child_process");
+const { execFileSync, execFile } = require("child_process");
 const { promisify } = require("util");
 const execFileP = promisify(execFile);
 const fs = require("fs");
+const http = require("http");
 const os = require("os");
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..", "..");
-const PORT = 8768;
-const PAGE = `http://127.0.0.1:${PORT}/design/v5/looks.html`;
 const FRAMES = 40;
-const NAMES = { tc: "title-card", bo: "breakout", sg: "stage", fp: "focus-pull", cl: "clearlogo", dt: "duotone", am: "ambient" };
+const WORKERS = Math.max(1, parseInt(process.env.WORKERS || "6", 10));
+const MIME = { ".html": "text/html; charset=utf-8", ".json": "application/json", ".webp": "image/webp", ".ttf": "font/ttf", ".js": "application/javascript", ".css": "text/css", ".png": "image/png", ".jpg": "image/jpeg" };
+const NAMES = {
+  tc: "title-card", bo: "breakout", sg: "stage", fp: "focus-pull",
+  cl: "clearlogo", dt: "duotone", am: "ambient",
+  mo: "monograph", rp: "reeded-prism", ec: "eclipse", pg: "pigment-studio",
+  al: "alabaster-gallery", im: "imax-70mm", pn: "prestige-noir", sl: "parallax-slab"
+};
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, "design", "v5", "looks", "data.json"), "utf8")).data;
 
-async function serve() {
-  const srv = spawn("python3", ["-m", "http.server", String(PORT), "--bind", "127.0.0.1"], { cwd: ROOT, stdio: "ignore" });
-  for (let i = 0; i < 50; i++) {
-    try { const r = await fetch(`http://127.0.0.1:${PORT}/README.md`); if (r.ok) return srv; } catch (_) {}
-    await new Promise((r) => setTimeout(r, 100));
-  }
-  throw new Error("server did not start");
+function serve() {
+  return new Promise((resolve) => {
+    const srv = http.createServer((req, res) => {
+      const f = path.join(ROOT, decodeURIComponent(req.url.split("?")[0]).replace(/^\/+/, ""));
+      if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); res.end(); return; }
+      res.writeHead(200, { "content-type": MIME[path.extname(f)] || "application/octet-stream" });
+      fs.createReadStream(f).pipe(res);
+    });
+    srv.listen(0, "127.0.0.1", () => resolve({ srv, pageUrl: `http://127.0.0.1:${srv.address().port}/design/v5/looks.html` }));
+  });
 }
 
 (async () => {
   const [look, ...args] = process.argv.slice(2);
   if (!NAMES[look]) throw new Error("LOOK must be one of " + Object.keys(NAMES).join(", "));
-  const srv = await serve();
-  const browser = await chromium.launch();
+  const { srv, pageUrl: PAGE } = await serve();
+  const browser = await chromium.launch({
+    args: ["--disable-background-timer-throttling", "--disable-renderer-backgrounding", "--disable-backgrounding-occluded-windows"]
+  });
   try {
     if (args[0] === "--place") {
       // Focus Pull only: work out each cover's framing (looks.html placeFp) row by row -> design/v5/looks/place-fp.json
@@ -122,12 +133,12 @@ async function serve() {
         if (done % 25 === 0 || done === total) console.log(`${NAMES[look]} ${done}/${total}`);
       }
     }
-    await Promise.all(Array.from({ length: 6 }, worker));
+    await Promise.all(Array.from({ length: WORKERS }, worker));
     await Promise.all(encodes);
     fs.rmSync(tmp, { recursive: true, force: true });
     if (failed.length) { console.error("FAILED\n" + failed.join("\n")); process.exitCode = 1; }
   } finally {
     await browser.close();
-    srv.kill();
+    srv.close();
   }
 })().catch((e) => { console.error(e); process.exit(1); });
