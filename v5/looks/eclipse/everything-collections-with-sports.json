@@ -343,7 +343,7 @@
     "id": "e170a901-5b11-5c01-a001-000000000000",
     "title": "Live Sports",
     "backdropImageUrl": null,
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "ROWS",
     "showAllTab": false,
     "folders": [
@@ -359,7 +359,7 @@
             "catalogId": "sports_live",
             "catalogName": "Live Now",
             "title": "Live Now",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/live-now.webp",
@@ -385,7 +385,7 @@
             "catalogId": "sports_channels",
             "catalogName": "Live Channels",
             "title": "Live Channels",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/24-7-channels.webp",
@@ -411,7 +411,7 @@
             "catalogId": "sports_today",
             "catalogName": "Today",
             "title": "Today",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/today.webp",
@@ -437,7 +437,7 @@
             "catalogId": "league_premier-league",
             "catalogName": "Premier League",
             "title": "Premier League",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/premier-league.webp",
@@ -463,7 +463,7 @@
             "catalogId": "league_uefa-champions-league",
             "catalogName": "UEFA Champions League",
             "title": "UEFA Champions League",
-            "genre": "None"
+            "genre": null
           },
           {
             "provider": "addon",
@@ -473,7 +473,7 @@
             "catalogId": "league_uefa-europa-league",
             "catalogName": "UEFA Europa League",
             "title": "UEFA Europa League",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/champions-league.webp",
@@ -499,7 +499,7 @@
             "catalogId": "league_la-liga",
             "catalogName": "La Liga",
             "title": "La Liga",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/la-liga.webp",
@@ -525,7 +525,7 @@
             "catalogId": "league_serie-a",
             "catalogName": "Serie A",
             "title": "Serie A",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/serie-a.webp",
@@ -551,7 +551,7 @@
             "catalogId": "league_german-bundesliga",
             "catalogName": "German Bundesliga",
             "title": "German Bundesliga",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/bundesliga.webp",
@@ -577,7 +577,7 @@
             "catalogId": "league_ligue-1",
             "catalogName": "Ligue 1",
             "title": "Ligue 1",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/ligue-1.webp",
@@ -603,7 +603,7 @@
             "catalogId": "league_english-fa-cup",
             "catalogName": "English FA Cup",
             "title": "English FA Cup",
-            "genre": "None"
+            "genre": null
           },
           {
             "provider": "addon",
@@ -613,7 +613,7 @@
             "catalogId": "league_efl-cup",
             "catalogName": "EFL Cup",
             "title": "EFL Cup",
-            "genre": "None"
+            "genre": null
           },
           {
             "provider": "addon",
@@ -623,7 +623,7 @@
             "catalogId": "league_uefa-nations-league",
             "catalogName": "UEFA Nations League",
             "title": "UEFA Nations League",
-            "genre": "None"
+            "genre": null
           },
           {
             "provider": "addon",
@@ -633,7 +633,7 @@
             "catalogId": "league_african-cup-of-nations-qualifiers",
             "catalogName": "African Cup of Nations Qualifiers",
             "title": "AFCON Qualifiers",
-            "genre": "None"
+            "genre": null
           },
           {
             "provider": "addon",
@@ -643,7 +643,7 @@
             "catalogId": "sports_football",
             "catalogName": "Football",
             "title": "All Football",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/cups-internationals.webp",
@@ -669,7 +669,7 @@
             "catalogId": "league_ufc",
             "catalogName": "UFC",
             "title": "UFC",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/ufc.webp",
@@ -695,7 +695,7 @@
             "catalogId": "league_boxing",
             "catalogName": "Boxing",
             "title": "Boxing",
-            "genre": "None"
+            "genre": null
           },
           {
             "provider": "addon",
@@ -705,7 +705,7 @@
             "catalogId": "sports_fight",
             "catalogName": "Fight (UFC, Boxing)",
             "title": "All Fight",
-            "genre": "None"
+            "genre": null
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/mali-king/nuvio-everything/v5-sports/v5/looks/eclipse/covers/live-sports/boxing.webp",
